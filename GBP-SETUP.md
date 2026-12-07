@@ -19,7 +19,7 @@ If "Washer & dryer repair service" isn't available, use **Appliance repair servi
 
 ## Description (679 characters)
 
-> ProServ Washing Machine Repairs is a mobile repair service for homes across Gauteng. Our technicians come to your door to repair front loaders, top loaders and washer-dryers from all major brands, including Defy, LG, Samsung, Bosch, Whirlpool, Hisense, AEG and Siemens. We diagnose the fault on site and give you a clear quote before any work starts, and most repairs are done on the spot when the part is available. We fix drainage and spin problems, leaks, error codes, door locks, bearings, pumps, motors, heating elements and control boards, and we also install and service washing machines. Every repair carries our warranty. Call or WhatsApp 079 895 0496 to book.
+> ProServ Washing Machine Repairs is a mobile repair service for homes across Gauteng. Our technicians come to your door to repair front loaders, top loaders and washer-dryers from all major brands, including Defy, LG, Samsung, Bosch, Whirlpool, Hisense, AEG and Siemens. We diagnose the fault on site and give you a clear quote before any work starts, and most repairs are done on the spot when the part is available. We fix drainage and spin problems, leaks, error codes, door locks, bearings, pumps, motors, heating elements and control boards, and we also install and service washing machines. Every repair carries our warranty. Call or WhatsApp 077 264 4869 to book.
 
 (Check: under 750 characters. It names no brand affiliation and makes no "cheapest" or "best" claims.)
 
@@ -42,27 +42,27 @@ Add each as a service area (Google allows up to 20). These are the six areas in 
 Johannesburg · Pretoria · Centurion · Sandton · Midrand · Benoni · Boksburg · Kempton Park · Germiston · Edenvale · Randburg · Roodepoort · Fourways · Bryanston
 
 ## Other profile settings
-- **Phone:** 079 895 0496
+- **Phone:** 077 264 4869
 - **Website:** https://proservwashingmachinerepairs.co.za/
 - **Appointment link:** https://proservwashingmachinerepairs.co.za/contact/
 - **Hours:** your real hours. Add the same hours to `src/data/site.ts` → `hours` (the website shows no hours until they're set there)
-- **Messaging / WhatsApp:** add the WhatsApp link https://wa.me/27798950496 if your profile offers a WhatsApp/chat field
+- **Messaging / WhatsApp:** add the WhatsApp link https://wa.me/27772644869 if your profile offers a WhatsApp/chat field
 - **Attributes:** "Onsite services", "Online appointments" where available
 - **Opening date:** the year you started trading (the website says 20 years in business, so keep the two consistent)
 
 ## First 4 GBP posts
 
 **Post 1: Welcome / what we do** (button: Call now)
-> Washing machine stopped mid-wash? ProServ comes to you anywhere in our Gauteng service area. We diagnose the fault at your home and give you a clear quote before any work starts. Front loaders, top loaders and washer-dryers, all major brands. Call or WhatsApp 079 895 0496.
+> Washing machine stopped mid-wash? ProServ comes to you anywhere in our Gauteng service area. We diagnose the fault at your home and give you a clear quote before any work starts. Front loaders, top loaders and washer-dryers, all major brands. Call or WhatsApp 077 264 4869.
 
 **Post 2: Load shedding tip** (button: Learn more → /blog/protect-washing-machine-from-load-shedding/)
-> Load shedding tip: switch your washing machine off at the wall when the power goes, and wait a few minutes after it comes back before switching on. Surges when power returns are a common cause of dead control boards. Machine not switching on after an outage? We can help: 079 895 0496.
+> Load shedding tip: switch your washing machine off at the wall when the power goes, and wait a few minutes after it comes back before switching on. Surges when power returns are a common cause of dead control boards. Machine not switching on after an outage? We can help: 077 264 4869.
 
 **Post 3: Not draining** (button: Learn more → /problems/washing-machine-not-draining/)
-> Water stuck in the drum? Before you call, check the drain hose isn't kinked and clean the pump filter behind the little flap at the bottom front. Still not draining? It may be the pump. We'll diagnose it at your home and quote before any work starts. WhatsApp us on 079 895 0496.
+> Water stuck in the drum? Before you call, check the drain hose isn't kinked and clean the pump filter behind the little flap at the bottom front. Still not draining? It may be the pump. We'll diagnose it at your home and quote before any work starts. WhatsApp us on 077 264 4869.
 
 **Post 4: Rumbling on spin** (button: Learn more → /blog/signs-washing-machine-bearings-are-worn/)
-> Does your washing machine sound like a jet engine on spin? That rumble is often worn drum bearings. Catching it early keeps the repair simpler and cheaper. Book an inspection: 079 895 0496.
+> Does your washing machine sound like a jet engine on spin? That rumble is often worn drum bearings. Catching it early keeps the repair simpler and cheaper. Book an inspection: 077 264 4869.
 
 Post once a week if you can. Real photos of jobs (with the customer's permission and no personal details visible) work best.
 
