@@ -16,13 +16,13 @@ export const site = {
   domain: 'proservwashingmachinerepairs.co.za',
 
   phone: {
-    display: '079 895 0496',
+    display: '077 264 4869',
     /** E.164 format, used for tel: links and schema. */
-    e164: '+27798950496',
+    e164: '+27772644869',
   },
   whatsapp: {
     /** International format without + or spaces. */
-    number: '27798950496',
+    number: '27772644869',
     message: 'Hi ProServ, my washing machine needs repairing.',
   },
   email: 'info@proservwashingmachinerepairs.co.za',

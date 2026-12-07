@@ -34,7 +34,7 @@ Replace `[GBP REVIEW LINK]` with your short review link from Google Business Pro
 > Thanks so much, [Name]! Glad we could get your [brand] going again. Give us a shout if you ever need us. – ProServ
 
 **Negative**
-> Hi [Name], I'm sorry to hear this. That's not the service we aim for. Please WhatsApp us on 079 895 0496 so we can put it right. – [Your name], ProServ
+> Hi [Name], I'm sorry to hear this. That's not the service we aim for. Please WhatsApp us on 077 264 4869 so we can put it right. – [Your name], ProServ
 
 ## Tip
 Keep a short card or sticker with a QR code for the review link to leave with customers, or show it on your phone at the end of the job.

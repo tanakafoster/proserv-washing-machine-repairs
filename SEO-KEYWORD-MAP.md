@@ -7,7 +7,7 @@ Every indexable page targets **one** primary keyword and 2–4 secondary keyword
 Rules used when writing each page:
 
 - Title under 60 characters: primary keyword first, then `| ProServ`.
-- Meta description under 155 characters: keyword, a reason to call, and 079 895 0496.
+- Meta description under 155 characters: keyword, a reason to call, and 077 264 4869.
 - One H1 containing the primary keyword, and the keyword within the first 100 words.
 - Secondary keywords used naturally in H2s and body copy, never stuffed.
 

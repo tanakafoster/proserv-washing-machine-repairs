@@ -6,7 +6,7 @@ Search engines compare your business details across the web. Use the block below
 
 ```
 Business name:  ProServ Washing Machine Repairs
-Phone:          079 895 0496
+Phone:          077 264 4869
 Website:        https://proservwashingmachinerepairs.co.za/
 Email:          info@proservwashingmachinerepairs.co.za
 Address:        Service-area business, no public address. Area: Gauteng
@@ -15,13 +15,13 @@ Category:       Washing machine repair / Appliance repair
 Areas served:   Johannesburg, Pretoria, Centurion, Sandton, Midrand, East Rand
 ```
 
-Where a directory asks for an international number, use **+27 79 895 0496**.
+Where a directory asks for an international number, use **+27 77 264 4869**.
 
 ### Short description (about 250 characters)
-> Mobile washing machine repairs across Gauteng. We repair front loaders, top loaders and washer-dryers from all major brands at your home, with a clear quote before any work starts. Call or WhatsApp 079 895 0496.
+> Mobile washing machine repairs across Gauteng. We repair front loaders, top loaders and washer-dryers from all major brands at your home, with a clear quote before any work starts. Call or WhatsApp 077 264 4869.
 
 ### Long description (about 500 characters)
-> ProServ Washing Machine Repairs is a mobile repair service covering Johannesburg, Pretoria, Centurion, Sandton, Midrand and the East Rand. Our technicians come to your home, diagnose the fault and quote before starting. We fix drainage, spin, leaks, error codes, door locks, bearings, pumps, motors, heating elements and control boards on all major brands, and we install and service washing machines. Every repair is covered by our warranty. Call or WhatsApp 079 895 0496.
+> ProServ Washing Machine Repairs is a mobile repair service covering Johannesburg, Pretoria, Centurion, Sandton, Midrand and the East Rand. Our technicians come to your home, diagnose the fault and quote before starting. We fix drainage, spin, leaks, error codes, door locks, bearings, pumps, motors, heating elements and control boards on all major brands, and we install and service washing machines. Every repair is covered by our warranty. Call or WhatsApp 077 264 4869.
 
 ## Where to list (in this order)
 
