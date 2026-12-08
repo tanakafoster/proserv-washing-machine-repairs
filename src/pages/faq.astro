@@ -6,6 +6,7 @@ import CtaBand from '../components/CtaBand.astro';
 import { site, areaUrl, brandUrl, hoursText, hasHours } from '../data/site';
 import { brands } from '../data/brands';
 import { faqSchema } from '../lib/schema';
+import { heroImage } from '../data/heroImages';
 const f = site.facts;
 
 /** "A, B and C" */
@@ -85,14 +86,17 @@ const groups = [
   },
 ];
 const all = groups.flatMap((g) => g.items);
+const heroImg = heroImage('/faq/');
 ---
 <BaseLayout
+  preloadImage={{ src: heroImg.src }}
   title="Washing Machine Repair Questions (FAQ) | ProServ"
   description={`Answers to washing machine repair questions: booking, the call-out fee, quotes, warranty, brands, problems and safety. Call ${site.phone.display}.`}
   crumbs={[{ name: 'FAQ', href: '/faq/' }]}
   schema={[faqSchema(all)]}
 >
   <PageHero
+    image={heroImg}
     h1="Washing machine repair questions"
     eyebrow="FAQ"
     intro={`<p>Straight answers to the washing machine repair questions people ask before, during and after a repair: booking, the call-out fee and quotes, the warranty, the machines and brands we work on, common problems and safety. Can't find yours? Call or WhatsApp us and we'll help.</p>`}

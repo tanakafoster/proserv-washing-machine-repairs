@@ -8,6 +8,7 @@ import CtaBand from '../../components/CtaBand.astro';
 import { errorGuides } from '../../data/errorCodes';
 import { site, errorCodeUrl } from '../../data/site';
 import { faqSchema } from '../../lib/schema';
+import { heroImage } from '../../data/heroImages';
 const faqs = [
   { q: 'Why did my machine show a code and then carry on?', a: 'Some codes are warnings rather than faults. An unbalanced load or too much foam can make the machine pause, try to correct the problem and then continue, sometimes with a gentler spin. If it finishes and the washing is fine, there\'s nothing to fix, but a warning that appears on most washes is worth looking into.' },
   { q: 'Can load shedding cause an error code?', a: 'Yes. Some machines show a power interruption code when the supply is cut mid-cycle, and others simply stop. Restart the programme once the power is back and stable. If the machine won\'t respond at all after an outage, see our guide to a <a href="/problems/washing-machine-wont-turn-on/">washing machine that won\'t turn on</a>.' },
@@ -17,14 +18,17 @@ const faqs = [
   { q: 'Can a technician see codes my machine showed earlier?', a: 'Often, yes. Many modern machines keep a short record of recent faults that a technician can read in a service or test mode, which helps when a fault comes and goes. Tell us everything you\'ve noticed anyway, even if the code has cleared.' },
   { q: 'Where can I find the manual for my machine?', a: 'Most manufacturers publish their manuals online, searchable by model number, and the model number is on the rating sticker on the machine. Keep the troubleshooting section handy, because it lists the codes your exact model uses.' },
 ];
+const heroImg = heroImage('/error-codes/');
 ---
 <BaseLayout
+  preloadImage={{ src: heroImg.src }}
   title="Washing Machine Error Codes by Brand | ProServ"
   description={`Washing machine error codes explained for LG, Samsung, Bosch and Defy, with safe first checks. Code won't clear? Call ${site.phone.display}.`}
   crumbs={[{ name: 'Error codes', href: '/error-codes/' }]}
   schema={[faqSchema(faqs)]}
 >
   <PageHero
+    image={heroImg}
     h1="Washing machine error codes"
     eyebrow="Error code guides"
     intro={`<p>Washing machine error codes are your machine's way of telling you which step it couldn't finish: filling, draining, locking the door, balancing the load, heating the water or turning the drum. Pick your brand below for a guide to its common codes, or read on to understand what any code is telling you, which checks are safe and which codes mean you should stop using the machine.</p>`}

@@ -10,6 +10,7 @@ import { serviceIcon, problemIcon } from '../../components/icon-maps';
 import { problems, problemUrl, type Problem } from '../../data/problems';
 import { serviceBySlug, serviceUrl } from '../../data/services';
 import { faqSchema } from '../../lib/schema';
+import { heroImage } from '../../data/heroImages';
 
 export function getStaticPaths() {
   return problems.map((p) => ({ params: { slug: p.slug }, props: { p } }));
@@ -18,14 +19,16 @@ const { p } = Astro.props as { p: Problem };
 const path = problemUrl(p.slug);
 const service = serviceBySlug(p.serviceSlug)!;
 const others = problems.filter((o) => o.slug !== p.slug);
+const heroImg = heroImage(path);
 ---
 <BaseLayout
+  preloadImage={{ src: heroImg.src }}
   title={p.title}
   description={p.description}
   crumbs={[{ name: 'Problems', href: '/problems/' }, { name: p.name, href: path }]}
   schema={[faqSchema(p.faqs)]}
 >
-  <PageHero h1={p.h1} intro={p.intro} eyebrow="Common washing machine problems" />
+  <PageHero image={heroImg} h1={p.h1} intro={p.intro} eyebrow="Common washing machine problems" />
   <LongFormSection reservedIds={['other-problems']}>
     <Fragment set:html={p.body} />
     <Fragment slot="aside">

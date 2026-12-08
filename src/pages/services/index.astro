@@ -10,6 +10,7 @@ import { serviceIcon } from '../../components/icon-maps';
 import { services, serviceUrl } from '../../data/services';
 import { site } from '../../data/site';
 import { faqSchema } from '../../lib/schema';
+import { heroImage } from '../../data/heroImages';
 const f = site.facts;
 const faqs = [
   { q: 'Which service should I book if I don\'t know what\'s wrong?', a: 'Book a repair for your type of machine and describe what it\'s doing. The technician diagnoses the fault at your home, so you don\'t need to work out the cause first. If the machine turns out to need a part or a service instead, the quote will say so.' },
@@ -19,14 +20,17 @@ const faqs = [
   { q: 'Can you move my machine to a new spot in the house?', a: 'Yes, as part of our installation service. The technician disconnects the machine, connects it to the tap and drain at the new spot, levels it and runs a test wash. If there\'s no tap or drain point where you want the machine, a plumber will need to add them before the move. Moving it yourself? Our guide on <a href="/blog/how-to-move-a-washing-machine/">how to move a washing machine</a> covers draining it and refitting the transit bolts.' },
   { q: 'Is servicing worth it if my machine is working fine?', a: 'For a machine that runs a load or more a day, usually yes. Hoses perish, filters clog and bearings wear gradually, and a service finds these before they turn into a breakdown. A lightly used machine that\'s only a year or two old mostly needs you to keep the filter, drawer and door seal clean.' },
 ];
+const heroImg = heroImage('/services/');
 ---
 <BaseLayout
+  preloadImage={{ src: heroImg.src }}
   title="Washing Machine Repair Services | ProServ"
   description={`Washing machine repair services at your home: front and top loaders, washer-dryers, installation, servicing and parts. Call ${site.phone.display}.`}
   crumbs={[{ name: 'Services', href: '/services/' }]}
   schema={[faqSchema(faqs)]}
 >
   <PageHero
+    image={heroImg}
     h1="Washing machine repair services"
     eyebrow="What we do"
     intro={`<p>ProServ's washing machine repair services cover the whole life of a machine: fixing front loaders, top loaders and washer-dryers, installing and plumbing in new machines, servicing machines that work hard, and replacing worn parts. Everything happens at your home. A technician comes to you, finds the fault and gives you a quote before any work starts. We repair all major washing machine brands, and if a repair doesn't make financial sense, we'll tell you.</p>`}

@@ -6,6 +6,7 @@ import Faq from '../components/Faq.astro';
 import CtaBand from '../components/CtaBand.astro';
 import { faqSchema } from '../lib/schema';
 import { site } from '../data/site';
+import { heroImage } from '../data/heroImages';
 const f = site.facts;
 const path = '/repair-or-replace/';
 /** The number in running text, kept on one line on phones. */
@@ -40,14 +41,17 @@ const faqs = [
     a: `Measure the space, including room for the door or lid to open, and note where the tap and drain are. Choose a capacity that suits your household rather than the biggest drum on offer, compare the energy labels, and decide whether a front loader or a top loader suits the way you wash.`,
   },
 ];
+const heroImg = heroImage(path);
 ---
 <BaseLayout
+  preloadImage={{ src: heroImg.src }}
   title="Repair or Replace Your Washing Machine? | ProServ"
   description={`Repair or replace your washing machine? Weigh up age, fault, repair cost and condition with our honest guide. Advice on ${site.phone.display}.`}
   crumbs={[{ name: 'Repair or replace', href: path }]}
   schema={[faqSchema(faqs)]}
 >
   <PageHero
+    image={heroImg}
     h1="Should you repair or replace your washing machine?"
     eyebrow="Honest advice"
     intro={`<p>Deciding whether to repair or replace a washing machine comes down to a few questions: how old it is, what has failed, what the repair costs next to a comparable new machine, whether the parts are still made, and what shape the rest of the machine is in. A repair is often the better value, but not always. This guide works through each question the way a technician weighs it up, so you can make the call with confidence.</p>`}

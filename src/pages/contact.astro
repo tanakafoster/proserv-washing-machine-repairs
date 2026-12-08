@@ -9,7 +9,9 @@ import Faq from '../components/Faq.astro';
 import { site, telHref, whatsappHref, mailHref, hoursText, hasHours, areaList, areaUrl } from '../data/site';
 import { brands, otherBrands } from '../data/brands';
 import { faqSchema } from '../lib/schema';
+import { heroImage } from '../data/heroImages';
 const path = '/contact/';
+const heroImg = heroImage(path);
 const f = site.facts;
 const thankYou = `${site.url}/thank-you/`;
 /** "A, B and C" */
@@ -66,6 +68,9 @@ const selectCls = `${fieldCls} appearance-none bg-[url("data:image/svg+xml,%3Csv
         <h1 class="type-page-h1">Book a washing machine repair</h1>
         <p class="type-lead mt-5 max-w-[62ch]">The quickest way to book a washing machine repair is to call or WhatsApp us. Tell us the brand, the model number if you have it, and what the machine is doing: a photo of the error code or a short video helps. Prefer to write? Send the form and we'll call or WhatsApp you back to arrange a time.</p>
         <ContactButtons class="mt-8" size="lg" />
+        <div class="relative mt-8 hidden overflow-hidden lg:block rounded-2xl border border-line bg-surface shadow-[var(--shadow-float)]" style={`aspect-ratio: ${heroImg.width} / ${heroImg.height}`}>
+          <img src={heroImg.src} alt={heroImg.alt} width={heroImg.width} height={heroImg.height} loading="eager" decoding="async" class="absolute inset-0 h-full w-full object-cover object-center" />
+        </div>
       </div>
 
       <div class="card-surface overflow-hidden lg:col-start-2 lg:row-span-2 lg:row-start-1">

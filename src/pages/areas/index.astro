@@ -8,6 +8,7 @@ import CtaBand from '../../components/CtaBand.astro';
 import { site, areaUrl, areaList } from '../../data/site';
 import { areaContent } from '../../data/areas';
 import { faqSchema } from '../../lib/schema';
+import { heroImage } from '../../data/heroImages';
 const f = site.facts;
 const faqs = [
   { q: 'What if I live outside these six areas?', a: `Call or WhatsApp us with your suburb anyway. We cover ${areaList()}, and we'll tell you honestly whether a technician can reach you before anything is booked.` },
@@ -23,14 +24,17 @@ const cardText = (slug: string) => {
   const s = areaContent[slug]?.suburbs.slice(0, 4) ?? [];
   return s.length > 1 ? `Suburbs include ${s.slice(0, -1).join(', ')} and ${s[s.length - 1]}.` : '';
 };
+const heroImg = heroImage('/areas/');
 ---
 <BaseLayout
+  preloadImage={{ src: heroImg.src }}
   title="Washing Machine Repairs Gauteng: Areas | ProServ"
   description={`Washing machine repairs across Gauteng: ${areaList()}. Call ${site.phone.display}.`}
   crumbs={[{ name: 'Areas', href: '/areas/' }]}
   schema={[faqSchema(faqs)]}
 >
   <PageHero
+    image={heroImg}
     h1="Washing machine repairs across Gauteng"
     eyebrow="Areas we cover"
     intro={`<p>ProServ provides mobile washing machine repairs across Gauteng. A technician drives to your home, finds the fault and quotes before any work starts, so there's no need to load a heavy machine into a car. Our call-outs cover ${areaList()}. Choose your area below for local details and the suburbs we work in, or call or WhatsApp if you're not sure whether we reach you.</p>`}

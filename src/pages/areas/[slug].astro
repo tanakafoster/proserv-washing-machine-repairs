@@ -12,6 +12,7 @@ import { site, areaUrl } from '../../data/site';
 import { areaContent, type AreaContent } from '../../data/areas';
 import { services, serviceUrl } from '../../data/services';
 import { serviceSchema, faqSchema } from '../../lib/schema';
+import { heroImage } from '../../data/heroImages';
 
 export function getStaticPaths() {
   return site.areas.map((a) => {
@@ -24,14 +25,16 @@ type Area = (typeof site.areas)[number];
 const { area, c } = Astro.props as { area: Area; c: AreaContent };
 const path = areaUrl(area.slug);
 const nearby = c.nearby.map((s) => site.areas.find((a) => a.slug === s)).filter(Boolean) as Area[];
+const heroImg = heroImage(path);
 ---
 <BaseLayout
+  preloadImage={{ src: heroImg.src }}
   title={c.title}
   description={c.description}
   crumbs={[{ name: 'Areas', href: '/areas/' }, { name: area.name, href: path }]}
   schema={[serviceSchema({ name: `Washing machine repairs ${area.inName}`, description: c.description, path, areaName: area.name }), faqSchema(c.faqs)]}
 >
-  <PageHero h1={c.h1} intro={c.intro} eyebrow={`Serving ${area.label}`} />
+  <PageHero image={heroImg} h1={c.h1} intro={c.intro} eyebrow={`Serving ${area.label}`} />
   <LongFormSection reservedIds={['svc-h', 'nearby-h']}>
     <Fragment set:html={c.body} />
     {c.suburbs.length > 0 && (
