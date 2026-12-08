@@ -3,12 +3,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import LongFormSection from '../components/LongFormSection.astro';
 import EmailText from '../components/EmailText.astro';
 import { site, areaList, mailHref } from '../data/site';
+import { heroImage } from '../data/heroImages';
 // Change this date whenever the policy changes, including when the GTM ID in site.ts is filled in
 // (the analytics wording below switches on automatically with it).
 const updated = '7 November 2026';
 const f = site.facts;
 // Same check as BaseLayout: Google Tag Manager, and Google Analytics with it, only loads once a real container ID is set.
 const analytics = /^GTM-[A-Z0-9]+$/.test(site.gtmId) && site.gtmId !== 'GTM-XXXXXXX';
+const heroImg = heroImage('/privacy-policy/');
 ---
 <BaseLayout
   title="Privacy Policy | ProServ"
@@ -16,10 +18,13 @@ const analytics = /^GTM-[A-Z0-9]+$/.test(site.gtmId) && site.gtmId !== 'GTM-XXXX
   crumbs={[{ name: 'Privacy policy', href: '/privacy-policy/' }]}
 >
   <section class="pt-5 pb-8 md:pb-10 lg:pt-8">
-    <div class="container-site">
-      <p class="type-eyebrow mb-3">Your information</p>
-      <h1 class="type-page-h1">Privacy policy</h1>
-      <p class="mt-4 text-sm text-ink-soft">Last updated: {updated}</p>
+    <div class="container-site grid items-center gap-8 lg:grid-cols-[minmax(0,1fr)_24rem] lg:gap-14">
+      <div>
+        <p class="type-eyebrow mb-3">Your information</p>
+        <h1 class="type-page-h1">Privacy policy</h1>
+        <p class="mt-4 text-sm text-ink-soft">Last updated: {updated}</p>
+      </div>
+      <img src={heroImg.src} alt={heroImg.alt} width={heroImg.width} height={heroImg.height} loading="eager" decoding="async" class="hidden aspect-[3/2] w-full rounded-2xl border border-line object-cover shadow-[var(--shadow-float)] lg:block" />
     </div>
   </section>
   <LongFormSection booking={false} tight>

@@ -18,7 +18,7 @@ export const services: Service[] = [
     h1: 'Front loader repairs at your home',
     primaryKeyword: 'front loader repairs',
     summary: 'Bearings, pumps, door locks, seals, brushes and control boards on front loading machines.',
-    image: { src: '/images/service-front-loader.webp', alt: 'Illustration of a front loader washing machine with its door open and a spanner beside it', width: 960, height: 640 },
+    image: { src: '/images/service-front-loader.webp', alt: 'A technician using a spanner on the door hinge of an open front loader washing machine', width: 960, height: 640 },
     intro: `<p>Front loader repairs are done at your home, whether the machine won't drain, spin, heat or unlock, or leaks or roars on the spin. The technician finds the failed part and quotes before work starts, and most repairs are finished on the same visit when the part is available.</p>`,
     body: `
 <h2>How a front loader works</h2>
@@ -105,7 +105,7 @@ export const services: Service[] = [
     h1: 'Top loader repairs, done at your home',
     primaryKeyword: 'top loader repairs',
     summary: 'Lid switches, belts, clutches, gearboxes, pumps and suspension on top loading machines.',
-    image: { src: '/images/service-top-loader.webp', alt: 'Illustration of a top loader washing machine with its lid open', width: 960, height: 640 },
+    image: { src: '/images/service-top-loader.webp', alt: 'A technician leaning into a top loader washing machine with its lid open', width: 960, height: 640 },
     intro: `<p>Our top loader repairs cover agitator and pulsator machines that won't wash, spin, drain or fill, or that bang and walk across the floor on the spin. A technician comes to your home, finds the worn part and quotes before any work starts.</p>`,
     body: `
 <h2>How a top loader works</h2>
@@ -183,7 +183,7 @@ export const services: Service[] = [
     h1: 'Washer dryer repairs for combo machines',
     primaryKeyword: 'washer dryer repairs',
     summary: 'Drying heaters, fans, condensers and sensors, plus the washing faults, on combo machines.',
-    image: { src: '/images/service-washer-dryer.webp', alt: 'Illustration of a washer dryer with warm air rising from the drum and a stack of folded towels', width: 960, height: 640 },
+    image: { src: '/images/service-washer-dryer.webp', alt: 'A technician shining a torch into a washer dryer, with folded towels on the counter above', width: 960, height: 640 },
     intro: `<p>Washer dryer repairs at your home cover both halves of a combo machine: the drying side that won't heat or leaves clothes damp, and the washing side that won't drain, spin or unlock. The technician tests both and quotes before any work starts.</p>`,
     body: `
 <h2>How a washer-dryer dries your washing</h2>
@@ -257,7 +257,7 @@ export const services: Service[] = [
     h1: 'Washing machine installation and plumbing-in',
     primaryKeyword: 'washing machine installation',
     summary: 'New or moved machines connected, levelled, transit bolts removed and tested.',
-    image: { src: '/images/service-installation.webp', alt: 'Illustration of a washing machine connected to a wall tap and a drain pipe, with a spirit level on top', width: 960, height: 640 },
+    image: { src: '/images/service-installation.webp', alt: 'A technician connecting the inlet hose of a washing machine to the wall tap, with a spirit level on top of the machine', width: 960, height: 640 },
     intro: `<p>Washing machine installation done properly means the transit bolts are out, the water and drain connections suit the machine, it stands level and a test run proves it all works. That goes for new machines, second-hand ones and machines moving house with you.</p>`,
     body: `
 <h2>What a proper installation involves</h2>
@@ -332,7 +332,7 @@ export const services: Service[] = [
     h1: 'Washing machine servicing and maintenance',
     primaryKeyword: 'washing machine servicing',
     summary: 'A full check of filters, hoses, seals, bearings and brushes to catch problems early.',
-    image: { src: '/images/service-servicing.webp', alt: 'Illustration of a washing machine beside a service checklist and a toolbox', width: 960, height: 640 },
+    image: { src: '/images/service-servicing.webp', alt: 'A technician in gloves cleaning the door seal and detergent drawer of a front loader washing machine', width: 960, height: 640 },
     intro: `<p>Washing machine servicing is a check-up for a machine that still works, so worn hoses, blocked filters, tired brushes and noisy bearings are found before they fail. The technician works through the machine at your home and quotes for any repair before doing it.</p>`,
     body: `
 <h2>What a typical service checks</h2>
@@ -420,7 +420,7 @@ export const services: Service[] = [
     h1: 'Washing machine parts replacement',
     primaryKeyword: 'washing machine parts replacement',
     summary: 'Pumps, motors, bearings, door seals, boards, heating elements and more, fitted at your home.',
-    image: { src: '/images/service-parts.webp', alt: 'Illustration of washing machine parts: a drain pump, a door seal, a drum bearing, a control board and carbon brushes', width: 960, height: 640 },
+    image: { src: '/images/service-parts.webp', alt: 'Washing machine parts laid out on a cloth: a drain pump, a door seal, a drum bearing, carbon brushes and a drive belt', width: 960, height: 640 },
     intro: `<p>Washing machine parts replacement is how most faults are fixed: confirm which part has failed, fit the right one for your model and test the machine properly. Below are the parts that commonly wear or fail, the signs of trouble and what replacing each one involves.</p>`,
     body: `
 <h2>Diagnosis comes first</h2>

@@ -5,7 +5,7 @@ description: "How to clean a washing machine, front or top loader: the drum, sea
 primaryKeyword: "how to clean washing machine"
 pubDate: 2026-11-21
 image: "/images/blog-cleaning-washing-machine.webp"
-imageAlt: "Illustration of a front loader with its detergent drawer pulled out, a bucket, a scrubbing brush and a microfibre cloth"
+imageAlt: "A person in rubber gloves wiping the drum of a front loader, with a bucket and scrubbing brush beside them"
 summary: "The drum, the seal, the drawer and the filters most people forget, for front and top loaders, with what the manufacturers themselves recommend."
 faqs:
   - q: "Is a washing machine cleaner better than a hot empty wash?"

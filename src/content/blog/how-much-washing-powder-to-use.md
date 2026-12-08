@@ -5,7 +5,7 @@ description: "How much washing powder to use in a front or top loader, with the 
 primaryKeyword: "how much washing powder to use"
 pubDate: 2026-11-21
 image: "/images/blog-washing-powder.webp"
-imageAlt: "Illustration of a box of washing powder with a measuring scoop, beside a front loader with its detergent drawer open"
+imageAlt: "A scoop of washing powder held over the open detergent drawer of a front loader"
 summary: "The doses on popular South African packs, why front loaders need less than top loaders, and the signs that you're using too much or too little."
 faqs:
   - q: "How much washing powder should I use for a half load?"

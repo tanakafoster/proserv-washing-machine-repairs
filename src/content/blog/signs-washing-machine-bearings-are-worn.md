@@ -5,7 +5,7 @@ description: "Worn washing machine bearings cause rumbling, drum play and leaks.
 primaryKeyword: "worn washing machine bearings"
 pubDate: 2026-11-06
 image: "/images/blog-worn-bearings.webp"
-imageAlt: "Illustration of a washing machine drum bearing and seal beside the back of a drum"
+imageAlt: "A technician holding up a worn drum bearing beside a washing machine with its back panel off"
 summary: "That rumble on spin might be your bearings. Here's how to tell, and why it pays to act early."
 faqs:
   - q: "How loud should a healthy machine be on spin?"
