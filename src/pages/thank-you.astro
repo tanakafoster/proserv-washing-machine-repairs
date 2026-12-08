@@ -1,12 +1,15 @@
 ---
+import { heroImage } from '../data/heroImages';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ContactButtons from '../components/ContactButtons.astro';
 import Icon from '../components/Icon.astro';
 import { hoursText, hasHours } from '../data/site';
+const heroImg = heroImage('/404/');
 ---
 <BaseLayout title="Thank You | ProServ" description="Thanks for your washing machine repair request. We'll be in touch soon." noindex crumbs={[{ name: 'Thank you', href: '/thank-you/' }]}>
   <section class="section-y">
     <div class="container-site max-w-2xl text-center">
+      <img src={heroImg.src} alt={heroImg.alt} width={heroImg.width} height={heroImg.height} loading="eager" decoding="async" class="mx-auto mb-8 aspect-[3/2] w-full max-w-md rounded-2xl border border-line object-cover shadow-[var(--shadow-float)]" />
       <span class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-brand-tint-strong text-brand-dark ring-8 ring-brand-tint" aria-hidden="true">
         <Icon name="check" class="h-8 w-8" strokeWidth={2.5} />
       </span>

@@ -1,11 +1,14 @@
 ---
+import { heroImage } from '../data/heroImages';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ContactButtons from '../components/ContactButtons.astro';
 import { site } from '../data/site';
+const heroImg = heroImage('/404/');
 ---
 <BaseLayout title="Page Not Found | ProServ" description={`Sorry, that page doesn't exist. Find washing machine repair help or call ProServ on ${site.phone.display}.`} noindex notFound>
   <section class="section-y">
     <div class="container-site max-w-2xl text-center">
+      <img src={heroImg.src} alt={heroImg.alt} width={heroImg.width} height={heroImg.height} loading="eager" decoding="async" class="mx-auto mb-8 aspect-[3/2] w-full max-w-md rounded-2xl border border-line object-cover shadow-[var(--shadow-float)]" />
       <p class="type-eyebrow mb-3 justify-center">Error 404</p>
       <h1 class="type-page-h1">Sorry, we can't find that page</h1>
       <p class="type-lead mx-auto mt-5 max-w-xl">The link may be out of date, or the address may have a typo. If your washing machine is giving trouble, one of these pages should help, or call or WhatsApp us and we'll help you work out what's wrong.</p>

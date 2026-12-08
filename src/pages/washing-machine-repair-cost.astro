@@ -6,6 +6,7 @@ import Faq from '../components/Faq.astro';
 import CtaBand from '../components/CtaBand.astro';
 import { site } from '../data/site';
 import { faqSchema } from '../lib/schema';
+import { heroImage } from '../data/heroImages';
 const f = site.facts;
 const path = '/washing-machine-repair-cost/';
 /** The number in running text, kept on one line on phones. */
@@ -96,14 +97,17 @@ const faqs = [
     a: `Only with the safe owner checks: the plug and wall switch, the tap, kinked hoses, and cleaning the pump and inlet filters as your manual describes. Switch off at the wall and unplug first, and expect some water. Opening the machine or touching electrical parts is a technician's job: a wrong guess can make the repair dearer, and water and electricity are a dangerous mix.`,
   },
 ];
+const heroImg = heroImage(path);
 ---
 <BaseLayout
+  preloadImage={{ src: heroImg.src }}
   title="Washing Machine Repair Cost in South Africa | ProServ"
   description={`Washing machine repair cost explained: parts, brand, labour and call-out fee. Get an exact quote before work starts. Call ${site.phone.display}.`}
   crumbs={[{ name: 'Repair cost', href: path }]}
   schema={[faqSchema(faqs)]}
 >
   <PageHero
+    image={heroImg}
     h1="Washing machine repair cost"
     eyebrow="Pricing explained"
     intro={`<p>Your washing machine repair cost depends on what has failed, the part it needs, your machine's brand and model, and how long the work takes. One symptom can have several causes, so an accurate price is only possible once the machine has been diagnosed. This page explains how our pricing works and what pushes a repair up or down, so the quote you get on the day makes sense.</p>`}

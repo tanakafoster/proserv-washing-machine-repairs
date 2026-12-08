@@ -10,6 +10,7 @@ import LinkCards from '../../components/LinkCards.astro';
 import { errorGuides, type ErrorGuide } from '../../data/errorCodes';
 import { brandUrl, errorCodeUrl } from '../../data/site';
 import { faqSchema } from '../../lib/schema';
+import { heroImage } from '../../data/heroImages';
 
 export function getStaticPaths() {
   return errorGuides.map((g) => ({ params: { slug: `${g.slug}-washing-machine-error-codes` }, props: { g } }));
@@ -17,14 +18,16 @@ export function getStaticPaths() {
 const { g } = Astro.props as { g: ErrorGuide };
 const path = errorCodeUrl(g.slug);
 const others = errorGuides.filter((o) => o.slug !== g.slug);
+const heroImg = heroImage(path);
 ---
 <BaseLayout
+  preloadImage={{ src: heroImg.src }}
   title={g.title}
   description={g.description}
   crumbs={[{ name: 'Error codes', href: '/error-codes/' }, { name: g.brand, href: path }]}
   schema={[faqSchema(g.faqs)]}
 >
-  <PageHero h1={g.h1} intro={g.intro} eyebrow="Error code guides" />
+  <PageHero image={heroImg} h1={g.h1} intro={g.intro} eyebrow="Error code guides" />
   <LongFormSection reservedIds={['codes-h', 'stop-h', 'other-guides']} toc>
     <Fragment set:html={g.body} />
     {/* Order: explanations and safe checks (body), the code table, technician codes and the visit

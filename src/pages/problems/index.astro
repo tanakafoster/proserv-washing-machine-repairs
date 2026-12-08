@@ -9,6 +9,7 @@ import { problemIcon } from '../../components/icon-maps';
 import { problems, problemUrl } from '../../data/problems';
 import { site } from '../../data/site';
 import { faqSchema } from '../../lib/schema';
+import { heroImage } from '../../data/heroImages';
 const f = site.facts;
 const faqs = [
   { q: 'Is it safe to keep using my machine while it has a problem?', a: 'It depends on the problem. A slow drain or an unbalanced load is fine to retry after the safe checks, but stop using the machine if it leaks, trips the electricity, smells of burning or grinds loudly on spin. Running it like that can turn a small repair into a big one, or put you at risk.' },
@@ -19,14 +20,17 @@ const faqs = [
   { q: 'Can leaving a problem make it worse?', a: 'Often, yes. Worn bearings damage the shaft seal and the tub the longer they run, a pump straining against a blockage can burn out, a slow leak can damage flooring and cupboards, and a machine that bangs on spin wears out its suspension. Booking early usually keeps the repair smaller.' },
   { q: 'My problem isn\'t listed. Can you still help?', a: 'Yes. Describe what the machine is doing when you book, even if it doesn\'t match any of the guides. The technician will find the fault at your home and quote before starting any work.' },
 ];
+const heroImg = heroImage('/problems/');
 ---
 <BaseLayout
+  preloadImage={{ src: heroImg.src }}
   title="Washing Machine Problems & What They Mean | ProServ"
   description={`Common washing machine problems explained in plain language: drainage, spin, leaks, power, doors, noise and codes. Call ${site.phone.display}.`}
   crumbs={[{ name: 'Problems', href: '/problems/' }]}
   schema={[faqSchema(faqs)]}
 >
   <PageHero
+    image={heroImg}
     h1="Common washing machine problems"
     eyebrow="What's wrong with my machine?"
     intro={`<p>Most washing machine problems show up in one of eight ways: water left in the drum, a drum that won't spin, a puddle on the floor, a machine that won't switch on, a door that won't open or lock, a loud noise on spin, an error code, or a machine that won't fill. Pick the guide that matches yours below. Each one explains the likely causes, the checks you can safely do yourself and when it's time to call a technician.</p>`}

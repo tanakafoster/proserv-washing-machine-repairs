@@ -8,6 +8,7 @@ import CtaBand from '../../components/CtaBand.astro';
 import { brands, otherBrands, trademarkNote } from '../../data/brands';
 import { site, brandUrl, errorCodeUrl } from '../../data/site';
 import { faqSchema } from '../../lib/schema';
+import { heroImage } from '../../data/heroImages';
 const f = site.facts;
 // The brand pages, in the order the "Brands with their own page" list shows them.
 const brandPages = [
@@ -35,14 +36,17 @@ const faqs = [
   { q: 'Do you repair old machines from ranges that are no longer sold?', a: 'Yes, as long as parts can still be found. Many older machines are mechanically simple and repair well, and the limit is usually parts, particularly control boards for discontinued ranges. Send us the model number and we\'ll tell you honestly what\'s possible.' },
   { q: 'Will an independent repair affect my manufacturer\'s warranty?', a: `It may. While a machine is covered by the manufacturer's warranty, the manufacturer generally expects to handle repairs, so contact them first. Once that warranty has ended, an independent repair is a sensible way to keep a good machine running, and our repairs carry a ${f.warranty} warranty on parts and labour.` },
 ];
+const heroImg = heroImage('/brands/');
 ---
 <BaseLayout
+  preloadImage={{ src: heroImg.src }}
   title="Washing Machine Repairs for All Major Brands | ProServ"
   description={`Washing machine repairs for all major brands: Defy, LG, Samsung, Bosch, Whirlpool, Hisense, AEG, Siemens, Miele and more. Call ${site.phone.display}.`}
   crumbs={[{ name: 'Brands', href: '/brands/' }]}
   schema={[faqSchema(faqs)]}
 >
   <PageHero
+    image={heroImg}
     h1="Washing machine repairs for all major brands"
     eyebrow="Brands we repair"
     intro={`<p>We do washing machine repairs for all major brands sold in South Africa: front loaders, top loaders and washer-dryers, freestanding and built in, from everyday family machines to premium European and heavy-duty American models. Choose your brand below to see the faults we fix and what to tell us when you book. If your make isn't listed, ask us anyway and we'll tell you whether we can help.</p>`}
