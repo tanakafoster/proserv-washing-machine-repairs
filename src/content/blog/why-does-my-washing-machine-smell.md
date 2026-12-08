@@ -5,7 +5,7 @@ description: "Washing machine smells musty or like rotten eggs? The real causes,
 primaryKeyword: "washing machine smell"
 pubDate: 2026-11-06
 image: "/images/blog-smelly-washing-machine.webp"
-imageAlt: "Illustration of an open front loader door seal with a cleaning cloth and a spray bottle"
+imageAlt: "A woman pulling back the rubber door seal of a front loader to check for mould, with a spray bottle beside her"
 summary: "Musty, mouldy or rotten-egg smell? Here's where it comes from and how to get rid of it for good."
 faqs:
   - q: "Can I clean my washing machine with vinegar or bicarbonate of soda?"

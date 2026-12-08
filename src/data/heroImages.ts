@@ -58,6 +58,7 @@ const byPath: Record<string, HeroImage> = {
   '/washing-machine-repair-cost/': img('cost', 'A technician writing on a clipboard beside a washing machine with its top panel removed'),
   '/repair-or-replace/': img('repair-or-replace', 'A technician standing between an old worn washing machine and a new one'),
   '/contact/': img('contact', 'A woman sending a message on her phone at the kitchen table while a technician works on a washing machine behind her'),
+  '/privacy-policy/': img('privacy', 'A tidy desk with a closed laptop, a cup of coffee and a phone, with a washing machine in the laundry beyond'),
   '/404/': img('laundry-calm', 'A smiling technician kneeling beside a front loader washing machine and a basket of folded towels'),
 };
 

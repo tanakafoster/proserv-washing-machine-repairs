@@ -5,7 +5,7 @@ description: "Front loader vs top loader: cleaning, water and power use, cost, s
 primaryKeyword: "front loader vs top loader"
 pubDate: 2026-11-06
 image: "/images/blog-front-vs-top-loader.webp"
-imageAlt: "Illustration of a front loader washing machine next to a top loader"
+imageAlt: "A front loader and a top loader washing machine side by side in a laundry"
 summary: "An honest comparison from a repairer who works on both: cleaning, running costs, space, and what goes wrong."
 faqs:
   - q: "Can a front loader go where my top loader used to stand?"

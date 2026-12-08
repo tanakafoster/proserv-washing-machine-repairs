@@ -5,7 +5,7 @@ description: "Washing machine tripping the electricity or earth leakage? What ca
 primaryKeyword: "washing machine tripping electricity"
 pubDate: 2026-11-21
 image: "/images/blog-tripping-electricity.webp"
-imageAlt: "Illustration of a household DB board with one switch tripped down, next to a washing machine with a warning symbol"
+imageAlt: "A technician checking a tripped switch at a household DB board, with a washing machine in the laundry behind"
 summary: "Why a washing machine trips the earth leakage or a breaker, what the moment it trips tells a technician, and what you can safely do in the meantime."
 faqs:
   - q: "What's the difference between the earth leakage tripping and a breaker tripping?"

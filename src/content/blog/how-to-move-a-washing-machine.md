@@ -5,7 +5,7 @@ description: "How to move a washing machine without damage: refitting the transi
 primaryKeyword: "how to move a washing machine"
 pubDate: 2026-11-21
 image: "/images/blog-moving-washing-machine.webp"
-imageAlt: "Illustration of a front loader strapped upright to a hand trolley, with a spanner and a set of transit bolts beside it"
+imageAlt: "Two people moving a front loader washing machine strapped upright to a hand trolley through a doorway"
 summary: "Moving house or just moving the machine? How to drain it, lock the drum with the transit bolts, carry it upright and set it up again without leaks or shaking."
 faqs:
   - q: "Can I lay a washing machine on its side to move it?"

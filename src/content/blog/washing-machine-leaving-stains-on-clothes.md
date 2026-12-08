@@ -5,7 +5,7 @@ description: "Washing machine leaving stains on clothes? What white, grey, greas
 primaryKeyword: "washing machine leaving stains on clothes"
 pubDate: 2026-11-21
 image: "/images/blog-stains-on-clothes.webp"
-imageAlt: "Illustration of a white shirt with grey and brown marks held up beside an open front loader, with a magnifying glass over one of the marks"
+imageAlt: "A woman looking at grey marks on a white T-shirt beside an open front loader"
 summary: "White streaks, grey smudges, greasy spots, rust and black flecks each point to a different cause. Here's how to tell them apart and stop them."
 faqs:
   - q: "Why do white marks only show up on my dark clothes?"

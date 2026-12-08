@@ -8,7 +8,9 @@
 //   npm run images -- logo         rebuild the text logo (only if you still use it)
 //   npm run images -- --force      rebuild everything: OVERWRITES real photos and your logo
 //
-// The pictures on the site are illustrations, not photos. Any of them can be replaced with a real
+// NOTE (Dec 2026): every page picture is now an AI-generated photo from Higgsfield (see
+// src/data/heroImages.ts), so never run `photos` or `--force`: they would put the old drawings back.
+// The pictures on the site were first drawn as illustrations. Any of them can be replaced with a real
 // photo of the SAME file name and size; after that, don't run `photos` or `--force` again.
 // To change an illustration, edit its SVG in scripts/illustrations/ and run `npm run images -- photos`.
 //
