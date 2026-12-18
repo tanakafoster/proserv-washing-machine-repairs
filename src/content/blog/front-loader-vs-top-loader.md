@@ -19,7 +19,7 @@ faqs:
   - q: "Is a machine with an inverter motor worth paying more for?"
     a: "It's a plus rather than a must. Quiet running and no carbon brushes to replace are real advantages, but the bearings, the electronics and the overall build still decide how long a machine lasts. Weigh it alongside capacity, spin speed and the other points on your list."
   - q: "Is a twin tub worth considering?"
-    a: "It can be, if you don't mind a hands-on wash. One tub washes and a second one spins, and you fill it, set the timers and lift the wet washing across yourself. Twin tubs are compact and the wash itself is quick, but an automatic front or top loader does all of that for you while you get on with other things."
+    a: "It can be, if you don't mind a hands-on wash. One tub washes and a second one spins, and you fill it, set the timers and lift the wet washing across yourself. Twin tubs are compact and the wash itself is quick, but an automatic front or top loader does all of that for you while you get on with other things. If you already have one that has stopped working, see <a href=\"/services/twin-tub-repairs/\">twin tub repairs</a>."
 ---
 
 Front loader vs top loader is one of the first choices you face when buying a new washing machine. Both types clean well, both have loyal fans and both can last for years. The right one depends on your space, your water and power situation, how much you wash and how you like to load. Because we repair both, we look at them from a different angle to a showroom: how they wash, what they cost to run and what tends to wear out.

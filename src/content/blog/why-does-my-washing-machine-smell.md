@@ -47,7 +47,7 @@ The rubber seal around the door (also called the door boot or gasket) has deep f
 
 ### The detergent drawer and its housing
 
-Detergent and softener don't always rinse fully out of the drawer. What's left turns sticky and grows mould, in the drawer and in the housing behind it, out of sight.
+Detergent and softener don't always rinse fully out of the drawer. What's left turns sticky and grows mould, in the drawer and in the housing behind it, out of sight. If softener is still sitting in the drawer after the wash, see [washing machine not taking fabric softener](/problems/washing-machine-not-taking-fabric-softener/).
 
 ### The drain pump filter and sump
 

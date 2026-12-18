@@ -53,7 +53,7 @@ UK appliance repair site Whitegoods Help lists the usual suspects when a washing
 
 ### The heating element
 
-The element is a metal tube that heats the water. If its insulation breaks down, it leaks current to earth once it's switched on and warming up. It's one of the most common causes of all, and it explains why some machines run happily on a cold wash but trip a few minutes into a hot one.
+The element is a metal tube that heats the water. If its insulation breaks down, it leaks current to earth once it's switched on and warming up. It's one of the most common causes of all, and it explains why some machines run happily on a cold wash but trip a few minutes into a hot one. An element can also fail without tripping anything, and then the washing simply comes out cold: see [washing machine not heating](/problems/washing-machine-not-heating/).
 
 ### The mains filter (suppressor)
 

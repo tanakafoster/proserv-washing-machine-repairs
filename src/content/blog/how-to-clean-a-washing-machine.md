@@ -170,7 +170,7 @@ A clean sorts out most residue, but some problems only look like dirt. Book a te
 - **Water still sitting in the drum** after you've cleaned the pump filter. The pump or the drain hose may be the problem; see our guide to a [washing machine not draining](/problems/washing-machine-not-draining/).
 - **A filter that's stuck, cracked or won't seal.** A broken filter cap or housing needs a new part, which our [parts replacement service](/services/washing-machine-parts-replacement/) can supply and fit.
 - **A leak that started after cleaning** and doesn't stop once you've reseated the filter and the drawer. Our guide to a [washing machine leaking](/problems/washing-machine-leaking/) covers the other causes.
-- **Water coming out of the drawer, or detergent left behind in it,** even when the drawer is spotless. That points to low water pressure, a blocked inlet filter or a weak inlet valve.
+- **Water coming out of the drawer, or detergent left behind in it,** even when the drawer is spotless. That points to low water pressure, a blocked inlet filter or a weak inlet valve. Our guide to a [washing machine not taking fabric softener](/problems/washing-machine-not-taking-fabric-softener/) goes through the causes.
 - **A burning smell, or the earth leakage tripping** at any point. Switch the machine off at the wall if the plug and socket are dry, or at the DB board if they're wet, then leave it off and call a technician. Our article on a [washing machine tripping the electricity](/blog/washing-machine-tripping-electricity/) explains what a trip means.
 
 ## The bottom line

@@ -237,7 +237,7 @@ export const problems: Problem[] = [
 <p>The rubber seal around a front loader's door folds back on itself, and the folds trap water, lint, hair and small items. Over time, underwires, coins and sharp objects nick or split the rubber, and mould and old detergent can perish it.</p>
 <p>A sock caught between the seal and the glass holds the seal open and lets water out on every turn of the drum. If the door has dropped on worn hinges, it may not press evenly against the seal either.</p>
 <h3>The detergent drawer</h3>
-<p>When powder cakes in the compartments, the softener siphon blocks or the drawer housing clogs with residue, the incoming water backs up and spills out of the front. Very high mains pressure can push water out too, and so can filling a compartment past its MAX line.</p>
+<p>When powder cakes in the compartments, the softener siphon blocks or the drawer housing clogs with residue, the incoming water backs up and spills out of the front. Very high mains pressure can push water out too, and so can filling a compartment past its MAX line. Our guide to a <a href="/problems/washing-machine-not-taking-fabric-softener/">washing machine not taking fabric softener</a> explains how the drawer and its siphon work. If water spills because the drum itself keeps filling, see <a href="/problems/washing-machine-keeps-filling-with-water/">washing machine keeps filling with water</a>.</p>
 
 <h2>Leaks at the back</h2>
 <p>The inlet hose screws onto the tap at one end and the machine at the other, with a rubber washer sealing each connection. Those washers flatten and perish with age, and over-tightening can crack the plastic nuts. The hose itself can split or bulge, and a bulging hose is a warning sign, because it can burst and flood a room in minutes.</p>
@@ -336,7 +336,7 @@ export const problems: Problem[] = [
 
 <h2>Settings that make a machine seem dead</h2>
 <ul>
-  <li><strong>Child lock.</strong> A key or lock symbol means the buttons are locked. Your manual shows which button to hold to turn it off.</li>
+  <li><strong>Child lock.</strong> A key or lock symbol means the buttons are locked. Your manual shows which button to hold to turn it off, and our <a href="/blog/washing-machine-symbols/">washing machine symbols guide</a> shows the child lock icons on common machines.</li>
   <li><strong>Delay start.</strong> If a timer is set, the machine waits before starting and may show a countdown. Cancel it as your manual describes.</li>
   <li><strong>The programme dial.</strong> On a machine with a dial, check that it points at a programme and not at Off.</li>
   <li><strong>Standby.</strong> Many machines switch the display off after a few minutes without use. Press the power button again before you choose a programme.</li>
@@ -368,7 +368,7 @@ export const problems: Problem[] = [
 </ol>
 
 <h2>Load shedding and surges</h2>
-<p>Power interruptions are hard on washing machines. When electricity returns to an area the voltage can spike or flicker, and the board and mains filter take the hit. A machine cut off mid-cycle can also be left with water in the drum and the door locked.</p>
+<p>Power interruptions are hard on washing machines. When electricity returns to an area the voltage can spike or flicker, and the board and mains filter take the hit. A machine cut off mid-cycle can also be left with water in the drum and the door locked. If the display is frozen or garbled once the power is back, a power reset often clears it: see <a href="/blog/how-to-reset-a-washing-machine/">how to reset a washing machine</a>.</p>
 <p>Switching off at the wall when the power goes, and waiting a few minutes after it returns before switching on, reduces the risk. A good plug-in surge protector, rated for the machine's full load and plugged straight into the wall socket rather than a multi-plug, adds another layer. Our guide to <a href="/blog/protect-washing-machine-from-load-shedding/">protecting your washing machine from load shedding</a> covers it in more depth.</p>
 
 <h2>What the technician tests and repairs</h2>
@@ -635,7 +635,7 @@ export const problems: Problem[] = [
 <p>For other makes, start with your manual and our brand pages for <a href="${brandUrl('whirlpool')}">Whirlpool</a>, <a href="${brandUrl('hisense')}">Hisense</a>, <a href="${brandUrl('aeg')}">AEG</a>, <a href="${brandUrl('siemens')}">Siemens</a>, <a href="${brandUrl('miele')}">Miele</a>, <a href="${brandUrl('smeg')}">Smeg</a> and <a href="${brandUrl('speed-queen')}">Speed Queen</a>, or send us the code with your model number.</p>
 
 <h2>Flashing lights instead of a code</h2>
-<p>Machines without a digital display show faults with a pattern of flashing lights, or by lighting up an unusual combination of programme or option lights. The manual explains the pattern for your model. Count the flashes, note which lights are on, or take a short video, which is easier than describing it.</p>
+<p>Machines without a digital display show faults with a pattern of flashing lights, or by lighting up an unusual combination of programme or option lights. The manual explains the pattern for your model. Count the flashes, note which lights are on, or take a short video, which is easier than describing it. Some symbols aren't faults at all, such as a child lock or a delayed start: our guide to <a href="/blog/washing-machine-symbols/">washing machine symbols</a> explains the common ones.</p>
 
 <h2>Find your model number</h2>
 <p>The model number is on a rating label. On a front loader, look around the door opening, behind the filter flap or on the back; on a top loader, look under the lid or on the back. Your manual shows exactly where. The model number tells you, and us, exactly which code list applies. A photo of the label saves typing out a long string of letters and numbers.</p>
@@ -651,7 +651,7 @@ export const problems: Problem[] = [
 </ol>
 
 <h2>Clearing a code versus fixing it</h2>
-<p>Switching off at the wall clears the display, not the cause. If a drain code keeps returning, the pump is struggling every time you run the machine. If a heating code returns, your washing isn't getting the hot wash you chose, and some heating faults go on to trip the power. A code that comes back is the machine telling you, accurately, that something needs fixing.</p>
+<p>Switching off at the wall clears the display, not the cause. If a drain code keeps returning, the pump is struggling every time you run the machine. If a heating code returns, your washing isn't getting the hot wash you chose, and some heating faults go on to trip the power. A code that comes back is the machine telling you, accurately, that something needs fixing. Our guide on <a href="/blog/how-to-reset-a-washing-machine/">how to reset a washing machine</a> sets out the reset steps the big brands give, and when not to reset at all.</p>
 
 <h2>What the technician does with it</h2>
 <p>To a technician, the code is the starting point, not the answer. A drain code, for example, could be a blocked filter, a sock in the sump hose, a failed pump, a faulty level sensor or a board that isn't switching the pump on. The technician reads the stored fault history and runs the built-in test programme where the machine has them, then tests the parts in that family until the faulty one is confirmed. Only then do you get a quote.</p>
@@ -722,7 +722,7 @@ export const problems: Problem[] = [
 
 <h2>Overfilling, or draining while filling</h2>
 <p>The opposite fault is more urgent. If water keeps coming in after the drum is full, rises up the door glass, or appears in the drum when the machine is off, the inlet valve may be stuck open or the level sensor faulty. Switch off at the wall, close the tap and call a technician.</p>
-<p>A machine that fills and drains at the same time, so it never seems to fill, is usually siphoning. That happens when the drain hose is pushed too far down the standpipe, taped in so no air can get in, or sits too low, so the water is pulled straight out again. The hose needs to sit loosely at the height and depth your manual shows, and our <a href="/services/washing-machine-installation/">washing machine installation</a> service can set it up correctly.</p>
+<p>A machine that fills and drains at the same time, so it never seems to fill, is usually siphoning. That happens when the drain hose is pushed too far down the standpipe, taped in so no air can get in, or sits too low, so the water is pulled straight out again. The hose needs to sit loosely at the height and depth your manual shows, and our <a href="/services/washing-machine-installation/">washing machine installation</a> service can set it up correctly. Siphoning and its opposite, water that won't stop coming in, are covered in our guide to a <a href="/problems/washing-machine-keeps-filling-with-water/">washing machine that keeps filling with water</a>.</p>
 
 <h2>When to call a technician</h2>
 <p>Book a visit if the supply is good, the tap is open, the hose and filter are clear and the machine still won't fill. The same goes if the valve buzzes but no water comes in, only some compartments of the drawer empty, the machine overfills or the code keeps coming back. If the earth leakage trips at any point, leave the machine off.</p>

@@ -42,7 +42,7 @@ Gauteng's summer thunderstorms bring a lot of lightning, and a nearby strike can
 
 ### Stopping halfway through a wash
 
-A cut in the middle of a programme can leave the machine stopped with water inside, and on many machines the door stays locked until the electricity is back. Most machines handle a single interruption well and resume or restart when the power returns. Repeated flickering while the machine is trying to restart is harder on the electronics and the door lock.
+A cut in the middle of a programme can leave the machine stopped with water inside, and on many machines the door stays locked until the electricity is back. Most machines handle a single interruption well and resume or restart when the power returns. Repeated flickering while the machine is trying to restart is harder on the electronics and the door lock. If your machine stops part-way when the power hasn't gone off at all, our guide to a [washing machine that stops mid cycle](/problems/washing-machine-stops-mid-cycle/) explains what it's waiting for.
 
 ## Habits that protect your machine
 
@@ -94,7 +94,7 @@ If the power went off mid-wash:
 
 1. Switch the machine off at the wall.
 2. Wait until the power has been back and steady for a few minutes.
-3. Switch on. Many machines resume the programme by themselves. If yours doesn't, choose a rinse and spin or a drain programme to finish and empty the drum.
+3. Switch on. Many machines resume the programme by themselves. If yours doesn't, choose a rinse and spin or a drain programme to finish and empty the drum. If the display is frozen or garbled, see [how to reset a washing machine](/blog/how-to-reset-a-washing-machine/).
 4. If the door stays locked with water inside, don't force it. Let the machine drain first, and if it still won't release, see [washing machine door won't open](/problems/washing-machine-door-wont-open/).
 5. If the earth leakage or circuit breaker trips when you switch the machine on, leave it off and call a technician. This can indicate a dangerous fault.
 

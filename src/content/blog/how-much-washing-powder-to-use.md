@@ -75,7 +75,7 @@ Most overdosing isn't deliberate. It happens because powder is poured straight f
 
 ### Front loaders
 
-Most front loaders have a drawer with three compartments: one for the main wash detergent, one for fabric softener and one for a pre-wash. On many machines the main wash compartment is marked "II" or "2", the pre-wash "I" or "1", and the softener compartment carries a flower symbol, but layouts vary, so check the labels on your drawer or the manual. Sunlight's advice for its auto powder is to put it in the main wash compartment, and not directly into the drum or any other section.
+Most front loaders have a drawer with three compartments: one for the main wash detergent, one for fabric softener and one for a pre-wash. On many machines the main wash compartment is marked "II" or "2", the pre-wash "I" or "1", and the softener compartment carries a flower symbol, but layouts vary, so check the labels on your drawer or the manual. Our guide to [washing machine symbols](/blog/washing-machine-symbols/) explains the other marks on the drawer and the control panel. Sunlight's advice for its auto powder is to put it in the main wash compartment, and not directly into the drum or any other section.
 
 ### Top loaders
 

@@ -161,7 +161,7 @@ export const services: Service[] = [
 </ul>
 
 <h2>Top loader brands we repair</h2>
-<p>We repair top loaders from all major brands, including <a href="${brandUrl('defy')}">Defy</a>, <a href="${brandUrl('hisense')}">Hisense</a>, <a href="${brandUrl('lg')}">LG</a>, <a href="${brandUrl('samsung')}">Samsung</a>, <a href="${brandUrl('whirlpool')}">Whirlpool</a> and the heavy-duty <a href="${brandUrl('speed-queen')}">Speed Queen</a>. Drive systems vary between brands and models, from belts and gearboxes to direct drive motors, so the model number helps the technician prepare. You'll usually find it on a sticker under the lid or on the back of the machine, and you can send a photo of it when you <a href="/contact/">book a top loader repair</a>.</p>`,
+<p>We repair top loaders from all major brands, including <a href="${brandUrl('defy')}">Defy</a>, <a href="${brandUrl('hisense')}">Hisense</a>, <a href="${brandUrl('lg')}">LG</a>, <a href="${brandUrl('samsung')}">Samsung</a>, <a href="${brandUrl('whirlpool')}">Whirlpool</a> and the heavy-duty <a href="${brandUrl('speed-queen')}">Speed Queen</a>. Drive systems vary between brands and models, from belts and gearboxes to direct drive motors, so the model number helps the technician prepare. You'll usually find it on a sticker under the lid or on the back of the machine, and you can send a photo of it when you <a href="/contact/">book a top loader repair</a>. If yours is a twin tub rather than an automatic top loader, see our page on <a href="/services/twin-tub-repairs/">twin tub washing machine repairs</a>.</p>`,
     faqs: [
       { q: `Why does my top loader fill but not wash?`, a: `The drive usually isn't reaching the agitator or pulsator: a worn coupling, a slipping belt or a worn clutch is the usual cause. If the motor only hums without turning, a failed motor capacitor or a jam is more likely, and a lid switch or water level sensor fault can stop the wash before it starts. The technician tests each of these and quotes for whichever part has failed.` },
       { q: `Why won't my top loader spin when the lid is closed?`, a: `The lid switch or lid lock may not be telling the control board that the lid is shut, so the machine won't risk a spin. Water left in the tub or an unbalanced load will also stop it. If the tub has drained and the load is even, the switch or lock needs testing.` },
@@ -355,7 +355,7 @@ export const services: Service[] = [
 
 <h2>Getting the drain right</h2>
 <p>The drain hose usually goes into a standpipe in the wall or onto the spigot of the trap under a kitchen sink. Either way, it has to sit within the height range given in your manual: high enough to stop the machine siphoning, and low enough for the pump to lift the water out.</p>
-<p>If the hose sits too low, or is pushed too far down the standpipe, water can run out as fast as it comes in. The machine then fills and drains at the same time, washes poorly and may show an error. The hose shouldn't be sealed tightly into the pipe either: a small air gap around it stops a siphon forming and lets the water fall away freely.</p>
+<p>If the hose sits too low, or is pushed too far down the standpipe, water can run out as fast as it comes in. The machine then fills and drains at the same time, washes poorly and may show an error. The hose shouldn't be sealed tightly into the pipe either: a small air gap around it stops a siphon forming and lets the water fall away freely. If a machine keeps filling even with the hose set up correctly, see our guide to a <a href="/problems/washing-machine-keeps-filling-with-water/">washing machine that keeps filling with water</a>.</p>
 <div class="callout callout-tip"><p><strong>Tip:</strong> a drain hose hooked loosely over the edge of a sink or bath can jump out when the pump pushes hard and flood the floor. If that's your only option for now, tie the hose securely so it can't slip.</p></div>
 
 <h2>Levelling and where the machine stands</h2>
@@ -547,7 +547,7 @@ export const services: Service[] = [
 <h3>Heating element</h3>
 <p><strong>What it does:</strong> heats the water in the bottom of a front loader's tub, with a temperature sensor reporting to the board. Many top loaders have none and use hot water from the geyser.</p>
 <p><strong>Signs it has failed:</strong> cold washes, a cycle that stalls while heating, a heating error, or the earth leakage tripping when the heat comes on.</p>
-<p><strong>What replacing it involves:</strong> the element is drawn out of its seal in the tub through the front or back panel, replaced and tested for leakage to earth. It's technician work only, so if the machine trips the power, leave it switched off at the wall.</p>
+<p><strong>What replacing it involves:</strong> the element is drawn out of its seal in the tub through the front or back panel, replaced and tested for leakage to earth. It's technician work only, so if the machine trips the power, leave it switched off at the wall. Related: <a href="/problems/washing-machine-not-heating/">washing machine not heating</a>.</p>
 
 <h2>Other parts we replace</h2>
 <ul>
