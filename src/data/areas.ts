@@ -33,7 +33,7 @@ export interface AreaContent {
 
 export const areaContent: Record<string, AreaContent> = {
   johannesburg: {
-    title: 'Washing Machine Repairs Johannesburg | ProServ',
+    title: 'Washing Machine Repairs Johannesburg, at Your Home | ProServ',
     description: `Washing machine repairs in Johannesburg: Randburg, Roodepoort, the northern suburbs and the south. Quote before work starts. Call ${site.phone.display}.`,
     h1: 'Washing machine repairs in Johannesburg',
     intro: `<p>ProServ does washing machine repairs in Johannesburg at your home, from Parkhurst and Northcliff to Randburg, Roodepoort and the southern suburbs. Our technician finds the fault and gives you a quote before any work starts.</p>`,
@@ -107,8 +107,8 @@ export const areaContent: Record<string, AreaContent> = {
     nearby: ['sandton', 'midrand', 'east-rand'],
   },
   pretoria: {
-    title: 'Washing Machine Repairs Pretoria | ProServ',
-    description: `Washing machine repairs in Pretoria: Pretoria East, Hatfield, Montana, Silverton and more. We quote at your home first. Call ${site.phone.display}.`,
+    title: 'Washing Machine Repairs Pretoria, at Your Home | ProServ',
+    description: `Washing machine repairs in Pretoria: Pretoria East, Hatfield, Montana, Silverton and more. We quote at your home before any work. Call ${site.phone.display}.`,
     h1: 'Washing machine repairs in Pretoria',
     intro: `<p>For washing machine repairs in Pretoria, ProServ comes to your home, whether that's a student flat in Hatfield, a house in Montana or an estate in Pretoria East. A technician finds the fault on the spot and gives you a price before any work begins.</p>`,
     suburbs: [
@@ -167,7 +167,7 @@ export const areaContent: Record<string, AreaContent> = {
     nearby: ['centurion', 'midrand'],
   },
   centurion: {
-    title: 'Washing Machine Repairs Centurion | ProServ',
+    title: 'Washing Machine Repairs Centurion, at Your Home | ProServ',
     description: `Washing machine repairs in Centurion, from Lyttelton and Eldoraigne to Irene and Olievenhoutbosch. Quote before any work. Call ${site.phone.display}.`,
     h1: 'Washing machine repairs in Centurion',
     intro: `<p>Washing machine repairs in Centurion, done at your home: ProServ covers established suburbs such as Lyttelton and Eldoraigne, the complexes of Rooihuiskraal and Wierdapark, and the estates around Irene. You get a quote at your door, before any work begins.</p>`,
@@ -238,7 +238,7 @@ export const areaContent: Record<string, AreaContent> = {
     nearby: ['pretoria', 'midrand'],
   },
   sandton: {
-    title: 'Washing Machine Repairs Sandton | ProServ',
+    title: 'Washing Machine Repairs Sandton, at Your Home | ProServ',
     description: `Washing machine repairs in Sandton, Bryanston, Rivonia, Fourways and Sunninghill, including integrated machines. Quote first. Call ${site.phone.display}.`,
     h1: 'Washing machine repairs in Sandton',
     intro: `<p>ProServ carries out washing machine repairs in Sandton in homes and apartments alike, from Sandton Central and Morningside to Bryanston, Rivonia, Sunninghill and Fourways. The technician diagnoses the fault where the machine stands and quotes before any work starts.</p>`,
@@ -300,7 +300,7 @@ export const areaContent: Record<string, AreaContent> = {
     nearby: ['johannesburg', 'midrand'],
   },
   midrand: {
-    title: 'Washing Machine Repairs Midrand | ProServ',
+    title: 'Washing Machine Repairs Midrand, at Your Home | ProServ',
     description: `Washing machine repairs in Midrand: Halfway House, Vorna Valley, Kyalami, Waterfall and the smallholdings. Quote at home first. Call ${site.phone.display}.`,
     h1: 'Washing machine repairs in Midrand',
     intro: `<p>Our washing machine repairs in Midrand happen at your home, whether it's a complex in Vorna Valley or Noordwyk, an estate in Waterfall or Kyalami, or a smallholding in Blue Hills. The technician diagnoses the fault there and then, and you get a quote before any work starts.</p>`,
@@ -361,7 +361,7 @@ export const areaContent: Record<string, AreaContent> = {
     nearby: ['sandton', 'centurion', 'east-rand'],
   },
   'east-rand': {
-    title: 'Washing Machine Repairs East Rand | ProServ',
+    title: 'Washing Machine Repairs East Rand, at Your Home | ProServ',
     description: `Washing machine repairs on the East Rand: Kempton Park, Benoni, Boksburg, Germiston, Edenvale, Alberton and more. Call ProServ on ${site.phone.display}.`,
     h1: 'Washing machine repairs on the East Rand',
     intro: `<p>ProServ brings washing machine repairs on the East Rand to your door, from Kempton Park, Edenvale and Bedfordview to Germiston, Boksburg, Benoni, Springs and Alberton. The technician finds the fault at your home and quotes before any work starts.</p>`,

@@ -28,10 +28,11 @@ const heroImg = heroImage('/areas/');
 ---
 <BaseLayout
   preloadImage={{ src: heroImg.src }}
-  title="Washing Machine Repairs Gauteng: Areas | ProServ"
-  description={`Washing machine repairs across Gauteng: ${areaList()}. Call ${site.phone.display}.`}
+  title="Washing Machine Repairs Gauteng: Areas We Cover | ProServ"
+  description={`Washing machine repairs across Gauteng, at your home: ${areaList()}. Call ${site.phone.display}.`}
   crumbs={[{ name: 'Areas', href: '/areas/' }]}
   schema={[faqSchema(faqs)]}
+  pageType="CollectionPage"
 >
   <PageHero
     image={heroImg}

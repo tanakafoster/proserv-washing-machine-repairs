@@ -1,7 +1,7 @@
 ---
 title: "Front loader vs top loader: which washing machine is right for your home?"
 metaTitle: "Front Loader vs Top Loader: Which Is Better? | ProServ"
-description: "Front loader vs top loader: cleaning, water and power use, cost, space and repairs compared by a repairer. Need advice? Call {{PHONE}}."
+description: "Front loader vs top loader: cleaning, water and power use, cost, space and repairs compared by a washing machine repairer. Need advice? Call {{PHONE}}."
 primaryKeyword: "front loader vs top loader"
 pubDate: 2026-11-06
 image: "/images/blog-front-vs-top-loader.webp"

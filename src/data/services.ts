@@ -12,9 +12,9 @@ export const services: Service[] = [
     slug: 'front-loader-repairs',
     name: 'Front loader repairs',
     serviceType: 'Front loader washing machine repair',
-    title: 'Front Loader Repairs in Gauteng | ProServ',
+    title: 'Front Loader Washing Machine Repairs in Gauteng | ProServ',
     description:
-      `Front loader repairs at your home: bearings, pumps, door locks, seals, brushes and boards. Quote before any work starts. Call ${site.phone.display}.`,
+      `Front loader repairs at your home in Gauteng: bearings, pumps, door locks, seals, brushes and boards. Quote before any work starts. Call ${site.phone.display}.`,
     h1: 'Front loader repairs at your home',
     primaryKeyword: 'front loader repairs',
     summary: 'Bearings, pumps, door locks, seals, brushes and control boards on front loading machines.',
@@ -99,7 +99,7 @@ export const services: Service[] = [
     slug: 'top-loader-repairs',
     name: 'Top loader repairs',
     serviceType: 'Top loader washing machine repair',
-    title: 'Top Loader Repairs in Gauteng | ProServ',
+    title: 'Top Loader Washing Machine Repairs in Gauteng | ProServ',
     description:
       `Top loader repairs at home for machines that won't agitate, spin, drain or fill: lid switches, belts, clutches and pumps. Call ${site.phone.display}.`,
     h1: 'Top loader repairs, done at your home',
@@ -177,7 +177,7 @@ export const services: Service[] = [
     slug: 'washer-dryer-repairs',
     name: 'Washer-dryer repairs',
     serviceType: 'Washer dryer repair',
-    title: 'Washer Dryer Repairs at Home | ProServ',
+    title: 'Washer Dryer Repairs at Your Home in Gauteng | ProServ',
     description:
       `Washer dryer repairs at home for combo machines that won't dry, heat, drain or spin. Quote before any work starts. Call or WhatsApp ${site.phone.display}.`,
     h1: 'Washer dryer repairs for combo machines',
@@ -251,7 +251,7 @@ export const services: Service[] = [
     slug: 'washing-machine-installation',
     name: 'Installation and plumbing-in',
     serviceType: 'Washing machine installation',
-    title: 'Washing Machine Installation & Plumbing | ProServ',
+    title: 'Washing Machine Installation & Plumbing-In | ProServ',
     description:
       `Washing machine installation for new or moved machines: transit bolts out, hoses and drain connected, levelled and tested. Call ${site.phone.display}.`,
     h1: 'Washing machine installation and plumbing-in',
@@ -326,9 +326,9 @@ export const services: Service[] = [
     slug: 'washing-machine-servicing',
     name: 'Servicing and maintenance',
     serviceType: 'Washing machine servicing',
-    title: 'Washing Machine Servicing & Maintenance | ProServ',
+    title: 'Washing Machine Servicing & Maintenance at Home | ProServ',
     description:
-      `Washing machine servicing that catches worn hoses, filters, seals, brushes and bearings early, with a full test run. Book on ${site.phone.display}.`,
+      `Washing machine servicing at home that catches worn hoses, filters, seals, brushes and bearings early, with a full test run. Book on ${site.phone.display}.`,
     h1: 'Washing machine servicing and maintenance',
     primaryKeyword: 'washing machine servicing',
     summary: 'A full check of filters, hoses, seals, bearings and brushes to catch problems early.',
@@ -414,9 +414,9 @@ export const services: Service[] = [
     slug: 'washing-machine-parts-replacement',
     name: 'Parts replacement',
     serviceType: 'Washing machine parts replacement',
-    title: 'Washing Machine Parts Replacement | ProServ',
+    title: 'Washing Machine Parts Replacement at Home | ProServ',
     description:
-      `Washing machine parts replacement at home: pumps, motors, bearings, door seals, boards and heaters fitted and tested. Call ${site.phone.display}.`,
+      `Washing machine parts replacement at home: pumps, motors, bearings, door seals, boards and heaters fitted and tested on the spot. Call ${site.phone.display}.`,
     h1: 'Washing machine parts replacement',
     primaryKeyword: 'washing machine parts replacement',
     summary: 'Pumps, motors, bearings, door seals, boards, heating elements and more, fitted at your home.',

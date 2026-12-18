@@ -1,6 +1,6 @@
 ---
 title: "How to move a washing machine without damaging it (transit bolts explained)"
-metaTitle: "How to Move a Washing Machine Safely | ProServ"
+metaTitle: "How to Move a Washing Machine Without Damage | ProServ"
 description: "How to move a washing machine without damage: refitting the transit bolts, draining it, moving it upright and setting it up again. Call {{PHONE}}."
 primaryKeyword: "how to move a washing machine"
 pubDate: 2026-11-21

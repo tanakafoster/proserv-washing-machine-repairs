@@ -22,10 +22,11 @@ const heroImg = heroImage('/error-codes/');
 ---
 <BaseLayout
   preloadImage={{ src: heroImg.src }}
-  title="Washing Machine Error Codes by Brand | ProServ"
-  description={`Washing machine error codes explained for LG, Samsung, Bosch and Defy, with safe first checks. Code won't clear? Call ${site.phone.display}.`}
+  title="Washing Machine Error Codes by Brand, Explained | ProServ"
+  description={`Washing machine error codes explained for LG, Samsung, Bosch and Defy, from their own manuals, with safe first checks. Code won't clear? Call ${site.phone.display}.`}
   crumbs={[{ name: 'Error codes', href: '/error-codes/' }]}
   schema={[faqSchema(faqs)]}
+  pageType="CollectionPage"
 >
   <PageHero
     image={heroImg}

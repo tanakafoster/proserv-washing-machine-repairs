@@ -1,7 +1,7 @@
 ---
 title: "How to protect your washing machine from load shedding and power surges"
 metaTitle: "Protect Your Washing Machine From Load Shedding | ProServ"
-description: "How to protect your washing machine from load shedding and surges, and what to check after an outage. Need a technician? Call {{PHONE}}."
+description: "How to protect your washing machine from load shedding and power surges, and what to check after an outage. Need a technician? Call {{PHONE}}."
 primaryKeyword: "protect washing machine from load shedding"
 pubDate: 2026-11-06
 image: "/images/blog-load-shedding.webp"

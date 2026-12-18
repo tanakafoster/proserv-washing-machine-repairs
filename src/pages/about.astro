@@ -49,10 +49,11 @@ const faqs = [
 ];
 ---
 <BaseLayout
-  title="ProServ Washing Machine Repairs: About Us"
-  description={`About ProServ Washing Machine Repairs: mobile repairs at your door across Gauteng, ${f.yearsInBusiness} years of experience, quote first. Call ${site.phone.display}.`}
+  title="ProServ Washing Machine Repairs: About Us and How We Work"
+  description={`About ProServ Washing Machine Repairs: mobile repairs at your door across Gauteng, ${f.yearsInBusiness} years of experience and a quote first. Call ${site.phone.display}.`}
   crumbs={[{ name: 'About us', href: '/about/' }]}
   schema={[faqSchema(faqs)]}
+  pageType="AboutPage"
   preloadImage={{ src: hero.src }}
 >
   <PageHero

@@ -21,11 +21,12 @@ const faqs = [
 ];
 ---
 <BaseLayout
-  title="Washing Machine Tips & Advice Blog | ProServ"
+  title="Washing Machine Tips & Advice From a Repairer | ProServ"
   description={`Washing machine tips from a Gauteng repairer: cleaning, detergent doses, stains, smells, tripping power, moving house and more. Call ${site.phone.display}.`}
   crumbs={[{ name: 'Blog', href: '/blog/' }]}
   preloadImage={posts[0] && { src: posts[0].data.image }}
   schema={[faqSchema(faqs)]}
+  pageType="CollectionPage"
 >
   <PageHero
     h1="Washing machine tips and advice"

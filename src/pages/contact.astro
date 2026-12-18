@@ -55,10 +55,11 @@ const fieldCls = 'mt-1.5 block min-h-12 w-full rounded-xl border border-field bg
 const selectCls = `${fieldCls} appearance-none bg-[url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='%234b5563'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='m6%209%206%206%206-6'/%3E%3C/svg%3E")] bg-[length:1.25rem] bg-[position:right_0.875rem_center] bg-no-repeat pr-10`;
 ---
 <BaseLayout
-  title="Book a Washing Machine Repair | ProServ"
-  description={`Book a washing machine repair: call, WhatsApp or send the form and we'll arrange a technician at your door. Call ${site.phone.display}.`}
+  title="Book a Washing Machine Repair in Gauteng | ProServ"
+  description={`Book a washing machine repair: call, WhatsApp or send the form and we'll arrange a technician at your door anywhere we cover. Call ${site.phone.display}.`}
   crumbs={[{ name: 'Contact', href: path }]}
   schema={[faqSchema(faqs)]}
+  pageType="ContactPage"
 >
   <section class="pt-5 pb-12 md:pb-16 lg:pt-8 lg:pb-20">
     {/* Phones: intro, form, then the contact details. Desktop: intro and details left, form right. */}

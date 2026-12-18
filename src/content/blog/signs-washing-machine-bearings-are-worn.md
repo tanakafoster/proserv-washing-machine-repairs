@@ -1,6 +1,6 @@
 ---
 title: "6 signs of worn washing machine bearings"
-metaTitle: "Worn Washing Machine Bearings: 6 Signs | ProServ"
+metaTitle: "Worn Washing Machine Bearings: 6 Signs to Watch | ProServ"
 description: "Worn washing machine bearings cause rumbling, drum play and leaks. Learn the signs, why it matters and what a repair involves. Call {{PHONE}}."
 primaryKeyword: "worn washing machine bearings"
 pubDate: 2026-11-06

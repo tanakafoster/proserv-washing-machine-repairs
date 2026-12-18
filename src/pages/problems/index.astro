@@ -25,9 +25,10 @@ const heroImg = heroImage('/problems/');
 <BaseLayout
   preloadImage={{ src: heroImg.src }}
   title="Washing Machine Problems & What They Mean | ProServ"
-  description={`Common washing machine problems explained in plain language: drainage, spin, leaks, power, doors, noise and codes. Call ${site.phone.display}.`}
+  description={`Common washing machine problems explained in plain language: drainage, spin, leaks, power, doors, heating, noise and codes. Call ${site.phone.display}.`}
   crumbs={[{ name: 'Problems', href: '/problems/' }]}
   schema={[faqSchema(faqs)]}
+  pageType="CollectionPage"
 >
   <PageHero
     image={heroImg}
