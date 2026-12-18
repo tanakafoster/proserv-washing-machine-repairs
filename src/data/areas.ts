@@ -70,7 +70,7 @@ export const areaContent: Record<string, AreaContent> = {
 
 <h2>Complexes in Randburg and Roodepoort</h2>
 <p>Randburg and Roodepoort have a great many townhouse and cluster complexes, from Northwold, Bromhof and North Riding to Weltevredenpark and Little Falls. Access is usually through a guardhouse or a gate intercom. Send us the complex name, unit number and any gate code when you book, and tell us whether visitor parking is inside or on the street.</p>
-<p>In many townhouses the machine stands under the kitchen counter and shares a drain with the sink. If the sink gurgles or fills with grey water when the machine empties, the blockage is often in the shared trap or the drain rather than in the machine. A machine squeezed between cupboards can also kink its own hoses when it's pushed back after cleaning, which slows both filling and draining.</p>
+<p>In many townhouses the machine stands under the kitchen counter and shares a drain with the sink. If the sink gurgles or fills with grey water when the machine empties, the blockage is often in the shared trap or the drain rather than in the machine. A machine squeezed between cupboards can also kink its own hoses when it's pushed back after cleaning, which slows both filling and draining. Our pages on ${area('randburg', 'washing machine repairs in Randburg')} and ${area('roodepoort', 'washing machine repairs in Roodepoort')} cover both in more detail.</p>
 
 <h2>Family homes in the south</h2>
 <p>Mondeor, Glenvista, Bassonia, Mulbarton and Glenanda are made up largely of freestanding family homes, with some newer cluster developments, and the machine is usually in a garage, a laundry or a back room. In a busy household it may run a load or two every day. That wears the parts that work hardest: drum bearings and shock absorbers on front loaders, and suspension rods, drive couplings and lid switches on top loaders.</p>
@@ -97,7 +97,7 @@ export const areaContent: Record<string, AreaContent> = {
 <p>Call or WhatsApp us, or use our ${link('/contact/', 'booking form')}, with your suburb, the brand and model, and what the machine is doing. We aim to arrive ${f.arrivalTime} on urgent call-outs, depending on where the technician is working. The technician diagnoses the fault and quotes before any work starts. ${callout}</p>
 <p>Every repair carries a ${f.warranty} warranty on parts and labour, and we bring ${f.yearsInBusiness} years of washing machine repair experience to each job. Our ${link('/', 'washing machine repair service')} page explains how it works across Gauteng.</p>`,
     faqs: [
-      { q: `Do you come out to Randburg and Roodepoort?`, a: `Yes. Both are part of our Johannesburg area, from Ferndale, Blairgowrie and North Riding in Randburg to Florida, Weltevredenpark and Ruimsig in Roodepoort.` },
+      { q: `Do you come out to Randburg and Roodepoort?`, a: `Yes. Both are part of our Johannesburg area, from Ferndale, Blairgowrie and North Riding in Randburg to Florida, Weltevredenpark and Ruimsig in Roodepoort. Each also has a page of its own: ${area('randburg', 'washing machine repairs in Randburg')} and ${area('roodepoort', 'washing machine repairs in Roodepoort')}.` },
       { q: `My machine is in a scullery or an outside room. Can you repair it there?`, a: `Yes. The technician repairs it at your home, so tell us when you book that it's in an outbuilding or the garage. A working light and a wall socket close to the machine make the job quicker and safer.` },
       { q: `Can you fix a washing machine in a flat with no lift?`, a: `Yes. The technician comes up to your flat and works on the machine there, so stairs aren't a problem. Tell us which floor you're on and where to park, because parking near older blocks can be tight.` },
       { q: `The power went off mid-wash and now the door won't open. Is the machine broken?`, a: `Probably not. Most front loaders keep the door locked while there's water inside. Once the power has been back for a few minutes, switch on and run a drain or spin, then try the door again, and call us rather than forcing it if it stays locked.` },
@@ -134,7 +134,7 @@ export const areaContent: Record<string, AreaContent> = {
 <p>For a machine that has stopped with water inside, start with our guide to ${link('/problems/washing-machine-not-draining/', 'drain problems')}, and for a stuck door see ${link('/problems/washing-machine-door-wont-open/', "washing machine door won't open")}. Landlords with several units can keep machines going between tenants with ${link('/services/washing-machine-servicing/', 'washing machine servicing')}.</p>
 
 <h2>Homes north of the Magaliesberg</h2>
-<p>Pretoria North, Annlin, Sinoville, Montana, Wonderboom and Theresapark have plenty of freestanding family homes as well as newer townhouse complexes. In many of these homes the machine stands in the garage or a back room rather than in the kitchen.</p>
+<p>Pretoria North, Annlin, Sinoville, Montana, Wonderboom and Theresapark have plenty of freestanding family homes as well as newer townhouse complexes. In many of these homes the machine stands in the garage or a back room rather than in the kitchen. Our page on ${area('pretoria-north', 'washing machine repairs in Pretoria North')} has more on these suburbs.</p>
 <p>Garage floors usually slope towards the door so that water can run out, and a washing machine standing on a slope rocks and walks on a fast spin. Adjusting the feet, or giving the machine a solid level base, often cures the noise. If it still bangs with a balanced load, the shock absorbers, springs or suspension rods may be worn: see ${link('/problems/washing-machine-noisy-when-spinning/', 'banging and shaking on the spin')} and ${link('/services/top-loader-repairs/', 'suspension repairs on top loaders')}.</p>
 
 <h2>Winter blankets and heavy loads</h2>
@@ -157,7 +157,7 @@ export const areaContent: Record<string, AreaContent> = {
 <p>We aim to arrive ${f.arrivalTime} on urgent call-outs, depending on where the technician is working, and otherwise book a time that suits you.</p>
 <p>The technician diagnoses the fault at your home and quotes before starting, and repairs carry a ${f.warranty} warranty on parts and labour. With ${f.repairsCompleted} repairs behind us, we know what to look for. The ${link('/', 'ProServ home page')} explains the rest of the service.</p>`,
     faqs: [
-      { q: `Do you cover Pretoria North, Montana and Akasia?`, a: `Yes. The suburbs north of the Magaliesberg are part of our Pretoria area, including Pretoria North, Annlin, Sinoville, Montana, Wonderboom, Doornpoort and Akasia.` },
+      { q: `Do you cover Pretoria North, Montana and Akasia?`, a: `Yes. The suburbs north of the Magaliesberg are part of our Pretoria area, including Pretoria North, Annlin, Sinoville, Montana, Wonderboom, Doornpoort and Akasia. Our page on ${area('pretoria-north', 'washing machine repairs in Pretoria North')} covers them in more detail.` },
       { q: `Can your technician get into estates such as Silver Lakes, Woodhill and Mooikloof?`, a: `Yes. Register the technician with the estate's security, or send us the access instructions when you book. If the gate needs an ID scan or a code, tell us in advance so there's no delay at the boom.` },
       { q: `I'm a student in Hatfield and my landlord pays for repairs. How does that work?`, a: `Check with your landlord before you book, and tell us who will decide on the quote. You'll get the quote after the diagnosis, before any work starts. ${callout}` },
       { q: `How can we stop the shared machine in our digs from breaking down?`, a: `Agree on a few house rules: empty pockets, don't pack the drum full, use the detergent dose on the pack, and let the door unlock by itself before opening it. The pump filter catches coins and hair ties before they reach the pump, so clean it regularly as the manual describes. Switch off at the wall and unplug first, and keep towels and a tray ready for the water.` },
@@ -418,5 +418,183 @@ export const areaContent: Record<string, AreaContent> = {
       { q: `The drain hose keeps jumping out of our laundry trough. How do I stop it?`, a: `Clip the hose into the U-shaped guide supplied with most machines and fasten the guide to the edge of the trough, so the end can't jump out when the pump pushes water through. If the hose is stretched to reach, a longer hose or a proper standpipe may be needed.` },
     ],
     nearby: ['johannesburg', 'midrand'],
+  },
+  randburg: {
+    title: 'Washing Machine Repairs Randburg, at Your Home | ProServ',
+    description: `Washing machine repairs in Randburg: Ferndale, Blairgowrie, Bromhof, Olivedale, North Riding and more. Quote before any work. Call ${site.phone.display}.`,
+    h1: 'Washing machine repairs in Randburg',
+    intro: `<p>ProServ does washing machine repairs in Randburg at your home, from Ferndale, Blairgowrie and Bordeaux in the south to Bromhof, Olivedale and North Riding in the north. The technician finds the fault where the machine stands and gives you a quote before any work starts.</p>`,
+    suburbs: [
+      'Ferndale', 'Blairgowrie', 'Bromhof', 'North Riding', 'Olivedale', 'Northwold', 'Boskruin', 'Sundowner', 'Randpark Ridge',
+      'Randpark', 'Sharonlea', 'Kensington B', 'Cresta', 'Bordeaux', 'Robindale', 'Fontainebleau', 'Malanshof', 'Darrenwood',
+      'Windsor East', 'Windsor West', 'President Ridge', 'Robin Hills', 'Jukskei Park', 'Bloubosrand',
+    ],
+    body: `
+<h2>Where we work in Randburg</h2>
+<p>Randburg became a town in 1959 and has been part of the City of Johannesburg since the late 1990s, but most people still use its name for the whole run of suburbs north-west of the city's older northern suburbs. We cover all of them. Around the town centre and Cresta Shopping Centre are Ferndale, Blairgowrie, Bordeaux, Robindale, Fontainebleau, Malanshof, Darrenwood, Cresta, President Ridge and Windsor East and West. Further out come Bromhof, Sharonlea, Kensington B, Randpark, Randpark Ridge and Robin Hills, and then Boskruin, Sundowner, Northwold, Olivedale, North Riding, Bloubosrand and Jukskei Park.</p>
+<p>The N1 Western Bypass runs through Randburg, and the main routes between the suburbs are Malibongwe Drive, Beyers Naudé Drive, Republic Road, Bram Fischer Drive and Witkoppen Road. Mention the nearest of them when you book, along with your street or complex name, and the technician can plan the route around the traffic.</p>
+<p>Randburg is part of our ${area('johannesburg', 'Johannesburg area')}, which also takes in the older suburbs closer to the city, such as Northcliff, Linden, Parkhurst and Greenside. Sandton, Bryanston and the Fourways side have their own page, ${area('sandton', 'washing machine repairs in Sandton')}, and so does ${area('roodepoort', 'Roodepoort')} to the west. Whichever page you found us on, the service is the same.</p>
+
+<h2>Dogs, cats and pet hair</h2>
+<p>If you share your home with a dog or a cat, pet hair is one of the toughest things your washing machine has to deal with. Hair from blankets, baskets and towels doesn't dissolve. It clumps in the pump filter, wraps around the small impeller inside the drain pump, collects in the folds of a front loader's door seal and packs the lint filter on a top loader. A machine clogged with hair drains slowly, sprinkles hair over the next load and can end up stopping with water in the drum.</p>
+<p>A few habits keep it under control:</p>
+<ul class="checklist">
+  <li>Shake pet bedding out outside, then go over it with a lint roller or a vacuum cleaner before it goes in the machine.</li>
+  <li>Wash pet bedding and towels on their own, and leave room in the drum so the water can carry the hair away.</li>
+  <li>After a load of pet washing, run a rinse or a short wash with the drum empty, and wipe the hair out of the door seal or the rim of the tub.</li>
+  <li>Clean the pump filter on a front loader, or the lint filter on a top loader, more often than the manual suggests. Switch off at the wall and unplug first, and have a towel and a shallow tray ready for the water.</li>
+  <li>Check the care label on big dog beds. A bed with a thick foam insert soaks up a lot of water and may be too heavy for the machine once it's wet.</li>
+</ul>
+<p>If water stays in the drum, or the machine hums without draining, hair or a chewed-up toy may have reached the pump. Our guide to a ${link('/problems/washing-machine-not-draining/', 'washing machine not draining')} explains what you can safely check yourself and what to leave to a technician, and our ${link('/blog/how-to-clean-a-washing-machine/', 'washing machine cleaning guide')} shows where the filters are.</p>
+
+<h2>Second-hand and inherited machines</h2>
+<p>A machine that came with a rented flat, was handed down in the family or was bought second-hand can give years of good service, but it arrives with a history nobody wrote down. A few checks before you rely on it can save you a flood or a ruined load later:</p>
+<ol class="steps">
+  <li><strong>Make sure the transit bolts are out.</strong> On a front loader, these bolts lock the drum for moving and must come out before the machine is used. Run with them in, it shakes violently and can damage itself. Our guide on ${link('/blog/how-to-move-a-washing-machine/', 'how to move a washing machine')} shows where they sit.</li>
+  <li><strong>Look at the hoses.</strong> Cracks, bulges, stiff rubber or rusty fittings mean the inlet hose should be replaced before the first wash, not after it bursts.</li>
+  <li><strong>Clean it out.</strong> Clear the pump or lint filter and the detergent drawer, and wipe the door seal. A previous owner's coins, hair ties and old softener often turn up.</li>
+  <li><strong>Watch a full test wash.</strong> Run a short programme with the drum empty and stay nearby. It should fill, turn, drain and spin without leaks, error codes or a rumble that grows into a roar, which is the sound of ${link('/blog/signs-washing-machine-bearings-are-worn/', 'worn drum bearings')}.</li>
+  <li><strong>Find the manual.</strong> The model number is printed on a sticker or plate on the machine, and most manufacturers publish their manuals online, so you can look up the programmes and symbols.</li>
+</ol>
+<p>If anything on that list worries you, a ${link('/services/washing-machine-servicing/', 'washing machine service')} gives you a technician's view of the machine's condition, and our ${link('/repair-or-replace/', 'repair or replace guide')} helps if it turns out to need a major part.</p>
+
+<h2>Common faults, and where to read more</h2>
+<p>Whatever the suburb, the same faults come up again and again. This table gives the first thing to check for each one and the guide that explains it in full. If the first check doesn't solve it, the technician takes it from there.</p>
+<table>
+  <thead><tr><th>What the machine is doing</th><th>Check first</th><th>Read more</th></tr></thead>
+  <tbody>
+    <tr><td>Water left in the drum</td><td>The pump filter, and the drain hose for kinks</td><td>${link('/problems/washing-machine-not-draining/', 'Not draining')}</td></tr>
+    <tr><td>Clothes come out soaking wet</td><td>That the load hasn't bunched to one side</td><td>${link('/problems/washing-machine-not-spinning/', 'Not spinning')}</td></tr>
+    <tr><td>It stops part of the way through</td><td>The display for a code, and whether water is still inside</td><td>${link('/problems/washing-machine-stops-mid-cycle/', 'Stops mid cycle')}</td></tr>
+    <tr><td>Washes come out cold</td><td>The temperature and the programme you chose</td><td>${link('/problems/washing-machine-not-heating/', 'Not heating')}</td></tr>
+    <tr><td>Water keeps running in</td><td>How the drain hose sits in the standpipe</td><td>${link('/problems/washing-machine-keeps-filling-with-water/', 'Keeps filling')}</td></tr>
+    <tr><td>Softener left in the drawer</td><td>The siphon cap, and the MAX line</td><td>${link('/problems/washing-machine-not-taking-fabric-softener/', 'Not taking softener')}</td></tr>
+    <tr><td>Water on the floor</td><td>Where the water appears first</td><td>${link('/problems/washing-machine-leaking/', 'Leaking')}</td></tr>
+  </tbody>
+</table>
+
+<h2>Brands we repair in Randburg</h2>
+<p>We're an independent repairer, not an agent for any manufacturer, and we work on all major brands. That includes ${brand('defy', 'Defy')}, ${brand('lg', 'LG')}, ${brand('samsung', 'Samsung')}, ${brand('bosch', 'Bosch')}, ${brand('whirlpool', 'Whirlpool')}, ${brand('hisense', 'Hisense')}, ${brand('aeg', 'AEG')}, ${brand('siemens', 'Siemens')}, ${brand('miele', 'Miele')}, ${brand('smeg', 'Smeg')} and ${brand('speed-queen', 'Speed Queen')}, in front loaders, top loaders, washer-dryers and ${link('/services/twin-tub-repairs/', 'twin tubs')}. The names are trademarks of their owners. If a code is showing, our guides to ${codes('lg', 'LG')}, ${codes('samsung', 'Samsung')}, ${codes('bosch', 'Bosch')} and ${codes('defy', 'Defy')} error codes explain what it usually means.</p>
+
+<h2>Booking a technician in Randburg</h2>
+<p>Call or WhatsApp ${site.phone.display}, or use our ${link('/contact/', 'online booking form')}. Tell us your suburb and street or complex, the brand and model, and what the machine is doing, and send a photo of the model sticker and of any code on the display if you can. We aim to arrive ${f.arrivalTime} on urgent call-outs, depending on where the technician is working.</p>
+<p>The technician diagnoses the fault at your home and quotes before starting. ${callout} Repairs carry a ${f.warranty} warranty on parts and labour, backed by ${f.yearsInBusiness} years of fixing washing machines. Our ${link('/', 'home page')} explains how the service works across Gauteng.</p>`,
+    faqs: [
+      { q: `Do you cover North Riding, Olivedale and Jukskei Park?`, a: `Yes. They're part of our Randburg area, along with Bromhof, Boskruin, Sundowner, Northwold and Bloubosrand further north and Ferndale, Blairgowrie, Bordeaux and the Windsors in the south. If you're closer to Fourways, our Sandton page covers that side, and the service is the same.` },
+      { q: `My dog's hair keeps ending up on clean washing. Is the machine faulty?`, a: `Usually not. Hair left in the pump filter, the lint filter or the folds of the door seal gets picked up by the next load. Clean them, run a rinse with the drum empty and wash pet bedding on its own. If the machine also drains slowly or leaves water behind, hair may have reached the pump, and a technician can clear it.` },
+      { q: `Can I wash my dog's bed in the washing machine?`, a: `If the care label allows it and the bed fits loosely in the drum, usually yes. Shake and vacuum it first, wash it on its own and clean the filter afterwards. Beds with thick foam inserts hold a lot of water, so make sure the wet weight won't be more than your machine can take, or wash only the cover.` },
+      { q: `Our puppy chewed a hose behind the machine. Is it safe to use?`, a: `Not until it has been checked. Close the machine's tap, and switch off at the wall if the plug and socket are dry and you don't have to stand in water, otherwise at the DB board. A chewed inlet or drain hose is simply replaced, but if the power cable has been bitten, don't plug the machine in again until a technician has looked at it.` },
+      { q: `I've bought a second-hand machine. Can you check it before I use it?`, a: `Yes. Book a service and the technician checks the hoses, filters, door seal, drum bearings and suspension, makes sure the transit bolts are out and runs a test cycle. Any part that needs replacing is quoted separately and only fitted if you agree.` },
+      { q: `What should I look for when buying a second-hand washing machine?`, a: `Ask how old it is and why it's being sold, and see it run if you can: it should fill, drain and spin without leaks, codes or a roar on the spin. Look for rust under the machine, cracks in the door seal and perished hoses, and turn the empty drum by hand to check it moves smoothly and quietly. Note the model number too, so you can check that parts and a manual are still available.` },
+    ],
+    nearby: ['johannesburg', 'roodepoort', 'sandton'],
+  },
+  roodepoort: {
+    title: 'Washing Machine Repairs Roodepoort, at Your Home | ProServ',
+    description: `Washing machine repairs in Roodepoort: Florida, Weltevredenpark, Little Falls, Ruimsig, Wilgeheuwel and more. A quote before any work. Call ${site.phone.display}.`,
+    h1: 'Washing machine repairs in Roodepoort',
+    intro: `<p>ProServ's washing machine repairs in Roodepoort are done at your home, from the older streets of Florida and Discovery to Weltevredenpark and the newer suburbs of Little Falls, Wilgeheuwel and Ruimsig. You get a diagnosis and a quote before any work starts.</p>`,
+    suburbs: [
+      'Florida', 'Weltevredenpark', 'Little Falls', 'Ruimsig', 'Wilgeheuwel', 'Willowbrook', 'Strubensvallei', 'Roodekrans',
+      'Helderkruin', 'Constantia Kloof', 'Groblerpark', 'Bergbron', 'Florida Hills', 'Florida Park', 'Discovery', 'Horison',
+      'Maraisburg', 'Witpoortjie',
+    ],
+    body: `
+<h2>Where we work in Roodepoort</h2>
+<p>Roodepoort grew up around gold. Fred and Harry Struben found it on the farm Wilgespruit in 1884, two years before George Harrison's find at Langlaagte set off the Witwatersrand gold rush. The town that grew there became a municipality in 1904 and a city in 1977, when Florida, Maraisburg and Hamburg were joined to it, and since the late 1990s it has been part of the City of Johannesburg.</p>
+<p>We cover the whole of it. In the older suburbs, such as Florida, Florida Hills, Florida Park, Discovery, Horison, Maraisburg and Witpoortjie, many homes are freestanding houses, and some have been in the same family for years. Weltevredenpark, between Beyers Naudé Drive and Hendrik Potgieter Road, was largely built in the 1970s and 1980s, and Constantia Kloof, Groblerpark, Bergbron, Roodekrans and Helderkruin mix family homes with townhouse complexes. Little Falls, Strubensvallei, Wilgeheuwel, Willowbrook and Ruimsig are home to many newer complexes and security estates.</p>
+<p>Ontdekkers Road, Hendrik Potgieter Road, Christiaan de Wet Road, 14th Avenue, Main Reef Road and the N1 Western Bypass carry most of the traffic. When you book, a landmark helps as much as a street name: Clearwater Mall, Westgate, Florida Lake, the Kloofendal Nature Reserve or the Walter Sisulu National Botanical Garden.</p>
+<p>Roodepoort is part of our ${area('johannesburg', 'Johannesburg area')}, and ${area('randburg', 'Randburg')}, to the north-east, has a page of its own. Whichever page you found us on, the technician, the quote and the warranty are the same.</p>
+
+<h2>Young families and busy machines</h2>
+<p>Weltevredenpark and the suburbs around it have long been popular with young families, and a family washing machine works harder than most. It runs more loads, more of them hot, and it swallows more small things. A few habits help it cope:</p>
+<ul class="checklist">
+  <li><strong>Keep small items in a mesh laundry bag.</strong> Baby socks, bibs and hair ties slip into the folds of the door seal or get pulled into the pump filter, and one that gets past the filter can jam the pump.</li>
+  <li><strong>Empty pockets and check for toys.</strong> A toy car or a building block bangs against the drum and the glass, and small ones can wedge between the drum and the tub.</li>
+  <li><strong>Use the child lock.</strong> Most modern machines have one, so small fingers can't change the programme or stop the wash part-way. Our guide to ${link('/blog/washing-machine-symbols/', 'washing machine symbols')} shows what the child lock looks like on common models.</li>
+  <li><strong>Don't overdo the powder.</strong> More detergent doesn't mean cleaner baby clothes, and too much leaves residue behind. Our guide to ${link('/blog/how-much-washing-powder-to-use/', 'how much washing powder to use')} gives the doses on popular packs, and an extra rinse helps if your child has sensitive skin.</li>
+  <li><strong>Mind the door.</strong> Leaving the door ajar after a wash lets the drum dry out, but only do it where small children and pets can't climb in or shut themselves inside.</li>
+</ul>
+<p>Hot washes for bedding, towels and nappies keep the heating element busy, so washes that suddenly come out cold are worth looking into: see our guide to a ${link('/problems/washing-machine-not-heating/', 'washing machine not heating')}. And a machine that stops part-way through, with a toddler nearby, may simply have been paused or switched to another programme. Our guide to a ${link('/problems/washing-machine-stops-mid-cycle/', 'washing machine that stops mid cycle')} helps you tell a pause from a fault.</p>
+
+<h2>Long-serving machines in older homes</h2>
+<p>In a home where a family has lived for years, the washing machine has often been around for a long time too: an older top loader, a twin tub that still does the heavy washing, or a front loader that has moved house more than once. Machines like these are often worth repairing, because their parts are simple and their cabinets and tubs are usually still sound.</p>
+<p>What wears out on an older machine is fairly predictable. The rubber parts go first, such as hoses, door seals, drive belts and tub seals, followed by the parts that move: drum bearings, suspension rods, shock absorbers and carbon brushes. On twin tubs and older top loaders, the timers and switches wear too. A sudden fault on an old machine doesn't automatically mean it's time to replace it. What does tip the balance is a cabinet or base that has rusted through, a cracked tub, or a part that's no longer made for the model, and if parts are a problem, the technician tells you before you approve anything.</p>
+<p>Our pages on ${link('/services/twin-tub-repairs/', 'twin tub washing machine repairs')} and ${link('/services/top-loader-repairs/', 'top loader repairs')} cover these machines in detail, and our ${link('/repair-or-replace/', 'repair or replace guide')} helps you weigh up a big repair on an older machine.</p>
+
+<h2>Newer machines in the estates</h2>
+<p>In the newer complexes and estates of Little Falls, Wilgeheuwel and Ruimsig, many machines are only a few years old, often front loaders with inverter motors and electronic controls. If yours is still under the manufacturer's warranty, contact the manufacturer first, because an outside repair can affect that cover. Some brands also give their motors a longer warranty than the rest of the machine: our ${brand('lg', 'LG')} and ${brand('samsung', 'Samsung')} pages explain how that works.</p>
+<p>Once the warranty has run out, we repair them like any other machine. Newer machines tell you a lot through their displays, so photograph any code before you switch off, and look it up in our ${link('/error-codes/', 'washing machine error code guides')}. If water won't stop running into the drum, or the machine fills and drains at the same time, the drain hose may be siphoning: our guide to a ${link('/problems/washing-machine-keeps-filling-with-water/', 'washing machine that keeps filling with water')} explains the fix.</p>
+
+<h2>Brands we repair in Roodepoort</h2>
+<p>From well-used ${brand('defy', 'Defy')} and ${brand('whirlpool', 'Whirlpool')} machines to current ${brand('lg', 'LG')}, ${brand('samsung', 'Samsung')} and ${brand('hisense', 'Hisense')} models, we repair all major washing machine brands in Roodepoort homes, including ${brand('bosch', 'Bosch')}, ${brand('siemens', 'Siemens')}, ${brand('aeg', 'AEG')}, ${brand('miele', 'Miele')}, ${brand('smeg', 'Smeg')} and ${brand('speed-queen', 'Speed Queen')}. We're independent and not linked to any of these manufacturers, whose names are their own trademarks.</p>
+
+<h2>Booking a technician in Roodepoort</h2>
+<p>Call or WhatsApp ${site.phone.display}, or ${link('/contact/', 'send us your booking online')}, with your suburb, the nearest main road or landmark, the brand and model, and what the machine is doing. If you live in an estate or complex, include the gate details. We aim to arrive ${f.arrivalTime} on urgent call-outs, depending on where the technician is working.</p>
+<p>The technician finds the fault at your home and quotes before starting. ${callout} Repairs carry a ${f.warranty} warranty on parts and labour, and with ${f.repairsCompleted} repairs behind us, there's not much we haven't seen. You'll find more about how we work on the ${link('/', 'ProServ home page')}.</p>`,
+    faqs: [
+      { q: `Do you cover Ruimsig, Wilgeheuwel and Little Falls?`, a: `Yes, along with Strubensvallei, Willowbrook, Roodekrans and Helderkruin, and the older parts of Roodepoort such as Florida, Discovery, Horison, Maraisburg and Witpoortjie. If your suburb isn't on the list, ask us.` },
+      { q: `My toddler keeps pressing the buttons mid-wash. How do I stop that?`, a: `Use the child lock. On many machines it's switched on by holding two buttons together for a few seconds, and a padlock or child symbol lights up, but the buttons differ from model to model, so check your manual. Our <a href="/blog/washing-machine-symbols/">guide to washing machine symbols</a> shows the common ones.` },
+      { q: `Where do baby socks disappear to in the washing machine?`, a: `Usually into the folds of the door seal, or down into the pump filter. Wash small items in a mesh laundry bag, check the seal after each wash and clean the pump filter regularly, switched off at the wall and unplugged. A sock that gets past the filter can jam the pump, which shows up as a machine that won't drain.` },
+      { q: `Can I wash cloth nappies in my washing machine?`, a: `Yes. Most cloth nappy makers give their own washing routine, usually a rinse followed by a long hot wash, so follow theirs. Use the detergent dose they recommend, and don't pack the drum: nappies need room to move to come out clean and well rinsed.` },
+      { q: `Can a toy in the drum damage my washing machine?`, a: `It can. Hard toys bang against the drum and the door glass, and small ones can be drawn into the pump filter or wedge between the drum and the tub, where they scrape on every turn. If you hear a new scraping or rattling, stop the machine, and once the drum is empty check the door seal and the pump filter. Anything stuck behind the drum needs a technician.` },
+      { q: `My machine is still under warranty. Should I call you or the manufacturer?`, a: `The manufacturer first. A repair by anyone else, even a good one, can affect the manufacturer's cover. Once the warranty has run out, or if the fault isn't covered, we're happy to help, and the technician quotes before any work starts.` },
+    ],
+    nearby: ['johannesburg', 'randburg'],
+  },
+  'pretoria-north': {
+    title: 'Washing Machine Repairs Pretoria North, at Home | ProServ',
+    description: `Washing machine repairs in Pretoria North: Annlin, Sinoville, Montana, Doornpoort, Akasia and more. A quote before any work. Call ${site.phone.display}.`,
+    h1: 'Washing machine repairs in Pretoria North',
+    intro: `<p>ProServ does washing machine repairs in Pretoria North at your home, in Pretoria North itself and in the suburbs around it, from Annlin and Sinoville to Montana, Doornpoort and Akasia. The technician finds the fault where the machine stands, and you get a quote before any work starts.</p>`,
+    suburbs: [
+      'Pretoria North', 'Annlin', 'Sinoville', 'Montana', 'Wonderboom', 'Montana Park', 'Doornpoort', 'Magalieskruin', 'Florauna',
+      'Dorandia', 'Amandasig', 'Akasia', 'Karenpark', 'Theresapark', 'Chantelle', 'Heatherdale', 'Ninapark', 'Eldorette',
+    ],
+    body: `
+<h2>Where we work north of the Magaliesberg</h2>
+<p>Pretoria North was first settled in 1878 and is one of the city's established suburbs, just north of the Magaliesberg. Its main streets include Paul Kruger Street, Rachel de Beer Street, Gerrit Maritz Street and Lavender Road, and with North Park Mall and its many motor dealerships, it's easy to give directions to.</p>
+<p>Most people use the name for the suburbs around it as well, and so do we. We cover Annlin, Sinoville and Wonderboom, where the Wonderboom Nature Reserve is home to the giant fig tree the suburb is named after; Montana, Montana Park, Magalieskruin and Doornpoort; Florauna, Dorandia and Amandasig; and the Akasia suburbs of Karenpark, Theresapark, Chantelle, Heatherdale, Ninapark and Eldorette. Zambezi Drive, Lavender Road and Daan de Wet Nel Drive are useful roads to mention when you book.</p>
+<p>Pretoria North is part of our ${area('pretoria', 'Pretoria area')}, which covers the rest of the city, from Hatfield and Brooklyn to the estates of Pretoria East, and ${area('centurion', 'Centurion')} has its own page too. The technician, the quote and the warranty don't change from one page to the next.</p>
+
+<h2>Hot summers and machines outside</h2>
+<p>Pretoria lies lower than Johannesburg, and its summers are hotter. Where the washing machine stands in a carport, a garage or under a patio roof, the heat and the weather work on it all year:</p>
+<ul>
+  <li><strong>Hoses and seals.</strong> Rubber perishes faster in heat and sunlight. Inlet and drain hoses harden and crack, and a front loader's door seal can dry out and split. Check the hoses at the start of every summer, and replace any that are stiff, cracked or bulging.</li>
+  <li><strong>Plastic parts.</strong> Strong sun fades and weakens plastic, so lids, detergent drawers and control panels can turn brittle and crack. Shade the machine from direct sun, or use a fitted cover while it isn't running.</li>
+  <li><strong>Rain on the controls.</strong> Summer storms can drive rain in under a carport roof. Water on the controls, the plug or the socket is dangerous, so keep them dry, and have an electrician fit a weatherproof socket if the machine's socket is outside.</li>
+  <li><strong>Mice and rats.</strong> A machine in an outbuilding is a warm, sheltered spot, and rodents chew wiring and hoses. Droppings or chewed insulation behind the machine are a reason to leave it switched off until it has been checked.</li>
+</ul>
+<p>Manufacturers' installation instructions generally say a washing machine must be kept out of the rain, so a garage or an enclosed laundry is better than an open carport if you have the choice. Our ${link('/services/washing-machine-installation/', 'installation service')} can move the machine and connect it in a better spot. If rain has reached the machine and it now trips the power, leave it switched off, and see our guide to a ${link('/blog/washing-machine-tripping-electricity/', 'washing machine tripping electricity')}.</p>
+
+<h2>Hard water and scale</h2>
+<p>If your kettle furs up quickly, or your taps and shower glass gather chalky white marks, your water is on the hard side, and the same minerals build up inside the washing machine. Scale coats the heating element, so it takes longer to heat the water and runs hotter while it does. It also narrows the small passages in the inlet valve and the detergent drawer.</p>
+<p>The signs creep up slowly:</p>
+<ul>
+  <li>Washes take longer than they used to, or come out cooler than the setting. See ${link('/problems/washing-machine-not-heating/', 'washing machine not heating')}.</li>
+  <li>Powder or softener is left behind in the drawer, because the flush is weaker. See ${link('/problems/washing-machine-not-taking-fabric-softener/', 'washing machine not taking fabric softener')}.</li>
+  <li>White or grey marks on dark clothes. See ${link('/blog/washing-machine-leaving-stains-on-clothes/', 'washing machine leaving stains on clothes')}.</li>
+  <li>The machine fills slowly, because scale and grit are blocking the small mesh filter where the hose joins it.</li>
+</ul>
+<p>Run the machine's cleaning programme, or a hot wash with the drum empty, as often as your manual recommends, and clean the detergent drawer while you're at it. Use only a cleaner or descaler that is made for washing machines and that your manual allows: some manufacturers advise against vinegar, because it can harm the rubber parts. Our ${link('/blog/how-to-clean-a-washing-machine/', 'guide to cleaning a washing machine')} sets out what Samsung, LG and Bosch recommend. If the element has already failed, it's a straightforward ${link('/services/washing-machine-parts-replacement/', 'part to replace')}.</p>
+
+<h2>Other faults, and where to read more</h2>
+<p>Our fault guides explain the common problems and the checks you can safely make before you call: a machine that ${link('/problems/washing-machine-not-draining/', "won't drain")}, ${link('/problems/washing-machine-not-spinning/', "won't spin")}, ${link('/problems/washing-machine-leaking/', 'leaks')}, ${link('/problems/washing-machine-wont-turn-on/', "won't turn on")} or ${link('/problems/washing-machine-stops-mid-cycle/', 'stops mid cycle')}, a ${link('/problems/washing-machine-door-wont-open/', "door that won't open")}, and one that ${link('/problems/washing-machine-keeps-filling-with-water/', 'keeps filling with water')}. If a code is on the display, start with our ${link('/error-codes/', 'error code guides')}. If yours is a twin tub, see our page on ${link('/services/twin-tub-repairs/', 'twin tub repairs')}.</p>
+
+<h2>Brands we repair in Pretoria North</h2>
+<p>We repair all major washing machine brands, including ${brand('defy', 'Defy')}, ${brand('lg', 'LG')}, ${brand('samsung', 'Samsung')}, ${brand('hisense', 'Hisense')}, ${brand('whirlpool', 'Whirlpool')}, ${brand('bosch', 'Bosch')}, ${brand('siemens', 'Siemens')}, ${brand('aeg', 'AEG')}, ${brand('miele', 'Miele')}, ${brand('smeg', 'Smeg')} and ${brand('speed-queen', 'Speed Queen')}, front loaders, top loaders and washer-dryers alike. ProServ is an independent repairer, not an agent for any manufacturer, and the brand names belong to their owners.</p>
+
+<h2>Booking a technician in Pretoria North</h2>
+<p>Call or WhatsApp ${site.phone.display}, or use our ${link('/contact/', 'booking form')}. Tell us your suburb and street, the brand and model, and what the machine is doing, and mention if it stands outside or in an outbuilding. We aim to arrive ${f.arrivalTime} on urgent call-outs, depending on where the technician is working.</p>
+<p>The technician diagnoses the fault at your home and quotes before any work starts. ${callout} Every repair carries a ${f.warranty} warranty on parts and labour, and we bring ${f.yearsInBusiness} years of washing machine repair experience to the job. The ${link('/', 'ProServ home page')} explains how the service works.</p>`,
+    faqs: [
+      { q: `Do you come out to Doornpoort, Theresapark and Chantelle?`, a: `Yes. They're part of our Pretoria North area, together with Annlin, Sinoville, Wonderboom, Montana, Magalieskruin, Florauna, Dorandia, Amandasig, Karenpark and the rest of Akasia. If your suburb isn't on the list, ask us.` },
+      { q: `The hoses on our outside machine have gone hard and cracked. Can you replace them?`, a: `Yes. Inlet and drain hoses are replaced at your home, and the technician checks the tap connection and the rubber washers at the same time. Until then, close the machine's tap after each wash, so a cracked hose isn't left under pressure.` },
+      { q: `How can I tell if our water is hard?`, a: `Look at your kettle and taps. If the kettle furs up with white scale within weeks, or the taps and shower glass gather chalky marks, the water is on the hard side. A machine on hard water benefits from its cleaning programme or a hot empty wash as often as the manual recommends, and from a regular clean of the detergent drawer.` },
+      { q: `Can I use a descaler in my washing machine?`, a: `Only a cleaner or descaler made for washing machines, used the way your manual describes. Bosch, for example, recommends its own washing machine cleaner and advises against vinegar, which it says is too aggressive for the rubber parts. Never mix a descaler with bleach or any other cleaner.` },
+      { q: `We found mouse droppings behind the machine. Is it safe to use?`, a: `Don't switch it on until it has been checked. Mice and rats chew wiring and hoses, and a damaged cable can give a shock or start a fire. Switch off at the wall and unplug if the plug and socket are dry, otherwise switch off at the DB board, then book a technician to check the wiring and hoses.` },
+      { q: `Rain blew onto our machine in the carport. Is it damaged?`, a: `It may not be, but don't take the chance. Leave it switched off at the DB board until it has dried out completely, then have it checked before you use it again, because water on the controls or wiring can trip the earth leakage or damage the electronics. If you can, move it somewhere the rain can't reach.` },
+    ],
+    nearby: ['pretoria', 'centurion'],
   },
 };

@@ -50,6 +50,9 @@ const byPath: Record<string, HeroImage> = {
   '/areas/washing-machine-repairs-centurion/': img('area-centurion', 'A technician carrying a toolbox along a path between townhouses in a residential complex'),
   '/areas/washing-machine-repairs-midrand/': img('area-midrand', 'A technician repairing a front loader washing machine in an open-plan estate home'),
   '/areas/washing-machine-repairs-east-rand/': img('area-east-rand', 'A technician working on a top loader washing machine in a covered outdoor laundry behind a face-brick house'),
+  '/areas/washing-machine-repairs-randburg/': img('area-randburg', 'A technician carrying a toolbox through the gate of a townhouse complex on a leafy suburban street'),
+  '/areas/washing-machine-repairs-roodepoort/': img('area-roodepoort', 'A technician working on a front loader washing machine in a scullery, with a rocky, grassy ridge visible through the window'),
+  '/areas/washing-machine-repairs-pretoria-north/': img('area-pretoria-north', 'A technician lifting a toolbox out of a white van outside a single-storey face-brick family home with a lawn and a carport'),
   // Error code guides
   '/error-codes/': img('ec-hub', 'A technician turning the programme dial of a washing machine beside a second machine'),
   '/error-codes/lg-washing-machine-error-codes/': img('ec-lg', "A technician holding a phone while turning a front loader washing machine's programme dial"),

@@ -8,34 +8,42 @@ import LinkCards from '../../components/LinkCards.astro';
 import HowItWorks from '../../components/HowItWorks.astro';
 import Icon from '../../components/Icon.astro';
 import { serviceIcon } from '../../components/icon-maps';
-import { site, areaUrl } from '../../data/site';
+import { site, areaUrl, localAreasOf } from '../../data/site';
 import { areaContent, type AreaContent } from '../../data/areas';
 import { services, serviceUrl } from '../../data/services';
 import { serviceSchema, faqSchema } from '../../lib/schema';
 import { heroImage } from '../../data/heroImages';
 
 export function getStaticPaths() {
-  return site.areas.map((a) => {
+  // Main areas plus the local pages inside them (site.localAreas), e.g. Randburg inside Johannesburg.
+  return [...site.areas, ...site.localAreas].map((a) => {
     const c = areaContent[a.slug];
     if (!c) throw new Error(`Area "${a.name}" is in src/data/site.ts but has no content in src/data/areas.ts. Add unique content before publishing it.`);
     return { params: { slug: `washing-machine-repairs-${a.slug}` }, props: { area: a, c } };
   });
 }
-type Area = (typeof site.areas)[number];
+type Area = { name: string; slug: string; inName: string; label: string; parent?: string; region?: boolean };
 const { area, c } = Astro.props as { area: Area; c: AreaContent };
 const path = areaUrl(area.slug);
-const nearby = c.nearby.map((s) => site.areas.find((a) => a.slug === s)).filter(Boolean) as Area[];
+const allAreas: Area[] = [...site.areas, ...site.localAreas];
+const nearby = c.nearby.map((s) => allAreas.find((a) => a.slug === s)).filter(Boolean) as Area[];
+/** For a local page: the main area it belongs to. For a main area: its local pages. */
+const parent = area.parent ? site.areas.find((a) => a.slug === area.parent) : undefined;
+const locals = area.parent ? [] : localAreasOf(area.slug);
+const crumbs = parent
+  ? [{ name: 'Areas', href: '/areas/' }, { name: parent.name, href: areaUrl(parent.slug) }, { name: area.name, href: path }]
+  : [{ name: 'Areas', href: '/areas/' }, { name: area.name, href: path }];
 const heroImg = heroImage(path);
 ---
 <BaseLayout
   preloadImage={{ src: heroImg.src }}
   title={c.title}
   description={c.description}
-  crumbs={[{ name: 'Areas', href: '/areas/' }, { name: area.name, href: path }]}
-  schema={[serviceSchema({ name: `Washing machine repairs ${area.inName}`, description: c.description, path, areaName: area.name }), faqSchema(c.faqs)]}
+  crumbs={crumbs}
+  schema={[serviceSchema({ name: `Washing machine repairs ${area.inName}`, description: c.description, path, areaName: area.name, areaType: area.parent || area.region ? 'Place' : 'City', image: heroImg.src }), faqSchema(c.faqs)]}
 >
   <PageHero image={heroImg} h1={c.h1} intro={c.intro} eyebrow={`Serving ${area.label}`} />
-  <LongFormSection reservedIds={['svc-h', 'nearby-h']}>
+  <LongFormSection reservedIds={['svc-h', 'nearby-h', 'local-h']}>
     <Fragment set:html={c.body} />
     {c.suburbs.length > 0 && (
       <Fragment slot="aside">
@@ -59,6 +67,18 @@ const heroImg = heroImage(path);
     items={services.map((s) => ({ href: serviceUrl(s.slug), title: s.name, text: s.summary, icon: serviceIcon(s.slug) }))}
   />
   <HowItWorks heading={`How a repair works ${area.inName}`} />
+  {locals.length > 0 && (
+    <LinkCards
+      variant="compact"
+      icon="map"
+      eyebrow="Local pages"
+      heading={`Local pages ${area.inName}`}
+      headingId="local-h"
+      intro={`Suburbs ${area.inName} with a page of their own, covering local details and the questions people there ask us.`}
+      cols={locals.length >= 3 ? 3 : 2}
+      items={locals.map((l) => ({ href: areaUrl(l.slug), kicker: 'Washing machine repairs', title: l.name }))}
+    />
+  )}
   {nearby.length > 0 && (
     <LinkCards
       alt

@@ -60,7 +60,7 @@ const menus: Menu[] = [
     title: 'Areas we cover',
     text: `Repairs at your home across ${areaList()}.`,
     allLabel: 'All areas',
-    items: site.areas.map((a) => ({ href: areaUrl(a.slug), title: a.name, icon: 'map' as IconName })),
+    items: [...site.areas, ...site.localAreas].map((a) => ({ href: areaUrl(a.slug), title: a.name, icon: 'map' as IconName })),
   },
 ];
 const links = [

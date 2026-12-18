@@ -90,6 +90,7 @@ const contactRow = 'flex min-h-11 items-center gap-3 text-[15px] text-ink-soft n
           <h2 id="f-areas" class={colHead}>Service areas</h2>
           <ul>
             {site.areas.map((a) => <li><a href={areaUrl(a.slug)} class={colLink}>Washing machine repairs {a.inName}</a></li>)}
+            {site.localAreas.map((a) => <li><a href={areaUrl(a.slug)} class={colLink}>Washing machine repairs {a.inName}</a></li>)}
             <li><a href="/areas/" class={`${colLink} font-semibold text-ink-strong`}>All service areas</a></li>
           </ul>
         </nav>

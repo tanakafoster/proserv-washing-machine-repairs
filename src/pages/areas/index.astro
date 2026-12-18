@@ -41,7 +41,15 @@ const heroImg = heroImage('/areas/');
     intro={`<p>ProServ provides mobile washing machine repairs across Gauteng. A technician drives to your home, finds the fault and quotes before any work starts, so there's no need to load a heavy machine into a car. Our call-outs cover ${areaList()}. Choose your area below for local details and the suburbs we work in, or call or WhatsApp if you're not sure whether we reach you.</p>`}
   />
   <LinkCards alt eyebrow="Areas we cover" heading="Choose your area" headingId="area-list" icon="map" items={site.areas.map((a) => ({ href: areaUrl(a.slug), title: `Washing machine repairs ${a.inName}`, text: cardText(a.slug) }))} />
-  <LongFormSection reservedIds={['area-list']}>
+  <LinkCards
+    eyebrow="Local pages"
+    heading="Suburbs with their own page"
+    headingId="local-list"
+    icon="map"
+    intro="Some busy parts of our areas have a page of their own, with the local suburbs and the questions people there ask us most."
+    items={site.localAreas.map((l) => ({ href: areaUrl(l.slug), title: `Washing machine repairs ${l.inName}`, text: `Part of our ${site.areas.find((a) => a.slug === l.parent)?.name} area. ${cardText(l.slug)}` }))}
+  />
+  <LongFormSection reservedIds={['area-list', 'local-list']}>
       <h2>How call-outs work</h2>
       <p>Booking takes a few minutes. Call or WhatsApp us, or send a request through the <a href="/contact/">booking form</a>, with your suburb, the brand of machine and what it's doing. We'll agree a time with you, and on urgent call-outs we aim to arrive {f.arrivalTime}, depending on where the technician is working. If it's urgent, for example the machine is leaking or a load of washing is locked inside, say so when you get in touch.</p>
       <p>Gauteng is a big province and traffic changes through the day, so the more detail you give when you book, the smoother the visit: the street address, the complex or estate name, and a phone number we can reach you on. When the technician arrives, they diagnose the fault and give you a quote before starting. The call-out fee is {f.calloutFee}, {f.calloutCondition}. If the part is available, most repairs are finished on the same visit, and every repair carries our {f.warranty} warranty on parts and labour.</p>
@@ -49,9 +57,9 @@ const heroImg = heroImage('/areas/');
       <h2>The six areas we cover</h2>
       <p>Each area has its own page with the suburbs we cover and local details. In short:</p>
       <h3>Johannesburg</h3>
-      <p>Our Johannesburg area runs from Randburg and Roodepoort in the north-west to Mondeor and Glenvista in the south, with established suburbs such as Parkhurst, Linden and Northcliff in between. Weltevredenpark in the west and Bassonia in the south are part of it too. It's a mix of older freestanding houses, flats and cluster complexes. See <a href={areaUrl('johannesburg')}>washing machine repairs in Johannesburg</a>.</p>
+      <p>Our Johannesburg area runs from Randburg and Roodepoort in the north-west to Mondeor and Glenvista in the south, with established suburbs such as Parkhurst, Linden and Northcliff in between. Weltevredenpark in the west and Bassonia in the south are part of it too. It's a mix of older freestanding houses, flats and cluster complexes. See <a href={areaUrl('johannesburg')}>washing machine repairs in Johannesburg</a>. Randburg and Roodepoort also have pages of their own: <a href={areaUrl('randburg')}>washing machine repairs in Randburg</a> and <a href={areaUrl('roodepoort')}>washing machine repairs in Roodepoort</a>.</p>
       <h3>Pretoria</h3>
-      <p>Pretoria stretches from Montana and Sinoville in the north to eastern suburbs such as Lynnwood, Faerie Glen, Garsfontein and Moreleta Park, with Hatfield, Brooklyn and Arcadia closer to the city centre. Homes range from student flats near the university to large family houses in the east. In rented flats around Hatfield and Brooklyn, check whether the landlord or the property manager needs to approve the repair before the visit. See <a href={areaUrl('pretoria')}>washing machine repairs in Pretoria</a>.</p>
+      <p>Pretoria stretches from Montana and Sinoville in the north to eastern suburbs such as Lynnwood, Faerie Glen, Garsfontein and Moreleta Park, with Hatfield, Brooklyn and Arcadia closer to the city centre. Homes range from student flats near the university to large family houses in the east. In rented flats around Hatfield and Brooklyn, check whether the landlord or the property manager needs to approve the repair before the visit. See <a href={areaUrl('pretoria')}>washing machine repairs in Pretoria</a>, and for the suburbs north of the Magaliesberg, our page on <a href={areaUrl('pretoria-north')}>washing machine repairs in Pretoria North</a>.</p>
       <h3>Centurion</h3>
       <p>Centurion sits between Pretoria and Midrand, with the N1 and N14 running through it. Established suburbs such as Lyttelton, Clubview and Eldoraigne sit alongside newer estates and townhouse complexes around Irene and Rooihuiskraal, and the area also takes in suburbs such as Wierdapark, Zwartkop, Highveld and Doringkloof. See <a href={areaUrl('centurion')}>washing machine repairs in Centurion</a>.</p>
       <h3>Sandton</h3>
