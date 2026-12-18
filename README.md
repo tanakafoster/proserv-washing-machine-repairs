@@ -24,12 +24,13 @@ Always run `npm run build && npm run audit` before deploying. The audit fails on
 | What | Where |
 |---|---|
 | **Phone, WhatsApp number and message, email** | `src/data/site.ts` → `phone`, `whatsapp`, `email`. Every page, meta description, FAQ and schema reads them from there, and blog posts use `{{PHONE}}` / `{{TEL}}` tokens that are filled in from it. After a change, run `npm run images -- og` (the share image shows the number) and update the docs that quote it: `grep -rn "077 264 4869" --include=*.md .` (GBP-SETUP, CITATIONS, REVIEWS) |
-| **Service areas** | `src/data/site.ts` → `areas` (`inName` and `label` say how the place reads in a sentence, e.g. "on the East Rand"). Each area also needs unique content in `src/data/areas.ts` (the build stops if it's missing, to avoid thin "doorway" pages) |
+| **Service areas** | `src/data/site.ts` → `areas` (`inName` and `label` say how the place reads in a sentence, e.g. "on the East Rand"). Each area also needs unique content in `src/data/areas.ts` (the build stops if it's missing, to avoid thin "doorway" pages). Busy places inside an area can have a local page of their own: add them to `localAreas` with the `parent` area's slug (Randburg, Roodepoort and Pretoria North so far), plus their own content in `src/data/areas.ts`. They appear in the header, the footer, the `/areas/` page and a "Local pages" block on the parent area's page |
 | **Opening hours** | `src/data/site.ts` → `hours`. While it's empty the site shows no hours anywhere; once you add them they appear in the footer, the contact page, the FAQ and the schema |
 | **Business facts** (years, repairs, reviews, arrival time, call-out fee and when it's charged, warranty) | `src/data/site.ts` → `facts`. Every page reads them from there, so a change shows everywhere after a rebuild. The call-out wording (`calloutCondition`, `calloutConditionShort`) is used on every page that mentions the call-out, so change it there if your policy differs |
 | **Postal address for the privacy policy** | `src/data/site.ts` → `postalAddress` (a PO Box is fine). POPIA asks for the responsible party's address; it shows on `/privacy-policy/` once filled in |
 | **Contact form key** | `src/data/site.ts` → `web3formsKey` (see "Contact form" below) |
 | **Google Tag Manager ID** | `src/data/site.ts` → `gtmId` (GTM only loads once this is a real `GTM-…` ID) |
+| **Search Console and Bing verification** | `src/data/site.ts` → `googleSiteVerification` and `bingSiteVerification`. Only needed if you verify with the HTML tag method: paste just the code from the `content="…"` part of the tag. Verifying the domain with a DNS TXT record needs nothing here |
 | **Google review link** | `src/data/site.ts` → `googleReviewUrl` (footer link) |
 | **Social / GBP profile links for schema** | `src/data/site.ts` → `sameAs` |
 | **Price range for schema** | `src/data/site.ts` → `priceRange` |
@@ -82,7 +83,10 @@ Import the repo. `vercel.json` sets the build, trailing slashes, and the www →
 - One primary keyword per page (`SEO-KEYWORD-MAP.md`), unique titles (< 60 chars) and meta descriptions (< 155 chars, with phone number), one H1 each.
 - `lang="en-ZA"`, canonical tags (https, non-www, trailing slash), Open Graph and Twitter tags, full favicon set.
 - JSON-LD: `HomeAndConstructionBusiness`/`LocalBusiness` on every page (stable `@id`), `Service` on service, brand and area pages, `FAQPage` where FAQs are visible, `BreadcrumbList` on inner pages, `BlogPosting` on articles. **No Review or AggregateRating markup** (add only once real reviews exist and are shown on the page).
-- `sitemap.xml` (with `lastmod`) generated on build by `integrations/sitemap.mjs`; `/thank-you/` and the 404 page are excluded. `robots.txt` points to it.
+- `sitemap.xml` (with `lastmod`) generated on build by `integrations/sitemap.mjs`; `/thank-you/` and the 404 page are excluded. `robots.txt` points to it, and lets every crawler in, AI search crawlers included.
+- `/llms.txt` (built by `src/pages/llms.txt.ts` from the same data as the pages): a plain-text summary of the business, its facts and every page, for AI assistants and AI search.
+- A `WebPage` node on every page (`CollectionPage`, `AboutPage` or `ContactPage` where it fits) tying the page to the business, the website and its breadcrumb, and an `Article` node on the problem and error code guides. Share images carry `og:image:alt` and `twitter:image:alt`.
+- Caching: `vercel.json`, `netlify.toml` and `public/.htaccess` give `/images/` a long browser cache, so after replacing a photo, give the new file a new name (or wait for caches to expire).
 - Visible breadcrumbs on inner pages; no orphan pages; descriptive anchor text.
 - Performance: static HTML, CSS inlined, self-hosted Geist font with `font-display: swap` and preload, preloaded hero image, WebP images with width/height, below-the-fold images lazy-loaded, no sliders or heavy JavaScript.
 

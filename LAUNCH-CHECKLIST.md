@@ -33,14 +33,16 @@ The site has no placeholders left: `npm run audit` fails if any `[PLACEHOLDER]`,
 
 ## 3. Google Search Console
 - [ ] Add a **Domain property** for `proservwashingmachinerepairs.co.za` (search.google.com/search-console) and verify it with the DNS TXT record at your domain registrar
+- [ ] Can't add a DNS record? Add a **URL-prefix property** for `https://proservwashingmachinerepairs.co.za/` instead, choose the **HTML tag** method, copy only the code inside `content="…"`, paste it into `googleSiteVerification` in `src/data/site.ts`, rebuild and deploy, then click Verify
 - [ ] Sitemaps → submit `https://proservwashingmachinerepairs.co.za/sitemap.xml`
 - [ ] URL Inspection → request indexing for: home, `/services/`, `/areas/`, each area page, `/contact/`
+- [ ] URL Inspection → request indexing for the ten pages added on 18 December 2026: `/problems/washing-machine-not-heating/`, `/problems/washing-machine-stops-mid-cycle/`, `/problems/washing-machine-not-taking-fabric-softener/`, `/problems/washing-machine-keeps-filling-with-water/`, `/services/twin-tub-repairs/`, `/areas/washing-machine-repairs-randburg/`, `/areas/washing-machine-repairs-roodepoort/`, `/areas/washing-machine-repairs-pretoria-north/`, `/blog/how-to-reset-a-washing-machine/` and `/blog/washing-machine-symbols/`
 - [ ] URL Inspection on `https://proservwashingmachinerepairs.co.za/thank-you/` → Test live URL: it should show "Crawl allowed: Yes" and "Indexing allowed: No: 'noindex' detected"
 - [ ] After a few days, check Pages (indexing) and Enhancements (Breadcrumbs, FAQ) for errors
 - [ ] Run 3–4 pages through the Rich Results Test (search.google.com/test/rich-results) and the Schema Markup Validator (validator.schema.org)
 
 ## 4. Bing Webmaster Tools
-- [ ] Sign in at bing.com/webmasters and **import from Google Search Console** (quickest), or verify via DNS/meta tag
+- [ ] Sign in at bing.com/webmasters and **import from Google Search Console** (quickest), or verify via DNS or the meta tag (paste the code from the `msvalidate.01` tag into `bingSiteVerification` in `src/data/site.ts`, rebuild and deploy)
 - [ ] Submit the sitemap
 - [ ] Set up Bing Places (see `CITATIONS.md`)
 
@@ -79,4 +81,6 @@ In GTM:
 ## 8. After launch
 - [ ] Run PageSpeed Insights (pagespeed.web.dev) on the home page and one area page; aim for 90+ on all four scores
 - [ ] Check Search Console weekly for the first month
+- [ ] Check that `https://proservwashingmachinerepairs.co.za/llms.txt` loads and lists every page
+- [ ] If the Google Ads account is reinstated, point the Randburg and Roodepoort ad groups at their new local pages instead of the Johannesburg page
 - [ ] Publish two blog articles a month (`CONTENT-PLAN.md`)

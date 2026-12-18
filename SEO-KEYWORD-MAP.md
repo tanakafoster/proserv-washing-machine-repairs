@@ -36,6 +36,7 @@ Not targeted (utility pages): `/thank-you/` (noindex), `/privacy-policy/`, `404`
 |---|---|---|
 | `/services/front-loader-repairs/` | front loader repairs | front loader washing machine repairs, front loader bearing replacement, front loader door seal replacement |
 | `/services/top-loader-repairs/` | top loader repairs | top loader washing machine repairs, top loader not agitating, top loader gearbox repair |
+| `/services/twin-tub-repairs/` | twin tub washing machine repairs | twin tub repairs, twin tub not spinning, twin tub spinner not working, twin tub not draining |
 | `/services/washer-dryer-repairs/` | washer dryer repairs | washer dryer not drying, washer dryer combo repairs, washer dryer heating element |
 | `/services/washing-machine-installation/` | washing machine installation | washing machine plumbing, plumbing in a washing machine, dishwasher and washing machine connection |
 | `/services/washing-machine-servicing/` | washing machine servicing | washing machine maintenance, washing machine service cost |
@@ -53,6 +54,10 @@ Not targeted (utility pages): `/thank-you/` (noindex), `/privacy-policy/`, `404`
 | `/problems/washing-machine-noisy-when-spinning/` | washing machine noisy when spinning | washing machine shaking, washing machine banging, loud washing machine |
 | `/problems/washing-machine-showing-error-code/` | washing machine showing error code | error code on display, washing machine flashing lights, washing machine fault code |
 | `/problems/washing-machine-not-filling-with-water/` | washing machine not filling with water | washing machine no water coming in, inlet valve fault, washing machine slow to fill |
+| `/problems/washing-machine-not-heating/` | washing machine not heating | washing machine not heating water, washing machine heating element, washing machine washing cold |
+| `/problems/washing-machine-stops-mid-cycle/` | washing machine stops mid cycle | washing machine stops mid cycle with water in it, washing machine stops before spin, washing machine stops at rinse |
+| `/problems/washing-machine-not-taking-fabric-softener/` | washing machine not taking fabric softener | fabric softener left in drawer, washing machine not taking detergent, washing powder left in drawer |
+| `/problems/washing-machine-keeps-filling-with-water/` | washing machine keeps filling with water | washing machine filling and draining at the same time, washing machine overfilling, water trickling in when off |
 
 ## Brand pages
 
@@ -89,12 +94,17 @@ Pattern: `washing machine repairs [area]`. Areas come from `src/data/site.ts`.
 
 | URL | Primary keyword | Secondary keywords |
 |---|---|---|
-| `/areas/washing-machine-repairs-johannesburg/` | washing machine repairs Johannesburg | washing machine repair Johannesburg, washing machine technician Johannesburg, Randburg washing machine repairs |
+| `/areas/washing-machine-repairs-johannesburg/` | washing machine repairs Johannesburg | washing machine repair Johannesburg, washing machine technician Johannesburg, washing machine repairs Northcliff |
 | `/areas/washing-machine-repairs-pretoria/` | washing machine repairs Pretoria | washing machine repair Pretoria, washing machine technician Pretoria East, Pretoria washing machine repairs |
 | `/areas/washing-machine-repairs-centurion/` | washing machine repairs Centurion | washing machine repair Centurion, washing machine technician Centurion |
 | `/areas/washing-machine-repairs-sandton/` | washing machine repairs Sandton | washing machine repair Sandton, washer dryer repairs Sandton, Bryanston washing machine repairs |
 | `/areas/washing-machine-repairs-midrand/` | washing machine repairs Midrand | washing machine repair Midrand, washing machine technician Midrand |
 | `/areas/washing-machine-repairs-east-rand/` | washing machine repairs East Rand | washing machine repairs Benoni, washing machine repairs Boksburg, washing machine repairs Kempton Park |
+| `/areas/washing-machine-repairs-randburg/` | washing machine repairs Randburg | washing machine repair Randburg, Randburg washing machine repairs, washing machine technician Randburg |
+| `/areas/washing-machine-repairs-roodepoort/` | washing machine repairs Roodepoort | washing machine repair Roodepoort, washing machine technician Roodepoort, washing machine repairs Weltevredenpark |
+| `/areas/washing-machine-repairs-pretoria-north/` | washing machine repairs Pretoria North | washing machine repair Pretoria North, washing machine repairs Akasia, washing machine repairs Montana |
+
+Randburg, Roodepoort and Pretoria North are local pages inside a main area (`site.localAreas` in `src/data/site.ts`). Their URLs follow the same pattern, their breadcrumbs run Areas > parent area > local page, and the parent page links to them in its copy, its FAQ and a "Local pages" block.
 
 ## Blog articles (written)
 
@@ -109,10 +119,35 @@ Pattern: `washing machine repairs [area]`. Areas come from `src/data/site.ts`.
 | `/blog/how-much-washing-powder-to-use/` | how much washing powder to use | how much washing powder to use in top loader, how much washing powder to use in 7kg washing machine, hand washing powder in washing machine |
 | `/blog/washing-machine-leaving-stains-on-clothes/` | washing machine leaving stains on clothes | washing machine leaving white marks on clothes, washing machine leaving black marks on clothes, brown stains on clothes after washing, grey marks on clothes after washing |
 | `/blog/how-to-move-a-washing-machine/` | how to move a washing machine | washing machine transit bolts, how to move a washing machine when moving house, forgot to remove transit bolts |
+| `/blog/how-to-reset-a-washing-machine/` | how to reset washing machine | how to reset LG washing machine, how to reset Samsung washing machine, washing machine reset button |
+| `/blog/washing-machine-symbols/` | washing machine symbols | washing machine symbols meaning, washing machine child lock symbol, washing machine drawer symbols, washing symbols on clothes |
 
 The last five articles (added 21 November 2026) were picked from Google South Africa autocomplete suggestions and Google Trends, because the keyword tools connected to the project couldn't return data at the time: Ahrefs is on its free plan, Semrush had no API units left, and the Google Ads Keyword Planner allowance resets on 20 December 2026. Their keywords have no measured search volume yet, so check them in Search Console once the pages have been live for a few weeks. The remaining planned articles and their keywords are in `CONTENT-PLAN.md`.
 
+## Pages added on 18 December 2026
+
+Ten pages were added in the SEO pass of 18 December 2026: four fault guides, a twin tub service page, three local area pages and two articles. How their keywords were chosen:
+
+| Page | Evidence for the keyword | Monthly searches (South Africa) |
+|---|---|---|
+| Randburg | Semrush ZA, 7 December 2026 (Google Ads research workbook); no advertisers found | 140, measured |
+| Pretoria North | Semrush ZA, 7 December 2026 | 140, measured |
+| Roodepoort | Semrush ZA, 7 December 2026 | 40, measured |
+| Not heating, stops mid cycle, not taking fabric softener, keeps filling | Google South Africa autocomplete on 18 December 2026 (several variants each, such as "washing machine stops mid cycle with water in it") | Not measured: estimate low to medium |
+| Twin tub repairs | Autocomplete ("twin tub washing machine not spinning / not draining / spinner not working"); Defy and Hisense sell twin tubs here | Not measured: estimate low |
+| How to reset a washing machine | Autocomplete ("how to reset washing machine lg / samsung / defy / top loader") | Not measured: estimate medium |
+| Washing machine symbols | Autocomplete ("washing machine symbols meaning / drawer / samsung") | Not measured: estimate medium |
+
+Semrush had 30 API units on 18 December 2026, spent on the domain overview and the site's three ranking keywords, so the unmeasured keywords couldn't be checked. Recheck them in Search Console, or with the Keyword Planner once its allowance resets on 20 December 2026.
+
 ## Cannibalisation checks
+
+- `washing machine repairs Johannesburg` gave up its secondary keyword "Randburg washing machine repairs" to the new Randburg page, and now targets "washing machine repairs Northcliff" instead. The Johannesburg page keeps its Randburg and Roodepoort copy and links to both local pages from the body and the FAQ. The Pretoria page does the same for Pretoria North.
+- `washing machine not filling with water` vs `washing machine keeps filling with water`: opposite faults. The not-filling page covers no water or slow water; the keeps-filling page covers overfilling, siphoning and an inlet valve that won't close, and the two link to each other.
+- `washing machine not taking fabric softener` vs the leaking page's drawer section and `how much washing powder to use`: the softener page owns faults in the drawer and its siphon; the leak page covers water spilling from the drawer and links to it; the powder article covers dosing only.
+- `washing machine stops mid cycle` vs `washing machine showing error code` and `washing machine door won't open`: the stops page covers a programme that halts, with or without a code; the code page covers reading codes; the door page covers the lock. The reset article links to all three instead of repeating them.
+- `twin tub washing machine repairs` vs the Defy and Hisense brand pages: the brand pages keep their short twin tub sections and FAQs and link to the twin tub page, which goes into each fault. None of the twin tub FAQs repeat the brand pages' questions.
+- `washing machine symbols` vs the LG error code guide (CL) and the won't-turn-on page (child lock): the symbols article explains icons that aren't faults and links to the code guides for real faults.
 
 - `washing machine error codes` (hub) vs `washing machine showing error code` (problem page): the hub is a brand directory of code guides; the problem page explains what to do when any code appears and routes to the guides.
 - `washing machine repair cost` (cost page) owns "bearing replacement cost" as a secondary; the bearings blog post links to it rather than competing with prices.
