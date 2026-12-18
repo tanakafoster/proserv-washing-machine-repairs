@@ -29,6 +29,7 @@ If "Washer & dryer repair service" isn't available, use **Appliance repair servi
 |---|---|
 | Front loader repairs | Bearings, pumps, door locks, seals, brushes, heaters and control boards on all front loading washing machines. Diagnosed and quoted at your home. |
 | Top loader repairs | Lid switches, drive couplings, gearboxes, suspension rods, pumps and inlet valves on top loaders. Quote before work starts. |
+| Twin tub repairs | Wash and spin motors, timers, belts, drain valves and spin brakes on twin tub washing machines. Diagnosed and quoted at your home. |
 | Washer-dryer repairs | Drying faults (heater, fan, condenser, sensors) plus all the usual washing faults on combo washer-dryers, including integrated models. |
 | Washing machine installation | New or moved machines connected to your tap and drain, transit bolts removed, levelled and test-run. |
 | Washing machine servicing | Filters, hoses, seals, bearings, brushes and suspension checked and cleaned to prevent bigger repairs. |
@@ -39,7 +40,9 @@ If "Washer & dryer repair service" isn't available, use **Appliance repair servi
 ## Service areas
 Add each as a service area (Google allows up to 20). These are the six areas in `src/data/site.ts` plus some of their biggest suburbs: keep the two in step if your areas change.
 
-Johannesburg · Pretoria · Centurion · Sandton · Midrand · Benoni · Boksburg · Kempton Park · Germiston · Edenvale · Randburg · Roodepoort · Fourways · Bryanston
+Johannesburg · Pretoria · Centurion · Sandton · Midrand · Benoni · Boksburg · Kempton Park · Germiston · Edenvale · Randburg · Roodepoort · Fourways · Bryanston · Pretoria North
+
+Randburg, Roodepoort and Pretoria North also have their own pages on the website (`site.localAreas`), so keep all three in this list.
 
 ## Other profile settings
 - **Phone:** 077 264 4869
