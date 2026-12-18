@@ -174,6 +174,80 @@ export const services: Service[] = [
     ],
   },
   {
+    slug: 'twin-tub-repairs',
+    name: 'Twin tub repairs',
+    serviceType: 'Twin tub washing machine repair',
+    title: 'Twin Tub Washing Machine Repairs in Gauteng | ProServ',
+    description:
+      `Twin tub washing machine repairs at your home in Gauteng: wash and spin motors, timers, belts, drain valves and spin brakes. Call ${site.phone.display}.`,
+    h1: 'Twin tub washing machine repairs',
+    primaryKeyword: 'twin tub washing machine repairs',
+    summary: 'Wash and spin motors, capacitors, belts, timers, drain valves, lid switches and spin brakes on twin tubs.',
+    image: { src: '/images/service-twin-tub.webp', alt: 'A technician testing the wiring under a twin tub washing machine with its front panel off, on a covered patio beside a face-brick house', width: 960, height: 640 },
+    intro: `<p>Twin tub washing machine repairs are done at your home, whether the spinner has stopped, the wash side won't churn, the water won't drain or there's a puddle under the machine. The technician tests the wash side and the spin side separately, finds the part that has failed and quotes before any work starts.</p>`,
+    body: `
+<h2>How a twin tub works</h2>
+<p>A twin tub puts two tubs side by side in one cabinet. The larger one washes: you fill it with water, add the detergent and the clothes, and a ridged plastic disc low in the tub, called the pulsator or wash plate, churns the water. The smaller one spins: you lift the washed clothes across into a perforated basket, close the lid, and the basket spins fast enough to fling the water out through its holes.</p>
+<p>Each side has its own motor. The wash motor usually turns the pulsator through a belt and pulley, while the spin motor sits right under the spin basket. The controls are mechanical: a wash timer, a spin timer and, on most models, a wash selector for normal or gentle washing and a drain selector that lets the water out of the wash tub through the drain hose. The water spun out of the clothes leaves through the same hose. Most twin tubs have no heater, so a warm wash depends on the hot water you put in.</p>
+<p>Because the two sides are independent, one can fail while the other keeps working. That makes a twin tub easier to diagnose than an automatic machine, and it's why the technician runs and tests each side on its own.</p>
+
+<h2>Twin tub faults, by symptom</h2>
+<h3>The spinner won't spin, or hums without turning</h3>
+<p>This is the most common twin tub repair. First make sure the spin lid is shut properly, because a safety switch stops the motor when it's open, and that the spin timer is actually turned on. Spread the clothes evenly around the basket and, if your machine has one, fit the inner spin cap on top of them.</p>
+<p>If the motor hums but the basket stays still, turn the spin timer off. A hum like that usually means the motor is getting power but can't start, which points to a failed motor capacitor, a brake that is sticking on, or a sock or small item that has slipped down beside the basket and jammed it. If the spinner is completely silent, the lid switch, the spin timer, the wiring and the motor are tested in turn. Our guide to a <a href="/problems/washing-machine-not-spinning/">washing machine not spinning</a> covers the automatic machines.</p>
+<h3>The spinner runs slowly, knocks or rattles</h3>
+<p>A basket that spins slowly, or stops when it's loaded, can mean a weak capacitor, a dragging brake or a worn motor. A knock that gets louder as the basket speeds up usually means the clothes have bunched to one side. Stop the spin, spread them out and try again. If it still knocks with a balanced load, the basket may be loose on its shaft, or the springs and rubber mounts that hold the spin motor steady may have worn.</p>
+<h3>The basket keeps turning after you lift the lid</h3>
+<p>When the spin lid is lifted, the motor should cut out and a brake should bring the basket to a stop within a few seconds. If it carries on spinning, the brake or the lid switch has failed, and the spinner isn't safe to use. Keep hands and children well away, turn the spin timer off, and switch off at the wall if the plug and socket are dry and you don't have to stand in water. Otherwise switch off at the DB board. Then book a repair.</p>
+<h3>The wash side fills but doesn't churn</h3>
+<p>If the pulsator stands still or barely moves, the wash motor's power isn't reaching it. A belt that has slipped off, stretched or worn smooth is the usual cause, followed by a loose pulley, or a failed capacitor if the motor hums. A wash timer that won't tick round, or a worn wash selector, can stop the wash before it starts. A tub packed too full also makes the belt slip, so take a few items out and try again before you book.</p>
+<h3>Water stays in the wash tub</h3>
+<p>Draining relies on gravity, so the end of the drain hose has to sit lower than the bottom of the machine. On many models the hose is stored clipped up on the cabinet and only drains once it's let down. If the hose is down and the drain selector is set, but the level barely drops, the usual culprits are lint packed into the drain outlet, a coin or hair clip lodged in the drain valve, or a stretched or snapped cable between the selector and the valve, so that turning the knob no longer opens it.</p>
+<h3>The wash tub empties while it's meant to be washing</h3>
+<p>This is the opposite fault: the drain valve isn't closing. Grit or lint on the valve's rubber seat, a cable that has stuck, or a selector that no longer returns properly can leave the valve slightly open, so water seeps out through the drain hose during the wash. Cleaning the valve sometimes cures it, and a worn valve or cable is replaced.</p>
+<h3>Water on the floor</h3>
+<p>Where the water appears tells you where to look. A puddle under the spin side often comes from the seal where the spin basket's shaft passes through the bottom of the spin tub. Under the wash side, it's more often the drain valve, a cracked drain hose, a loose hose clamp or the seal around the pulsator shaft. Filling the wash tub past its mark, or using so much detergent that the foam rises over the rim, can also send water down inside the cabinet. Our page on a <a href="/problems/washing-machine-leaking/">washing machine leaking</a> explains leaks in more detail.</p>
+<h3>A burning smell, or the electricity trips</h3>
+<p>Stop using the machine and switch it off as described above. Water that has splashed or overflowed onto the motors, timers or wiring can trip the earth leakage, and a motor that has overheated, often after straining against a jam or an overloaded tub, can smell hot before it fails. Leave it switched off until a technician has checked it. Our guide to a <a href="/blog/washing-machine-tripping-electricity/">washing machine tripping electricity</a> explains why resetting the trip again and again is a bad idea.</p>
+
+<div class="callout callout-safety"><p><strong>Please don't open the cabinet yourself.</strong> A twin tub's motors, capacitors, timers and wiring sit close to water, and a capacitor can hold a charge even after the machine is unplugged. Cleaning the lint filter and checking the hoses from the outside are safe owner jobs. Anything behind a panel is work for a technician.</p></div>
+
+<h2>What happens on the visit</h2>
+<p>The technician asks what each side has been doing, then runs the wash and the spin separately to see the fault first-hand. Most of the working parts are reached by taking off a panel at the back, the front or underneath, depending on the model. Capacitors are tested and discharged safely, the belt and pulleys are checked for wear, the timers are tested for switching, and the spin brake and lid switch are tested with the basket running.</p>
+<p>You get a quote before any work starts. If the part is available, most repairs are finished on the same visit. Afterwards, the machine runs a wash, a drain and a spin, and the technician checks that the basket stops promptly when the lid is lifted.</p>
+
+<h2>Is a twin tub worth repairing?</h2>
+<p>Usually, if the cabinet and the tubs are sound. The parts that wear on a twin tub, from motors, capacitors and belts to timers, seals, the drain valve, the lid switch and the brake, are simple next to the electronics of an automatic machine, and a repaired twin tub can carry on for years.</p>
+<p>Replacement deserves a closer look when the base or cabinet has rusted through, a tub has cracked, or parts for an old model are no longer available. Our <a href="/repair-or-replace/">repair or replace guide</a> sets out how to weigh it up, and if you're choosing a new machine, our comparison of <a href="/blog/front-loader-vs-top-loader/">front loaders and top loaders</a> includes a word on twin tubs.</p>
+
+<h2>Looking after a twin tub</h2>
+<ul class="checklist">
+  <li>Fill the wash tub no higher than the water level marked inside it or given in the manual, and don't pack it with more clothes than the manual allows.</li>
+  <li>Measure the detergent. Too much foam can spill over the rim and run down inside the cabinet.</li>
+  <li>Check pockets before washing. Coins, hair clips and tissues end up in the drain valve or down the side of the spin basket.</li>
+  <li>Clean the lint filter regularly, with the machine switched off at the wall and unplugged. On most twin tubs it sits inside the wash tub and lifts out.</li>
+  <li>In the spinner, spread the clothes evenly and press them down, and use the inner spin cap if your machine came with one.</li>
+  <li>Keep water off the controls and the top of the cabinet when you fill, especially if you fill from a bucket or a loose hose.</li>
+  <li>After the last load, drain and wipe out both tubs and leave the lids up so they can dry, as long as small children and pets can't reach the machine.</li>
+</ul>
+
+<h2>Twin tub brands we repair</h2>
+<p>We repair twin tubs from all major brands, including <a href="${brandUrl('defy')}">Defy</a> and <a href="${brandUrl('hisense')}">Hisense</a>, older machines as well as current ones. Parts differ between models, so a photo of the rating label, which is usually on the back or side of the cabinet, helps the technician bring the right ones. If you also have an automatic machine at home, see how we repair <a href="/services/top-loader-repairs/">top loaders</a> and <a href="/services/front-loader-repairs/">front loaders</a>.</p>
+
+<h2>What a twin tub repair costs</h2>
+<p>The price depends on the part and how long it takes to reach it: a capacitor, a belt or a lid switch is a small item, while a spin motor or a wash motor costs more. You hear the price before any work starts. The call-out fee is ${f.calloutFee}, ${f.calloutCondition}, and repairs carry a ${f.warranty} warranty on parts and labour. Our page on <a href="/washing-machine-repair-cost/">washing machine repair costs</a> explains how quotes are worked out, and you can <a href="/contact/">book a twin tub repair</a> by phone, WhatsApp or the booking form.</p>`,
+    faqs: [
+      { q: `Why does my twin tub spinner hum but not spin?`, a: `A hum with no movement usually means the spin motor is getting power but can't start. A failed motor capacitor, a brake that is sticking on, or a sock jammed beside the basket are the usual causes. Turn the spin timer off straight away, because a stalled motor overheats, and leave the cabinet closed until a technician has looked at it.` },
+      { q: `Is it normal for the spinner to stop when I lift the lid?`, a: `Yes. That's a safety feature: a switch cuts the motor and a brake stops the basket within a few seconds. What isn't normal is a basket that keeps turning with the lid up. If that happens, keep hands well away, switch the machine off and book a repair before using the spinner again.` },
+      { q: `Why does water leak from under the spin side of my twin tub?`, a: `The seal where the spin basket's shaft goes through the bottom of the spin tub is the usual cause, especially on an older machine. A cracked drain hose or a loose clamp underneath can leak there too. Wipe the floor dry, run a short spin with an empty basket and watch where the drips start, then tell us when you book.` },
+      { q: `Why does my twin tub empty itself while it's washing?`, a: `The drain valve isn't closing fully. Lint or grit on the valve's rubber seat, a sticking cable or a selector that doesn't return properly can hold it open, so the water seeps out through the drain hose during the wash. The technician cleans the valve, or replaces the valve or cable if it has worn.` },
+      { q: `Why does the wash plate slow down or stop when the tub is full of clothes?`, a: `The belt between the wash motor and the pulsator is probably slipping, or the motor's capacitor is getting weak. An overfilled tub makes both worse. Take a few items out and try again: if it still struggles with a normal load, the belt or capacitor needs replacing.` },
+      { q: `Why does my twin tub shake so much on the spin?`, a: `Usually because the clothes have bunched to one side of the basket. Stop the spin, spread them evenly, press them down and fit the spin cap if you have one. If it still shakes with a balanced load, check that the machine stands level, and if it does, the springs or rubber mounts under the spin motor may be worn.` },
+      { q: `Do you need to take my twin tub away to repair it?`, a: `No. Twin tubs are repaired where they stand, at your home. The parts that usually fail are reached through a panel on the cabinet, and most repairs are finished on the same visit when the part is available.` },
+      { q: `My twin tub smells hot and trips the power. Is it safe to use?`, a: `No. Leave it switched off until it has been checked. Water on the motors or wiring, or a motor that has overheated, can trip the earth leakage, and resetting the trip and carrying on can damage the machine further or put you at risk.` },
+    ],
+  },
+  {
     slug: 'washer-dryer-repairs',
     name: 'Washer-dryer repairs',
     serviceType: 'Washer dryer repair',

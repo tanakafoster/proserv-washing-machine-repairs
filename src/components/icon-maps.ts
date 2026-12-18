@@ -8,6 +8,7 @@ const services: Record<string, IconName> = {
   'washing-machine-installation': 'tool',
   'washing-machine-servicing': 'clipboard',
   'washing-machine-parts-replacement': 'cog',
+  'twin-tub-repairs': 'rotate',
 };
 
 /** Icon for each problem guide, by problem slug. Unknown slugs fall back to the help icon. */
