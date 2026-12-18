@@ -96,6 +96,15 @@ export const site = {
   gtmId: 'GTM-XXXXXXX',
 
   /**
+   * Before launch: site verification codes for Google Search Console and Bing Webmaster Tools.
+   * Use each tool's "HTML tag" method and paste only the code inside content="…", e.g. 'AbC123…'.
+   * A verification meta tag is only added to the pages once its code is filled in.
+   * (Verifying the domain through a DNS record instead works too, and then these can stay empty.)
+   */
+  googleSiteVerification: '' as string,
+  bingSiteVerification: '' as string,
+
+  /**
    * Before launch: your Web3Forms access key (https://web3forms.com). The contact form can't
    * send until it's set. Create the key using info@proservwashingmachinerepairs.co.za so
    * submissions go there.
@@ -114,7 +123,20 @@ export const site = {
     { name: 'Centurion', slug: 'centurion', inName: 'in Centurion', label: 'Centurion' },
     { name: 'Sandton', slug: 'sandton', inName: 'in Sandton', label: 'Sandton' },
     { name: 'Midrand', slug: 'midrand', inName: 'in Midrand', label: 'Midrand' },
-    { name: 'East Rand', slug: 'east-rand', inName: 'on the East Rand', label: 'the East Rand' },
+    { name: 'East Rand', slug: 'east-rand', inName: 'on the East Rand', label: 'the East Rand', region: true },
+  ],
+
+  /**
+   * Local pages for busy places inside one of the main areas above, e.g. Randburg inside our
+   * Johannesburg area. Each gets its own page at /areas/washing-machine-repairs-<slug>/ with unique
+   * content in src/data/areas.ts (the build stops if it's missing), and is linked from its parent
+   * area's page, the /areas/ page and the footer. They are left out of the sentence lists of areas
+   * ("Johannesburg, Pretoria, …"), which already name the parent area.
+   */
+  localAreas: [
+    { name: 'Randburg', slug: 'randburg', inName: 'in Randburg', label: 'Randburg', parent: 'johannesburg' },
+    { name: 'Roodepoort', slug: 'roodepoort', inName: 'in Roodepoort', label: 'Roodepoort', parent: 'johannesburg' },
+    { name: 'Pretoria North', slug: 'pretoria-north', inName: 'in Pretoria North', label: 'Pretoria North', parent: 'pretoria' },
   ],
 } as const;
 
@@ -136,6 +158,8 @@ export const businessId = `${site.url}/#business`;
 export const websiteId = `${site.url}/#website`;
 
 export const areaUrl = (slug: string) => `/areas/washing-machine-repairs-${slug}/`;
+/** Local pages (site.localAreas) that sit inside a main area, e.g. localAreasOf('johannesburg'). */
+export const localAreasOf = (parent: string) => site.localAreas.filter((l) => l.parent === parent);
 export const brandUrl = (slug: string) => `/brands/${slug}-washing-machine-repairs/`;
 export const errorCodeUrl = (slug: string) => `/error-codes/${slug}-washing-machine-error-codes/`;
 

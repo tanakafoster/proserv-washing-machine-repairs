@@ -9,7 +9,7 @@ import LinkCards from '../../components/LinkCards.astro';
 import { serviceIcon, problemIcon } from '../../components/icon-maps';
 import { problems, problemUrl, type Problem } from '../../data/problems';
 import { serviceBySlug, serviceUrl } from '../../data/services';
-import { faqSchema } from '../../lib/schema';
+import { faqSchema, guideSchema } from '../../lib/schema';
 import { heroImage } from '../../data/heroImages';
 
 export function getStaticPaths() {
@@ -26,7 +26,7 @@ const heroImg = heroImage(path);
   title={p.title}
   description={p.description}
   crumbs={[{ name: 'Problems', href: '/problems/' }, { name: p.name, href: path }]}
-  schema={[faqSchema(p.faqs)]}
+  schema={[guideSchema({ headline: p.h1, description: p.description, path, image: heroImg.src, about: p.primaryKeyword }), faqSchema(p.faqs)]}
 >
   <PageHero image={heroImg} h1={p.h1} intro={p.intro} eyebrow="Common washing machine problems" />
   <LongFormSection reservedIds={['other-problems']}>
