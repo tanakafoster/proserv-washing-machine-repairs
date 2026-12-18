@@ -1,3 +1,9 @@
+# ProServ Washing Machine Repairs
+# Every crawler may read the whole site, including search engines and AI assistants
+# (Googlebot, Bingbot, GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot and others).
+# /thank-you/ is kept out of search results with a noindex tag, not here, so crawlers can see that tag.
+# A plain-text summary of the site for AI assistants: https://proservwashingmachinerepairs.co.za/llms.txt
+
 User-agent: *
 Allow: /
 

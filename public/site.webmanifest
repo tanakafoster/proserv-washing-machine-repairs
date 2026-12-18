@@ -1,7 +1,11 @@
 {
+  "id": "/",
   "name": "ProServ Washing Machine Repairs",
   "short_name": "ProServ",
+  "description": "Washing machine repairs at your home in Gauteng: front loaders, top loaders, twin tubs and washer-dryers from all major brands.",
+  "lang": "en-ZA",
   "start_url": "/",
+  "scope": "/",
   "display": "browser",
   "background_color": "#ffffff",
   "theme_color": "#C2410C",

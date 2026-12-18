@@ -18,6 +18,12 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
+# Photos and illustrations keep their file names when replaced, so they are cached for a month, not for ever.
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000, stale-while-revalidate=86400"
+
 [[headers]]
   for = "/*"
   [headers.values]
