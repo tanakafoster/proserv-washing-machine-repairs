@@ -20,6 +20,10 @@ const problems: Record<string, IconName> = {
   'washing-machine-noisy-when-spinning': 'volume',
   'washing-machine-showing-error-code': 'alert',
   'washing-machine-not-filling-with-water': 'water',
+  'washing-machine-not-heating': 'zap',
+  'washing-machine-stops-mid-cycle': 'clock',
+  'washing-machine-not-taking-fabric-softener': 'droplet',
+  'washing-machine-keeps-filling-with-water': 'drain',
 };
 
 export const serviceIcon = (slug: string): IconName => services[slug] ?? 'tool';

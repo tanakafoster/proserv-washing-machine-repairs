@@ -763,6 +763,366 @@ export const problems: Problem[] = [
       { q: `Does a water supply code mean my inlet valve is broken?`, a: `Not necessarily. The code only says the machine didn't fill in time, and a closed tap, low pressure or a blocked filter is more likely than a failed valve. Do the simple checks first, and call if the code comes back.` },
     ],
   },
+  {
+    slug: 'washing-machine-not-heating',
+    name: 'Not heating water',
+    serviceSlug: 'washing-machine-parts-replacement',
+    title: 'Washing Machine Not Heating Water? Causes & Fixes | ProServ',
+    description: `Washing machine not heating the water? Why washes come out cold, the safe checks to try first and when the heater needs a technician. Call ${site.phone.display}.`,
+    h1: 'Washing machine not heating water',
+    primaryKeyword: 'washing machine not heating',
+    summary: 'Hot washes come out cold, powder stays undissolved or the programme takes for ever.',
+    intro: `<p>A washing machine not heating the water usually has a failed heating element, a faulty temperature sensor or a control fault. On a top loader with a hot and a cold inlet, a closed hot tap or an empty geyser can be the cause instead. Do the safe checks below first, then leave the element and the wiring to a technician.</p>`,
+    body: `
+<h2>How a washing machine heats its water</h2>
+<p>Most front loaders take in cold water only and heat it themselves. A heating element sits in the bottom of the outer tub, below the drum, with a temperature sensor beside it. When you choose a 40 °C or 60 °C wash, the control board switches the element on, reads the sensor until the water reaches the right temperature, then carries on with the wash. Washer-dryers use a second heater for drying, and that one has its own faults, covered on our <a href="/services/washer-dryer-repairs/">washer dryer repairs</a> page.</p>
+<p>Top loaders vary more. Many have a hot and a cold inlet and mix water from your geyser with cold water to reach the setting you chose, and some have a heater of their own as well. The inlets on the back of the machine and your manual tell you which kind you have. On a machine that relies on the geyser, cold washes can have nothing to do with a fault in the machine.</p>
+<p>Samsung's own support page on water that won't heat up lists the same four suspects we look at first: a damaged or burnt-out heating element, a faulty thermostat or temperature sensor, too little hot water from the home's water heater, and a control board fault.</p>
+
+<h2>Signs the water isn't heating</h2>
+<ul>
+  <li>The door glass stays cool all the way through a 60 °C wash, when it would normally feel warm after the first part of the wash.</li>
+  <li>Towels, bedding and work clothes come out grubby or smelling stale, even on a hot programme.</li>
+  <li>Washing powder leaves white streaks or clumps, because it doesn't dissolve well in cold water.</li>
+  <li>A hot programme finishes much sooner than it used to, or the opposite: it runs on and on, waiting for water that never warms up.</li>
+  <li>A heating or temperature code appears, such as <a href="${errorCodeUrl('bosch')}">Bosch E19</a> (heating time exceeded), <a href="${errorCodeUrl('lg')}">LG tE</a> or <a href="${errorCodeUrl('samsung')}">Samsung HC, HE or tE</a>.</li>
+  <li>The earth leakage trips as soon as a hot wash starts heating, which can mean an element that has broken down and is leaking current.</li>
+</ul>
+
+<h2>Likely causes, most common first</h2>
+<h3>A failed heating element</h3>
+<p>Elements work hard. Every hot wash heats the water from cold, and in many homes the element also carries a coat of limescale and detergent residue that makes it run hotter. In time the element burns out and simply stops heating, or its insulation breaks down and it starts tripping the earth leakage. Either way it's one of the most common <a href="/services/washing-machine-parts-replacement/">washing machine parts replacements</a>, and the element is tested before it's replaced, never guessed.</p>
+<h3>A faulty temperature sensor</h3>
+<p>The board can only heat the water as far as its sensor reports. A sensor that reads wrongly can tell the board the water is already hot, so the element never switches on, or it can stop the board from ever seeing the target temperature, so the programme stalls. Many machines show a code for this, which is why the sensor is checked alongside the element.</p>
+<h3>Hot water supply problems on top loaders</h3>
+<p>On a machine fed from the geyser, look at the supply before the machine. A hot tap that's closed or only partly open, a kinked hot hose, a blocked mesh filter in the hot inlet, a geyser that's switched off on a timer or emptied by showers, or a long pipe run that delivers cold water for the first few minutes can all mean a cold wash. The hoses can also be swapped by accident, which sends cold water in through the hot inlet.</p>
+<h3>Wiring, connections and the control board</h3>
+<p>Loose or burnt connections on the element, a damaged wire where the drum moves against the cabinet, or a fault on the board's heater relay can stop the element getting power even though it's fine itself. After a power surge, such as when the electricity comes back after load shedding, the board is one of the parts we check. Our article on how to <a href="/blog/protect-washing-machine-from-load-shedding/">protect your washing machine from load shedding</a> explains why.</p>
+<h3>Settings that look like a fault</h3>
+<p>Some programmes heat less than you might expect. Eco programmes save energy by washing for longer at a lower temperature, quick washes often heat little or not at all, and some machines let you choose a cold option or "20°" on any programme. Check the temperature setting on the display before you assume the heater has failed.</p>
+
+<h2>Safe checks before you call</h2>
+<div class="callout callout-safety"><p><strong>Safety first:</strong> a heating fault is an electrical fault. Don't open the back panel, test the element or touch the wiring. If the earth leakage or a breaker has tripped, leave the machine switched off and call a technician. Switch off at the wall before you check the hoses, but only if the plug and socket are dry and you don't need to stand in water to reach them; otherwise switch off at the DB board.</p></div>
+<ol class="steps">
+  <li><strong>Check the programme and temperature.</strong> Choose a cottons programme at 40 °C or 60 °C, not eco, quick or cold, and make sure the temperature setting hasn't been turned down.</li>
+  <li><strong>Feel the glass.</strong> On a front loader, about 20 to 30 minutes into a 60 °C cottons wash, the door glass should feel clearly warm. If it's still as cold as the tap water, the machine probably isn't heating.</li>
+  <li><strong>On a top loader with two hoses, check the hot supply.</strong> Make sure the hot tap is fully open, the geyser is on and has hot water, and the hot hose is the one on the hot tap. Run the hot tap at a nearby basin until it runs hot before you start the wash.</li>
+  <li><strong>Note any code.</strong> Write down or photograph exactly what the display shows. Our <a href="/error-codes/">washing machine error code guides</a> explain the heating codes for several brands.</li>
+  <li><strong>Restart once.</strong> Switch off at the wall for a minute and start the programme again. If the same code or the same cold wash comes back, stop and book a technician rather than resetting it over and over, which can hide the pattern the technician needs to see.</li>
+</ol>
+
+<h2>When to stop and call a technician</h2>
+<ul>
+  <li>The earth leakage or a breaker trips when the machine starts heating. Leave it switched off.</li>
+  <li>The water stays cold on a hot programme with the right settings, or the same heating code keeps coming back.</li>
+  <li>The programme stalls for hours without finishing.</li>
+  <li>You can smell burning or see scorch marks on the plug or socket.</li>
+</ul>
+<p>Our article on a <a href="/blog/washing-machine-tripping-electricity/">washing machine tripping the electricity</a> explains why a heater fault can trip the earth leakage, and why it isn't one to reset and carry on.</p>
+
+<h2>What the technician checks and fixes</h2>
+<p>The technician starts with the simple things: the programme you use, the temperature it's set to and, on a top loader, the hot supply. Then they test the heating circuit properly, with the machine safely isolated: the element's resistance and its insulation to earth, the temperature sensor's reading, the connections at both, and whether the board is sending power to the element at all.</p>
+<ul>
+  <li><strong>Burnt-out or leaking element:</strong> replaced with the correct part for your model, then proved with a hot test wash.</li>
+  <li><strong>Faulty sensor:</strong> replaced, and the heating checked against the temperature you chose.</li>
+  <li><strong>Loose or burnt connection:</strong> repaired, with the damaged terminal or wire replaced.</li>
+  <li><strong>Board fault:</strong> confirmed by testing before a board is quoted, because boards cost more than elements and sensors.</li>
+  <li><strong>Hot supply problem:</strong> the hoses, taps and inlet filters put right, or explained if the fix is with the geyser rather than the machine.</li>
+</ul>
+<p>We repair heating faults on all major brands, front loaders and top loaders, including <a href="${brandUrl('bosch')}">Bosch</a>, <a href="${brandUrl('lg')}">LG</a>, <a href="${brandUrl('samsung')}">Samsung</a> and <a href="${brandUrl('defy')}">Defy</a>.</p>
+
+<h2>How long a heating repair takes</h2>
+<p>Elements and temperature sensors are usually changed on the same visit when the part is in stock for your model. If a part has to be ordered, the technician tells you before you agree to the repair, and the machine can normally still be used on cold washes in the meantime, unless it trips the electricity. The price depends on the part and your machine's brand and model, and our guide to <a href="/washing-machine-repair-cost/">what affects washing machine repair costs</a> explains the rest. On an older machine with other worn parts, our guide on whether to <a href="/repair-or-replace/">repair or replace a washing machine</a> helps you weigh it up.</p>
+
+<h2>How to keep the heater working</h2>
+<ul class="checklist">
+  <li>Use the detergent dose on the pack for your water and load. Too much leaves residue that coats the element and feeds smells.</li>
+  <li>Run a hot maintenance wash with the drum empty about once a month, as our guide on <a href="/blog/how-to-clean-a-washing-machine/">how to clean a washing machine</a> describes.</li>
+  <li>Don't leave the machine on a cold-only routine for months. An occasional hot wash keeps the drum, the element and the sump cleaner.</li>
+  <li>Switch the machine off at the wall during load shedding and wait for the power to settle before you restart it.</li>
+  <li>Have it serviced now and then. A <a href="/services/washing-machine-servicing/">washing machine service</a> includes a look at the element and its connections.</li>
+</ul>
+
+<h2>Book a heating repair</h2>
+<p>Cold washes often show up alongside other problems. If the machine also stops partway through a programme, see <a href="/problems/washing-machine-stops-mid-cycle/">washing machine stops mid cycle</a>, and if a code is showing, start with <a href="/problems/washing-machine-showing-error-code/">washing machine showing an error code</a>.</p>
+<p>If the water still isn't heating after the checks, call or WhatsApp us, or <a href="/contact/">book a technician online</a>. They'll test the heating at your home and quote before any work starts. The call-out fee is ${f.calloutFee}, ${f.calloutCondition}.</p>`,
+    faqs: [
+      { q: `How can I tell if my washing machine is heating the water?`, a: `Run a cottons programme at 60 °C and, after about 20 to 30 minutes, feel the door glass on a front loader. It should be clearly warm. If it's as cold as the tap water, or the clothes come out cold at the end, the machine is probably not heating.` },
+      { q: `Can I still use the machine while it isn't heating?`, a: `Usually, for cold and quick washes, as long as it isn't tripping the electricity, leaking or smelling of burning. If it trips the earth leakage or a breaker, leave it switched off until it has been tested, because a broken-down element can leak current.` },
+      { q: `Why is my top loader filling with cold water on a hot setting?`, a: `On a top loader with a hot and a cold hose, check the hot supply first: the hot tap may be closed, the geyser switched off or empty, the hoses swapped, or the mesh filter in the hot inlet blocked. If the hot water reaches the tap but not the machine, the hot inlet valve may have failed.` },
+      { q: `Is it worth replacing a washing machine heating element?`, a: `On most machines, yes. An element is a fairly simple part to replace, and a machine that is otherwise in good condition can carry on for years. On an old machine with worn bearings or other faults, ask the technician whether the whole repair makes sense before you go ahead.` },
+      { q: `Do eco programmes heat the water?`, a: `They do, but less than you might expect. Eco programmes save energy by washing for longer at a lower temperature, so the water can feel lukewarm even on a setting marked 40 or 60. That's normal. If a normal cottons programme at 60 °C stays cold, that points to a fault.` },
+      { q: `What causes a heating element to burn out?`, a: `Age and heavy use are the main reasons, along with limescale and detergent residue that coat the element and make it run hotter. A power surge or a fault elsewhere, such as a sensor or board that leaves the element on, can also damage it.` },
+      { q: `Will washing in cold water damage my machine?`, a: `Not quickly, but a machine that only ever washes cold builds up more detergent residue and smells, because cold water doesn't rinse grease and softener out as well. An occasional hot maintenance wash with the drum empty keeps it cleaner.` },
+    ],
+  },
+  {
+    slug: 'washing-machine-stops-mid-cycle',
+    name: 'Stops mid cycle',
+    serviceSlug: 'front-loader-repairs',
+    title: 'Washing Machine Stops Mid Cycle? Causes & Fixes | ProServ',
+    description: `Washing machine stops mid cycle with water still in it? What it's waiting for, the safe checks to try and when to call a technician. Call ${site.phone.display}.`,
+    h1: 'Washing machine stops mid cycle',
+    primaryKeyword: 'washing machine stops mid cycle',
+    summary: 'The programme stops partway, with or without water in the drum.',
+    intro: `<p>When a washing machine stops mid cycle, it's usually waiting for something it can't get: water to come in, water to drain, a balanced load before the spin, or a door that stays locked. A power dip or too much foam can stop it too. The display, and where in the programme it stopped, tell you which, so start with the checks below.</p>`,
+    body: `
+<h2>Paused, or actually stopped?</h2>
+<p>Not every quiet moment is a fault. Many machines pause on purpose: to let the laundry soak, to weigh the load, to let foam settle, or to rebalance the drum before the spin, sometimes for several minutes at a time. The time on the display may jump or sit still while the machine works out how long the rest of the programme needs. Before you assume a fault, give it ten minutes or so and watch the display.</p>
+<p>It's a real stop when the programme doesn't move on: the time stays frozen for much longer than usual, a code or a flashing light appears, the machine beeps and goes silent, or it switches itself off. Note the stage it was at when it stopped, because that's the best clue to the cause.</p>
+
+<h2>What the stage tells you</h2>
+<table>
+  <thead><tr><th>Where it stops</th><th>What it's usually waiting for</th><th>Read next</th></tr></thead>
+  <tbody>
+    <tr><td>At the start, after a click or a hum, with little or no water</td><td>Water coming in: a closed tap, kinked hose, blocked inlet filter or low pressure</td><td><a href="/problems/washing-machine-not-filling-with-water/">Not filling with water</a></td></tr>
+    <tr><td>At the start, before any water, with the door light flashing</td><td>The door to lock</td><td><a href="/problems/washing-machine-door-wont-open/">Door won't open or lock</a></td></tr>
+    <tr><td>During the wash, on a hot programme, for a very long time</td><td>The water to reach the temperature you chose</td><td><a href="/problems/washing-machine-not-heating/">Not heating water</a></td></tr>
+    <tr><td>At the end of the wash or rinse, with water still in the drum</td><td>The water to drain</td><td><a href="/problems/washing-machine-not-draining/">Not draining</a></td></tr>
+    <tr><td>Before the spin, after drum turns back and forth</td><td>A balanced load</td><td><a href="/problems/washing-machine-not-spinning/">Not spinning</a></td></tr>
+    <tr><td>Anywhere, with a sea of foam behind the glass</td><td>The suds to clear</td><td><a href="/blog/how-much-washing-powder-to-use/">How much washing powder to use</a></td></tr>
+    <tr><td>Anywhere, with the display dark</td><td>Power: a power cut, a tripped plug point or a fault</td><td><a href="/problems/washing-machine-wont-turn-on/">Won't turn on</a></td></tr>
+  </tbody>
+</table>
+
+<h2>Likely causes, most common first</h2>
+<h3>A drain problem</h3>
+<p>The commonest reason a machine stops with water in it is that the water can't get out fast enough. A clogged pump filter, a kinked drain hose or a blocked standpipe means the drum is still full when the board expects it to be empty, so the programme stops before the spin. Samsung's own advice for a machine that suddenly stops lists the drain hose and the debris filter among the first things to check, and its drain codes, 5C and 5E, show up in this situation.</p>
+<h3>An unbalanced load</h3>
+<p>Before a fast spin, the machine checks that the load is spread evenly. A single heavy item such as a bath mat, a duvet, or a few towels tangled into a ball can leave the drum lopsided, so the machine tries to redistribute the load, pauses and tries again, and may give up altogether. Small loads unbalance easily too. Many machines show a code for this, such as <a href="${errorCodeUrl('samsung')}">Samsung Ub or UE</a> and <a href="${errorCodeUrl('lg')}">LG UE</a>.</p>
+<h3>Too much foam</h3>
+<p>Too much detergent, or a hand-wash powder in an automatic machine, makes more foam than the machine can handle. Many machines pause to let it settle, or add rinses to clear it, which can look like a stop or a programme that never ends. Some show a code such as Sud. Using the dose on the pack for your load, in a detergent made for automatic machines, usually solves it.</p>
+<h3>Water supply</h3>
+<p>If the machine can't fill to the right level in time, it stops and usually shows a water supply code. Low pressure while other taps are running, a tap that's only partly open, or a blocked mesh filter where the inlet hose meets the machine are common reasons. Water outages and the air and grit that come through the pipes afterwards can cause it too.</p>
+<h3>Power dips and load shedding</h3>
+<p>A machine loses its place when the power goes off, and some won't carry on by themselves when it comes back. A plug point that's loose, an adaptor or extension lead, or a supply that dips when other appliances start can make a machine stop and restart or switch off part way. Plug the machine straight into a wall socket.</p>
+<h3>Faults out of sight</h3>
+<p>When the simple causes are ruled out, the reason is inside the machine: a water level sensor that misreads the level, a door lock that releases mid-wash, worn motor brushes or a motor fault that stops the drum turning, a heating fault that stalls a hot programme, or a control board fault. On top loaders, a worn lid switch can stop the programme before the spin. These need testing by a technician.</p>
+
+<h2>Safe checks before you call</h2>
+<div class="callout callout-safety"><p><strong>Safety first:</strong> if the machine has stopped with water inside, don't force the door. Switch off at the wall before you check filters or hoses, but only if the plug and socket are dry and you don't need to stand in water to reach them; otherwise switch off at the DB board. If anything trips the power, leave the machine off and call a technician.</p></div>
+<ol class="steps">
+  <li><strong>Wait and watch.</strong> Give the machine ten minutes. If it's soaking, weighing or rebalancing, it will carry on by itself.</li>
+  <li><strong>Read the display.</strong> Write down or photograph any code and note the stage of the programme. Our <a href="/error-codes/">error code guides</a> explain the codes for several brands.</li>
+  <li><strong>Check the door and options.</strong> Make sure the door is shut properly with nothing caught in it, and that no "rinse hold", delay or pause option is selected.</li>
+  <li><strong>Rearrange the load.</strong> If it stopped before the spin, open the door once the machine allows it, untangle the washing and spread it evenly. Add a towel or two to a very small load, or take some items out of an overfull one, then run a rinse and spin.</li>
+  <li><strong>Check the water in and out.</strong> Make sure the tap is fully open and the inlet hose isn't kinked, then clean the pump filter as your manual describes, with towels and a shallow tray ready.</li>
+  <li><strong>Check the power supply.</strong> Plug the machine straight into a wall socket rather than an adaptor or extension lead.</li>
+  <li><strong>Restart once.</strong> Switch off at the wall for a minute, then start a rinse and spin. If it stops at the same point again, book a technician.</li>
+</ol>
+
+<h2>When to stop and call a technician</h2>
+<ul>
+  <li>It stops at the same stage every time, after the checks above.</li>
+  <li>It stops with water inside and won't drain even with a clean filter and a clear hose.</li>
+  <li>A code keeps coming back after a restart.</li>
+  <li>The door locks and unlocks by itself during the wash, or won't release at the end.</li>
+  <li>It trips the electricity, smells of burning or leaks.</li>
+</ul>
+
+<h2>What the technician checks and fixes</h2>
+<p>The technician runs the machine through the stage where it stops and watches what it does. They check the fill, the drain path and pump, the water level sensor and its pressure hose, the door lock, the motor and its brushes, the heater on a hot programme, and the board's signals to each. Because one stop can come from several causes, the fault is found by testing before anything is quoted.</p>
+<ul>
+  <li><strong>Drain blockage or worn pump:</strong> cleared or replaced, then proved with a full drain and spin.</li>
+  <li><strong>Level sensor, door lock or lid switch:</strong> replaced if testing shows it's faulty, a routine <a href="/services/washing-machine-parts-replacement/">parts replacement</a>.</li>
+  <li><strong>Motor brushes or motor fault:</strong> brushes replaced on machines that have them, or the motor and its wiring tested.</li>
+  <li><strong>Suspension or balance problem:</strong> worn shock absorbers or springs replaced, because a drum that sways too much fails the balance check every time.</li>
+  <li><strong>Control board:</strong> only quoted once the parts it controls are proven to be fine.</li>
+</ul>
+<p>We fix machines that stop mid cycle on all major brands, from <a href="${brandUrl('samsung')}">Samsung</a> and <a href="${brandUrl('lg')}">LG</a> front loaders to <a href="${brandUrl('defy')}">Defy</a> and <a href="${brandUrl('whirlpool')}">Whirlpool</a> top loaders. For a top loader, our <a href="/services/top-loader-repairs/">top loader repairs</a> page covers lid switches and the drive parts that stop a programme before the spin.</p>
+
+<h2>How to stop it happening again</h2>
+<ul class="checklist">
+  <li>Mix large and small items in each load, and wash a single heavy item, such as a bath mat or duvet, with a couple of towels to balance it.</li>
+  <li>Don't overload the drum, and don't run a tiny load on a fast spin.</li>
+  <li>Use a detergent made for automatic machines, in the dose on the pack.</li>
+  <li>Clean the pump filter every few months and empty pockets before every wash.</li>
+  <li>Plug the machine straight into its own wall socket, and switch it off at the wall during load shedding.</li>
+</ul>
+
+<h2>Book a repair</h2>
+<p>If your washing machine still stops mid cycle after the checks, call or WhatsApp us with the stage it stops at and any code on the display, or <a href="/contact/">book a technician online</a>. They'll find the cause at your home and quote before any work starts. The call-out fee is ${f.calloutFee}, ${f.calloutCondition}.</p>`,
+    faqs: [
+      { q: `Why does my washing machine stop with water still in it?`, a: `Usually because the water can't drain: a clogged pump filter, a kinked drain hose or a blocked standpipe. The machine won't spin with water inside, so it stops before the spin. If the filter and hose are clear and it still won't drain, the drain pump or the water level sensor may be at fault.` },
+      { q: `Is it normal for a washing machine to pause during a wash?`, a: `Yes. Many machines pause to soak the laundry, weigh the load, let foam settle or rebalance the drum before the spin, sometimes for a few minutes, and the time on the display may jump or stand still meanwhile. It's only a fault if the programme never moves on or a code appears.` },
+      { q: `Why does my machine stop just before the spin?`, a: `An unbalanced load is the most common reason: a single heavy item or tangled washing leaves the drum lopsided, so the machine won't risk a fast spin. Water that hasn't drained, worn suspension and, on top loaders, a faulty lid switch can stop it at the same point.` },
+      { q: `Can I open the door if the machine stopped halfway?`, a: `Only if the machine lets you. A front loader keeps the door locked while there's water inside or the drum is turning. Don't force it: drain the water first, as your manual describes, or leave it for the technician. A broken door handle or lock adds to the repair.` },
+      { q: `My washing machine stops and starts again by itself. Is that a fault?`, a: `It can be normal: many programmes alternate turning and resting, and machines stop and restart while they balance the load. If it switches itself off and back on, or the display goes dark, look at the power supply first, such as a loose plug, an adaptor or a dip in the supply.` },
+      { q: `Will resetting the machine fix a stop mid cycle?`, a: `It can clear a one-off glitch, for example after a power dip. If the machine stops at the same stage again, the cause is still there, and repeated resets can erase the code history a technician uses to find the fault.` },
+      { q: `What should I do with the wet washing while I wait for a technician?`, a: `If the door opens, take the washing out, wring it gently and rinse it in a basin or bath if it still has detergent in it, then hang it to dry so it doesn't start to smell. If the door is locked, leave it closed and tell us when you book.` },
+    ],
+  },
+  {
+    slug: 'washing-machine-not-taking-fabric-softener',
+    name: 'Not taking fabric softener',
+    serviceSlug: 'washing-machine-servicing',
+    title: 'Washing Machine Not Taking Fabric Softener? Fixes | ProServ',
+    description: `Washing machine not taking fabric softener, or leaving powder in the drawer? The usual causes, how to clean the drawer and when to call. Call ${site.phone.display}.`,
+    h1: 'Washing machine not taking fabric softener (or detergent)',
+    primaryKeyword: 'washing machine not taking fabric softener',
+    summary: 'Softener or powder left behind in the drawer, or softener gone before the rinse.',
+    intro: `<p>A washing machine not taking fabric softener usually has a dirty or blocked drawer, a softener cap that isn't seated, an overfilled compartment or weak water flow into the drawer. The same causes leave washing powder behind. Most of it is fixed by cleaning the drawer and checking the water supply, and only some needs a technician.</p>`,
+    body: `
+<h2>How the drawer works</h2>
+<p>The detergent drawer has no pump of its own. When the machine fills, it sends water through valves into the drawer, and the water washes the powder or liquid out of each compartment and down a channel into the drum. Different valves, or different moments in the programme, flush different compartments: prewash at the start, main wash next, and softener in the last rinse.</p>
+<p>The softener compartment works differently from the others. Softener sits there for most of the programme and is only flushed out in the final rinse, often through a small siphon: a cap or tube in the compartment that empties it once the water reaches a certain level. That's why the softener side is the one most likely to fill with residue, to empty too early or to leave a pool behind. Samsung's South African guide to the drawer says the softener goes in its own compartment and must not be filled above the line marked MAX.</p>
+
+<h2>Signs something is wrong</h2>
+<ul>
+  <li>Softener is still in its compartment, often thickened or diluted with water, when the wash finishes.</li>
+  <li>Washing comes out without the scent or softness you expect.</li>
+  <li>Washing powder is left as a wet lump or a crust in the main wash compartment.</li>
+  <li>Softener disappears early, so the washing smells of it after the first rinse but not at the end.</li>
+  <li>Water overflows from the front of the drawer, or leaves the drawer area wet.</li>
+  <li>Black or grey slime builds up in the drawer and its housing.</li>
+</ul>
+
+<h2>Likely causes, most common first</h2>
+<h3>A dirty or blocked drawer</h3>
+<p>Softener is thick, and powder and liquid detergent leave a film. In time they build up in the compartments, in the siphon and in the housing above the drawer where the water sprays in, until the water can't flow freely. This is the most common cause by far, and Samsung's advice for softener that won't drain names residue that solidifies in the drawer as one of the reasons.</p>
+<h3>A softener cap that isn't seated</h3>
+<p>Many drawers have a removable cap or insert over the softener siphon. If it's missing, crooked or pushed back in the wrong way after cleaning, the siphon can't work: softener either stays put or drains away too early. Samsung's troubleshooting for softener that doesn't drain starts with checking that this cap is fitted properly.</p>
+<h3>Too much softener, or softener that's too thick</h3>
+<p>Filling above the MAX line starts the siphon straight away, so the softener drains into the drum during the main wash and is rinsed away. Very concentrated or thickened softener can be too heavy to flush out properly. Samsung's South African drawer guide recommends diluting highly concentrated agents before you add them, on the drawer types that need it, so check what your manual says.</p>
+<h3>Weak water flow into the drawer</h3>
+<p>If too little water reaches the drawer, it can't wash the compartments out. Low pressure, a tap that's only partly open, a kinked inlet hose or a blocked mesh filter where the hose meets the machine are common reasons, and Samsung lists low water pressure and blocked inlet screens among the causes. Machines with weak filling often take a long time to fill as well: see <a href="/problems/washing-machine-not-filling-with-water/">washing machine not filling with water</a>.</p>
+<h3>A machine that isn't level</h3>
+<p>If the machine leans, water can pool on one side of the drawer and miss a compartment. Samsung mentions an unlevel machine as one reason softener collects and clogs the dispenser.</p>
+<h3>Faults inside the machine</h3>
+<p>Less often, an inlet valve that serves one compartment has failed, or the water channel in the housing above the drawer is blocked or cracked. If the main wash compartment empties but the softener never gets water, or the other way round, a valve is the likely suspect, and that's a job for a technician.</p>
+
+<h2>Safe checks and cleaning</h2>
+<div class="callout callout-safety"><p><strong>Safety first:</strong> switch the machine off at the wall before you take the drawer out, as long as the plug and socket are dry and you don't need to stand in water to reach them; otherwise switch off at the DB board. Keep cleaning to the drawer, its housing and the hose filter as your manual describes, and don't open any panels.</p></div>
+<ol class="steps">
+  <li><strong>Remove the drawer.</strong> Most drawers come out when you pull them fully open and press a release tab, usually marked on the softener cap. Your manual shows how.</li>
+  <li><strong>Take out the softener cap and any liquid detergent insert.</strong> Soak the drawer and the parts in warm water for a few minutes to loosen the residue.</li>
+  <li><strong>Scrub every corner.</strong> Use an old toothbrush on the compartments, the siphon tube and the cap, and rinse until the water runs clear.</li>
+  <li><strong>Clean the housing.</strong> With a torch, look into the opening where the drawer sits. Wipe away slime from the walls and the spray holes in the roof of the housing.</li>
+  <li><strong>Refit everything properly.</strong> Push the softener cap firmly back over its siphon, refit any insert and slide the drawer home until it clicks.</li>
+  <li><strong>Check the water supply.</strong> Open the tap fully and make sure the inlet hose isn't kinked. If the machine also fills slowly, close the tap and clean the mesh filter where the hose joins the machine, with a towel ready for the water left in the hose.</li>
+  <li><strong>Check the level.</strong> Put a spirit level on top of the machine and adjust the feet as your manual describes if it leans.</li>
+  <li><strong>Test it.</strong> Fill the softener compartment to below the MAX line and run a rinse and spin with the drum empty. Look in the drawer at the end: it should be empty, apart from a little water.</li>
+</ol>
+<div class="callout callout-tip"><p><strong>Tip:</strong> a little water left in the softener compartment after a wash is normal on many machines. It's the softener itself staying behind that points to a problem.</p></div>
+
+<h2>When to call a technician</h2>
+<ul>
+  <li>The drawer is clean, the cap is seated and the water supply is good, and the softener or powder is still left behind.</li>
+  <li>One compartment never gets any water at all.</li>
+  <li>Water overflows from the drawer or leaks from behind it. Our guide to a <a href="/problems/washing-machine-leaking/">washing machine leaking</a> covers leaks from the front.</li>
+  <li>The machine also fills slowly or shows a water supply code after you've cleaned the inlet filter.</li>
+</ul>
+
+<h2>What the technician checks and fixes</h2>
+<p>The technician watches the drawer fill on each stage of a programme to see where the water goes. They check the inlet valves that feed the drawer, the hoses and channels in the housing, the water pressure reaching the machine and the level, and clean out residue you can't reach from the front. A blocked channel is cleared, and a faulty inlet valve is replaced, one of the routine <a href="/services/washing-machine-parts-replacement/">washing machine parts replacements</a>. A <a href="/services/washing-machine-servicing/">washing machine service</a> includes a thorough clean of the drawer housing as well.</p>
+<p>We repair dispenser problems on all major brands, including <a href="${brandUrl('samsung')}">Samsung</a>, <a href="${brandUrl('lg')}">LG</a>, <a href="${brandUrl('bosch')}">Bosch</a> and <a href="${brandUrl('hisense')}">Hisense</a>.</p>
+
+<h2>How to keep the drawer working</h2>
+<ul class="checklist">
+  <li>Never fill the softener compartment above the MAX line.</li>
+  <li>Use the detergent dose on the pack for your load and water. Our guide on <a href="/blog/how-much-washing-powder-to-use/">how much washing powder to use</a> explains how much is enough.</li>
+  <li>Clean the drawer every month or so, and more often if you use a lot of softener.</li>
+  <li>Leave the drawer slightly open between washes so it dries out, and close the laundry door if you have small children or pets.</li>
+  <li>Put powder in just before you start the wash, not hours before, because powder that sits in a damp drawer cakes.</li>
+</ul>
+<p>Residue in the drawer also feeds the musty smells covered in our article on <a href="/blog/why-does-my-washing-machine-smell/">why a washing machine smells</a>, and our step-by-step guide on <a href="/blog/how-to-clean-a-washing-machine/">how to clean a washing machine</a> covers the drawer along with the drum, seal and filters.</p>
+
+<h2>Book a technician</h2>
+<p>If the softener or powder still won't flush out after a good clean, call or WhatsApp us, or <a href="/contact/">book a technician online</a>. The technician finds the cause at your home and quotes before any work starts. The call-out fee is ${f.calloutFee}, ${f.calloutCondition}.</p>`,
+    faqs: [
+      { q: `Why is there still fabric softener in the drawer after a wash?`, a: `Usually because the drawer or its softener siphon is clogged with residue, the softener cap isn't fitted properly, or not enough water reaches the drawer to flush it out. Clean the drawer and cap, check the tap and inlet hose, and test it with a rinse and spin.` },
+      { q: `Is it normal for water to stay in the softener compartment?`, a: `A little water left behind is normal on many machines, because of the way the siphon works. It's only a problem if the softener itself stays there, or the water level keeps rising from wash to wash.` },
+      { q: `Why does my washing machine use the softener straight away?`, a: `The compartment is probably overfilled. Once the softener goes above the MAX line, the siphon starts emptying it at the beginning of the programme, so it's rinsed out with the main wash. Fill it to below the line, and make sure the softener cap is in place.` },
+      { q: `Should I dilute fabric softener before I put it in the drawer?`, a: `Some manufacturers recommend it for very concentrated products on certain drawer types, and others don't. Samsung's South African guide says to dilute highly concentrated agents on one of its drawer types. Check your machine's manual and the softener's label, and never fill above the MAX line.` },
+      { q: `Why does washing powder stay in the drawer?`, a: `Powder cakes when the drawer is damp or dirty, when it's left in the drawer long before the wash starts, or when too little water reaches the compartment. Clean and dry the drawer, add powder just before you start, and check the water supply if it keeps happening.` },
+      { q: `Can a blocked inlet filter stop the drawer emptying?`, a: `Yes. All the water that flushes the drawer comes in through the inlet hose, so a blocked mesh filter, a kinked hose or low pressure means weak flow into the drawer. If the machine also takes a long time to fill, clean the filter where the hose joins the machine.` },
+      { q: `How often should I clean the detergent drawer?`, a: `About once a month for most households, and more often if you use a lot of fabric softener or liquid detergent. Remove the drawer, soak and scrub it, and wipe out the housing it slides into, as your manual describes.` },
+    ],
+  },
+  {
+    slug: 'washing-machine-keeps-filling-with-water',
+    name: 'Keeps filling with water',
+    serviceSlug: 'washing-machine-parts-replacement',
+    title: 'Washing Machine Keeps Filling With Water? Causes | ProServ',
+    description: `Washing machine keeps filling with water, or fills and drains at the same time? Why it happens, what to check first and when to call. Call ${site.phone.display}.`,
+    h1: 'Washing machine keeps filling with water',
+    primaryKeyword: 'washing machine keeps filling with water',
+    summary: 'Water keeps running in, overfills the drum or drains away as fast as it fills.',
+    intro: `<p>A washing machine that keeps filling with water is usually either losing the water as fast as it comes in, because the drain hose is siphoning it out, or it can't tell that the drum is full, because of a faulty inlet valve or water level sensor. Check the drain hose first. If water still runs in with the machine switched off, close the tap and call a technician.</p>`,
+    body: `
+<h2>Two very different problems</h2>
+<p>"Keeps filling" can mean two things, and it helps to work out which one you have before you check anything:</p>
+<ul>
+  <li><strong>It fills and drains at the same time.</strong> Water keeps running in, but the level in the drum never seems to rise much, the programme takes far too long and the water bill climbs. The water is escaping down the drain as it arrives.</li>
+  <li><strong>It overfills.</strong> The water rises higher than normal, sometimes up to the door glass or close to the top of a top loader, and may leak from the drawer or the door. The machine isn't stopping the water when it should.</li>
+</ul>
+<p>Either way, don't leave a machine that keeps filling running on its own. Stay nearby until you've found the cause.</p>
+
+<h2>When it fills and drains at the same time</h2>
+<h3>The drain hose is siphoning</h3>
+<p>This is the most common cause, and it isn't a fault in the machine at all. If the end of the drain hose sits too low, or is pushed too far down the standpipe, water runs out of the drum by gravity as fast as it comes in. Whirlpool's support page on machines that fill continuously gives the reasons: a hose pushed too far into the drainpipe, a hose sealed into the pipe with tape so no air can get in to break the suction, and a drain that's too low. It says the hose shouldn't go more than about 113 mm (4.5 inches) into the drainpipe, and the top of the drain should be at least 99 cm above the floor for its machines.</p>
+<p>The right height and length differ between makes, so check your own manual, which shows how the hose should hang, usually with a hook or U-bend that holds it at the right height. Samsung's codes LC and LE are an example of a machine warning that water may be siphoning out through a hose that's too low: see our <a href="${errorCodeUrl('samsung')}">Samsung error code guide</a>.</p>
+<h3>The machine was recently installed or moved</h3>
+<p>Siphoning often starts after a move or a new kitchen, when the hose ends up lying on the floor, pushed deep into a new standpipe or connected to a sink trap below the level the manual asks for. If the problem began after the machine was moved, start with the hose. Our <a href="/services/washing-machine-installation/">washing machine installation</a> service sets the drain up at the right height.</p>
+
+<h2>When it overfills</h2>
+<h3>An inlet valve that won't close</h3>
+<p>The inlet valve is the electric tap at the back of the machine where the hose connects. When the drum is full, the board switches the valve off and a spring closes it. Grit or scale can hold the valve open, and a worn valve can leak through. If water trickles into the drum even with the machine switched off at the wall, the valve isn't closing, and it needs replacing. LG's code FE is one example of a machine detecting this overflow: see our <a href="${errorCodeUrl('lg')}">LG error code guide</a>.</p>
+<h3>A faulty water level sensor</h3>
+<p>The machine knows how much water is in the drum from a pressure sensor connected to the tub by a thin air hose. If the hose is split, blocked or kinked, or the sensor has failed, the board never learns that the drum is full, so it keeps the valve open until the water runs too high or the programme stops with a code.</p>
+<h3>Too much foam</h3>
+<p>Too much detergent, or hand-wash powder in an automatic machine, can confuse the level sensing and push foam out of the drawer, which can look like overfilling. Samsung's overflow codes list too much detergent as one cause alongside water still coming in. Use a detergent made for automatic machines in the dose on the pack: our guide on <a href="/blog/how-much-washing-powder-to-use/">how much washing powder to use</a> explains why it matters.</p>
+<h3>A control board fault</h3>
+<p>Less often, the board keeps the valve switched on. It's tested last, once the valve and the level sensor are proven to be working.</p>
+
+<h2>Safe checks before you call</h2>
+<div class="callout callout-safety"><p><strong>Safety first:</strong> if the water is close to overflowing, or is already on the floor, close the tap behind the machine first. Then switch off at the wall, but only if the plug and socket are dry and you don't need to stand in water to reach them; otherwise switch off at the DB board. Don't open any panels or test anything electrical.</p></div>
+<ol class="steps">
+  <li><strong>Watch the drain hose while the machine fills.</strong> If you can hear or see water running out of the hose into the standpipe or sink while the machine is filling, it's siphoning.</li>
+  <li><strong>Check where the hose ends.</strong> Compare the height and the length pushed into the standpipe with your manual. Use the hook or U-bend supplied with the machine, don't push the hose deeper than the manual allows, and don't tape it into the pipe.</li>
+  <li><strong>Check for a trickle with the power off.</strong> With the machine switched off at the wall and the tap open, look into the drum or listen at the drawer for a few minutes. If water keeps trickling in, close the tap and leave it closed until the valve is replaced.</li>
+  <li><strong>Check the detergent.</strong> Make sure it's made for automatic machines and that you're using the dose on the pack, not more.</li>
+  <li><strong>Note any code.</strong> Photograph the display. Overflow and water level codes point the technician straight at the right part.</li>
+</ol>
+
+<h2>When to stop and call a technician</h2>
+<ul>
+  <li>Water trickles into the drum with the machine switched off.</li>
+  <li>The machine overfills, or water reaches the door glass, even with the right detergent dose.</li>
+  <li>The drain hose is set up correctly and the machine still fills and drains at the same time.</li>
+  <li>An overflow or water level code keeps coming back.</li>
+  <li>There's water on the floor, or the earth leakage trips.</li>
+</ul>
+
+<h2>What the technician checks and fixes</h2>
+<p>The technician checks the drain hose set-up and the standpipe or sink trap first, because a siphoning hose is quick to fix and easy to miss. Then they test the inlet valve to see whether it closes fully with no power, check the water level sensor and its air hose, and watch the board switch the valve on and off through a fill.</p>
+<ul>
+  <li><strong>Siphoning hose:</strong> rerouted to the correct height with the right bend, or the standpipe connection corrected.</li>
+  <li><strong>Inlet valve:</strong> replaced with the right valve for your model, a routine <a href="/services/washing-machine-parts-replacement/">washing machine parts replacement</a>.</li>
+  <li><strong>Level sensor or air hose:</strong> the hose cleared or replaced, or the sensor replaced if testing shows it's faulty.</li>
+  <li><strong>Board:</strong> only quoted once the valve and sensor are proven to be fine.</li>
+</ul>
+<p>We repair filling faults on all major brands, including <a href="${brandUrl('lg')}">LG</a>, <a href="${brandUrl('samsung')}">Samsung</a>, <a href="${brandUrl('defy')}">Defy</a> and <a href="${brandUrl('whirlpool')}">Whirlpool</a>.</p>
+
+<h2>Why it's worth fixing quickly</h2>
+<p>A machine that siphons wastes water on every wash and runs programmes far longer than it should, which also wears the pump and valve. One that overfills can flood the floor, damage cupboards and laminate, and push water where it shouldn't go inside the cabinet. An inlet valve that leaks with the power off is the most urgent of all, because it can overflow while nobody is home.</p>
+<p>Until it's fixed, close the tap behind the machine whenever you're not using it, and don't run it while you're out.</p>
+
+<h2>Related problems</h2>
+<p>A machine that fills too slowly, or not at all, is a different fault, covered in <a href="/problems/washing-machine-not-filling-with-water/">washing machine not filling with water</a>. Water on the floor from an overfilled machine is covered in <a href="/problems/washing-machine-leaking/">washing machine leaking</a>, and a machine that stops partway, for example after taking too long to fill, in <a href="/problems/washing-machine-stops-mid-cycle/">washing machine stops mid cycle</a>.</p>
+
+<h2>Book a technician</h2>
+<p>If your washing machine keeps filling with water after the checks, close the tap, then call or WhatsApp us, or <a href="/contact/">book a technician online</a>. The technician finds the cause at your home and quotes before any work starts. The call-out fee is ${f.calloutFee}, ${f.calloutCondition}.</p>`,
+    faqs: [
+      { q: `How can I tell whether it's siphoning or a faulty inlet valve?`, a: `Watch the end of the drain hose while the machine fills. If water runs out of it while more is still coming in, the hose is siphoning, and setting it at the height and length your manual gives, on the hook or U-bend supplied, usually cures it. If nothing comes out of the hose but the level keeps rising, or water trickles in with the machine switched off, the inlet valve or the level sensor is at fault: close the tap and book a repair.` },
+      { q: `Water keeps trickling into my machine when it's off. What's wrong?`, a: `The inlet valve isn't closing fully, often because grit or scale is holding it open or the valve is worn. Close the tap behind the machine and leave it closed between washes until a technician has replaced the valve, because it can overflow while you're out.` },
+      { q: `Can foam from too much detergent fool the water level sensing?`, a: `It can, and the suds can push out of the drawer or the door, which looks like overfilling. Some machines, Bosch among them, detect the extra foam and add a rinse. Use a low-suds detergent made for automatic machines, at the dose on the pack, and see whether the problem stops.` },
+      { q: `How much water should be in a front loader during a wash?`, a: `Less than most people expect. In a front loader the water usually sits low in the drum, around the bottom edge of the door glass or below it, for much of the wash. If it rises up the glass or close to the top, the machine is overfilling.` },
+      { q: `Can I keep using the machine until it's repaired?`, a: `Only with care. If it siphons, you can usually fix the hose yourself and carry on. If it overfills or water trickles in with the power off, close the tap whenever you're not washing, stay nearby while it runs, and book a repair soon.` },
+      { q: `Is a new inlet valve an expensive repair?`, a: `It's one of the more straightforward repairs. The price depends on the valve your model uses and whether it has one, two or three outlets. You get a quote before any work starts.` },
+      { q: `Why did the problem start after we moved?`, a: `Because the drain was set up differently in the new home. A hose lying on the floor, pushed deep into a new standpipe, or connected to a sink trap that sits low can all siphon. Reset the hose to the height in your manual, or have the machine installed properly.` },
+    ],
+  },
 ];
 
 export const problemUrl = (slug: string) => `/problems/${slug}/`;

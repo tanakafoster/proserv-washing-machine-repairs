@@ -25,6 +25,10 @@ const byPath: Record<string, HeroImage> = {
   '/problems/washing-machine-noisy-when-spinning/': img('problem-noisy-spinning', 'A technician shining a torch at the drive belt and drum pulley of a washing machine with its back panel off'),
   '/problems/washing-machine-showing-error-code/': img('problem-error-code', "A technician holding a tablet and pointing at a washing machine's lit control panel"),
   '/problems/washing-machine-not-filling-with-water/': img('problem-not-filling', 'A technician holding the inlet hose and its small mesh filter beside a wall tap'),
+  '/problems/washing-machine-not-heating/': img('problem-not-heating', 'A technician testing the heating element at the bottom of a front loader washing machine with its back panel removed, using a multimeter'),
+  '/problems/washing-machine-stops-mid-cycle/': img('problem-stops-mid-cycle', 'A technician crouching beside a front loader washing machine that has stopped partway through a wash, with soapy water and clothes behind the glass'),
+  '/problems/washing-machine-not-taking-fabric-softener/': img('problem-not-taking-softener', 'Hands pulling the detergent drawer out of a front loader washing machine, with caked powder in one compartment and leftover fabric softener in another'),
+  '/problems/washing-machine-keeps-filling-with-water/': img('problem-keeps-filling', 'A technician shining a torch into a top loader washing machine filled with water almost to the rim, while the homeowner watches from the doorway'),
   // Brand pages
   '/brands/': img('brands-hub', 'A top loader, a front loader and a washer dryer side by side in a bright laundry room'),
   '/brands/defy-washing-machine-repairs/': img('brand-defy', 'A technician lifting the lid of a white top loader washing machine in a family laundry'),
